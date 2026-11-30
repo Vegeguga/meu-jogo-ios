@@ -20,29 +20,22 @@ jobs:
           cd cocos2d-x
           python3 download-deps.py --remove-download=yes <<< $'y\n'
 
-      - name: Montar projeto iOS e configurar senha XXTEA
+      - name: Configurar jogo e senha XXTEA
         run: |
-          mkdir -p MeuJogo/frameworks
-          cp -r cocos2d-x/templates/lua-template-default/* MeuJogo/
-          rm -rf MeuJogo/frameworks/cocos2d-x
-          mv cocos2d-x MeuJogo/frameworks/cocos2d-x
-          rm -rf MeuJogo/res MeuJogo/src
-          cp -r ./res MeuJogo/res
-          cp -r ./src MeuJogo/src
-          sed -i '' 's/stack->setXXTEAKeyAndSign("2dxLua", strlen("2dxLua"), "XXTEA", strlen("XXTEA"));/stack->setXXTEAKeyAndSign("hapyfish", strlen("hapyfish"), "playwhale", strlen("playwhale"));/g' MeuJogo/frameworks/runtime-src/Classes/AppDelegate.cpp
-          sed -i '' 's/#define USE_RUNTIME_DEBUGGER 1/#define USE_RUNTIME_DEBUGGER 0/g' MeuJogo/frameworks/runtime-src/Classes/AppDelegate.cpp
+          rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
+          cp -r ./res cocos2d-x/tests/lua-empty-test/res
+          cp -r ./src cocos2d-x/tests/lua-empty-test/src
+          sed -i '' 's/stack->setXXTEAKeyAndSign("2dxLua", strlen("2dxLua"), "XXTEA", strlen("XXTEA"));/stack->setXXTEAKeyAndSign("hapyfish", strlen("hapyfish"), "playwhale", strlen("playwhale"));/g' cocos2d-x/tests/lua-empty-test/project/Classes/AppDelegate.cpp
 
       - name: Compilar para iOS (Xcode)
         run: |
           set -o pipefail
-          xcodebuild -project MeuJogo/frameworks/runtime-src/proj.ios_mac/HelloLua.xcodeproj \
-            -scheme "HelloLua-mobile" \
+          xcodebuild -project cocos2d-x/tests/lua-empty-test/project/proj.ios_mac/lua-empty-test.xcodeproj \
+            -scheme "lua-empty-test iOS" \
             -configuration Release \
             -sdk iphoneos \
             ARCHS=arm64 \
             IPHONEOS_DEPLOYMENT_TARGET=12.0 \
-            GCC_PREPROCESSOR_DEFINITIONS='$(inherited) NDEBUG=1 COCOS2D_DEBUG=0' \
-            HEADER_SEARCH_PATHS='$(inherited) "$(SRCROOT)/../../cocos2d-x/external" "$(SRCROOT)/../../cocos2d-x/external/json"' \
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO \
@@ -51,7 +44,7 @@ jobs:
       - name: Empacotar em .ipa
         run: |
           mkdir -p Payload
-          cp -r output/HelloLua-mobile.app Payload/MeuJogo.app
+          cp -r "output/lua-empty-test iOS.app" Payload/MeuJogo.app
           zip -r MeuJogo.ipa Payload
 
       - name: Disponibilizar .ipa para download
@@ -59,4 +52,3 @@ jobs:
         with:
           name: MeuJogo-IPA
           path: MeuJogo.ipa
-
