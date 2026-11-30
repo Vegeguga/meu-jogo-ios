@@ -11,14 +11,17 @@ jobs:
       - name: Baixar arquivos do jogo
         uses: actions/checkout@v5
 
-      - name: Testar descompilacao GC64
+      - name: Descompilar bytecode LuaJIT GC64 para Lua puro
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh repo clone 0o120/python-luajit-decompiler -- --depth 1
-          ls -la python-luajit-decompiler
-          python3 python-luajit-decompiler/main.py --help || true
-          python3 python-luajit-decompiler/main.py ./src/main.lua || true
+          python3 python-luajit-decompiler/luajit-decompiler.py --help || true
+          find ./src -type f -name "*.lua" | while read f; do
+            python3 python-luajit-decompiler/luajit-decompiler.py "$f" -o "${f}.tmp" >/dev/null 2>&1 && [ -s "${f}.tmp" ] && mv "${f}.tmp" "$f" || rm -f "${f}.tmp"
+          done
+          echo "=== Conteudo de main.lua ==="
+          head -n 50 ./src/main.lua || true
 
       - name: Baixar Cocos2d-x 3.17.2 e bibliotecas completas
         env:
