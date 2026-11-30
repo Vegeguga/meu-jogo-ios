@@ -32,7 +32,7 @@ jobs:
           cp libluajit.a ../../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
           cp *.h ../../cocos2d-x/external/lua/luajit/include/
 
-      - name: Configurar jogo, neutralizar Android (luaj) e ajustar Xcode
+      - name: Configurar jogo, neutralizar Android (luaj) e ativar alerta de erro na tela
         run: |
           rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
           cp -r ./res cocos2d-x/tests/lua-empty-test/res
@@ -41,10 +41,63 @@ jobs:
           cat << 'EOF' > cocos2d-x/tests/lua-empty-test/src/cocos/cocos2d/luaj.lua
           local luaj = {}
           function luaj.callStaticMethod(className, methodName, args, sig)
-              print("luaj ignorado no iOS:", className, methodName)
               return true, ""
           end
           return luaj
+          EOF
+          cat << 'EOF' > cocos2d-x/tests/lua-empty-test/project/Classes/AppDelegate.cpp
+          #include "AppDelegate.h"
+          #include "scripting/lua-bindings/manual/CCLuaEngine.h"
+          #include "cocos2d.h"
+          #include "scripting/lua-bindings/manual/lua_module_register.h"
+
+          USING_NS_CC;
+
+          AppDelegate::AppDelegate() {}
+          AppDelegate::~AppDelegate() {}
+
+          void AppDelegate::initGLContextAttrs() {
+              GLContextAttrs glContextAttrs = {8, 8, 8, 8, 24, 8, 0};
+              GLView::setGLContextAttrs(glContextAttrs);
+          }
+
+          bool AppDelegate::applicationDidFinishLaunching() {
+              auto engine = LuaEngine::getInstance();
+              ScriptEngineManager::getInstance()->setScriptEngine(engine);
+              lua_State* L = engine->getLuaStack()->getLuaState();
+              lua_module_register(L);
+
+              FileUtils::getInstance()->addSearchPath("src");
+              FileUtils::getInstance()->addSearchPath("res");
+
+              std::string path = FileUtils::getInstance()->fullPathForFilename("main.lua");
+              if (path.empty() || !FileUtils::getInstance()->isFileExist("main.lua")) {
+                  MessageBox("Arquivo main.lua NAO encontrado no bundle!", "Erro de Arquivo");
+                  return true;
+              }
+
+              int status = luaL_loadfile(L, path.c_str());
+              if (status != 0) {
+                  const char* err = lua_tostring(L, -1);
+                  MessageBox(err ? err : "Erro desconhecido ao carregar main.lua", "Erro LoadFile");
+                  return true;
+              }
+
+              if (lua_pcall(L, 0, LUA_MULTRET, 0) != 0) {
+                  const char* err = lua_tostring(L, -1);
+                  MessageBox(err ? err : "Erro desconhecido ao executar main.lua", "Erro Execucao");
+                  return true;
+              }
+              return true;
+          }
+
+          void AppDelegate::applicationDidEnterBackground() {
+              Director::getInstance()->stopAnimation();
+          }
+
+          void AppDelegate::applicationWillEnterForeground() {
+              Director::getInstance()->startAnimation();
+          }
           EOF
           sed -i '' 's/#include "iconv.h"/#include <iconv.h>/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
           sed -i '' 's/iconv_close(_iconv)/iconv_close((iconv_t)_iconv)/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
