@@ -16,13 +16,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh repo clone Dr-MTN/luajit-decompiler -- --depth 1
-          mkdir -p src_puro
-          python3 luajit-decompiler/main.py -r ./src -o ./src_puro || true
-          if [ "$(ls -A src_puro)" ]; then
-            rm -rf ./src
-            mv ./src_puro ./src
-          fi
-          head -n 25 ./src/main.lua || true
+          find ./src -type f -name "*.lua" | while read f; do
+            python3 luajit-decompiler/main.py -f "$f" -o "${f}.tmp" >/dev/null 2>&1 && [ -s "${f}.tmp" ] && mv "${f}.tmp" "$f" || rm -f "${f}.tmp"
+          done
+          echo "=== Conteudo de main.lua ==="
+          head -n 30 ./src/main.lua || true
 
       - name: Baixar Cocos2d-x 3.17.2 e bibliotecas completas
         env:
@@ -66,4 +64,3 @@ jobs:
         with:
           name: MeuJogo-IPA
           path: MeuJogo.ipa
-
