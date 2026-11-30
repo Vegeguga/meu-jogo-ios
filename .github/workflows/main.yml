@@ -1,0 +1,51 @@
+name: Gerar IPA Cocos2d-x
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-13
+
+    steps:
+      - name: Baixar arquivos do jogo
+        uses: actions/checkout@v4
+
+      - name: Instalar Python 2 e baixar Cocos2d-x 3.17.2
+        run: |
+          brew install python@2 || true
+          curl -L -o cocos2d-x.zip https://cocos2d-x.org
+          unzip -q cocos2d-x.zip
+          cd cocos2d-x-3.17.2
+          python setup.py <<< $'\n\n\n'
+
+      - name: Criar projeto iOS e configurar senha XXTEA
+        run: |
+          ./cocos2d-x-3.17.2/tools/cocos2d-console/bin/cocos new MeuJogo -p com.playwhale.meujogo -l lua -d ./build_proj
+          rm -rf ./build_proj/MeuJogo/res ./build_proj/MeuJogo/src
+          cp -r ./res ./build_proj/MeuJogo/res
+          cp -r ./src ./build_proj/MeuJogo/src
+          sed -i '' 's/stack->setXXTEAKeyAndSign("2dxLua", strlen("2dxLua"), "XXTEA", strlen("XXTEA"));/stack->setXXTEAKeyAndSign("hapyfish", strlen("hapyfish"), "playwhale", strlen("playwhale"));/g' ./build_proj/MeuJogo/Frameworks/runtime-src/Classes/AppDelegate.cpp
+
+      - name: Compilar para iOS (Xcode)
+        run: |
+          xcodebuild -project ./build_proj/MeuJogo/Frameworks/runtime-src/proj.ios_mac/MeuJogo.xcodeproj \
+            -scheme "MeuJogo-mobile" \
+            -configuration Release \
+            -sdk iphoneos \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            CONFIGURATION_BUILD_DIR="$PWD/output"
+
+      - name: Empacotar em .ipa
+        run: |
+          mkdir -p Payload
+          cp -r output/MeuJogo-mobile.app Payload/
+          zip -r MeuJogo.ipa Payload
+
+      - name: Disponibilizar .ipa para download
+        uses: actions/upload-artifact@v4
+        with:
+          name: MeuJogo-IPA
+          path: MeuJogo.ipa
