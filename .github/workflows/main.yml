@@ -11,19 +11,6 @@ jobs:
       - name: Baixar arquivos do jogo
         uses: actions/checkout@v5
 
-      - name: Descompilar bytecode LuaJIT GC64 para Lua puro
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh repo clone 0o120/python-luajit-decompiler -- --depth 1
-          mkdir -p src_puro
-          python3 python-luajit-decompiler/luajit-decompiler.py -o ./src_puro -e .lua -f -w 4 ./src || true
-          cp -rn ./src/* ./src_puro/
-          rm -rf ./src
-          mv ./src_puro ./src
-          echo "=== Conteudo de main.lua ==="
-          head -n 60 ./src/main.lua || true
-
       - name: Baixar Cocos2d-x 3.17.2 e bibliotecas completas
         env:
           GH_TOKEN: ${{ github.token }}
@@ -32,11 +19,33 @@ jobs:
           gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
           cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 
-      - name: Configurar jogo e compatibilidade Xcode
+      - name: Compilar LuaJIT 2.1 com GC64 para iOS (arm64)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
+          cd LuaJIT
+          ISDKP=$(xcrun --sdk iphoneos --show-sdk-path)
+          ICC=$(xcrun --sdk iphoneos --find clang)
+          ISDKF="-arch arm64 -isysroot $ISDKP -miphoneos-version-min=12.0"
+          make HOST_CC="clang" CROSS="$(dirname $ICC)/" TARGET_FLAGS="$ISDKF" TARGET_SYS=iOS XCFLAGS="-DLUAJIT_ENABLE_GC64" libluajit.a
+          cp src/libluajit.a ../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
+          cp src/*.h ../cocos2d-x/external/lua/luajit/include/
+
+      - name: Configurar jogo, neutralizar Android (luaj) e ajustar Xcode
         run: |
           rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
           cp -r ./res cocos2d-x/tests/lua-empty-test/res
           cp -r ./src cocos2d-x/tests/lua-empty-test/src
+          mkdir -p cocos2d-x/tests/lua-empty-test/src/cocos/cocos2d
+          cat << 'EOF' > cocos2d-x/tests/lua-empty-test/src/cocos/cocos2d/luaj.lua
+          local luaj = {}
+          function luaj.callStaticMethod(className, methodName, args, sig)
+              print("luaj ignorado no iOS:", className, methodName)
+              return true, ""
+          end
+          return luaj
+          EOF
           sed -i '' 's/#include "iconv.h"/#include <iconv.h>/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
           sed -i '' 's/iconv_close(_iconv)/iconv_close((iconv_t)_iconv)/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
           sed -i '' 's/iconv(_iconv,/iconv((iconv_t)_iconv,/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
