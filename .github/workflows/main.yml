@@ -9,7 +9,7 @@ jobs:
 
     steps:
       - name: Baixar arquivos do jogo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Baixar Cocos2d-x 3.17.2 oficial
         run: |
