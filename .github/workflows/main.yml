@@ -30,6 +30,7 @@ jobs:
           cp -r ./res MeuJogo/res
           cp -r ./src MeuJogo/src
           sed -i '' 's/stack->setXXTEAKeyAndSign("2dxLua", strlen("2dxLua"), "XXTEA", strlen("XXTEA"));/stack->setXXTEAKeyAndSign("hapyfish", strlen("hapyfish"), "playwhale", strlen("playwhale"));/g' MeuJogo/frameworks/runtime-src/Classes/AppDelegate.cpp
+          sed -i '' 's/#define USE_RUNTIME_DEBUGGER 1/#define USE_RUNTIME_DEBUGGER 0/g' MeuJogo/frameworks/runtime-src/Classes/AppDelegate.cpp
 
       - name: Compilar para iOS (Xcode)
         run: |
@@ -40,6 +41,8 @@ jobs:
             -sdk iphoneos \
             ARCHS=arm64 \
             IPHONEOS_DEPLOYMENT_TARGET=12.0 \
+            GCC_PREPROCESSOR_DEFINITIONS='$(inherited) NDEBUG=1 COCOS2D_DEBUG=0' \
+            HEADER_SEARCH_PATHS='$(inherited) "$(SRCROOT)/../../cocos2d-x/external" "$(SRCROOT)/../../cocos2d-x/external/json"' \
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO \
@@ -56,3 +59,4 @@ jobs:
         with:
           name: MeuJogo-IPA
           path: MeuJogo.ipa
+
