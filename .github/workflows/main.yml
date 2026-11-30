@@ -35,15 +35,17 @@ jobs:
 
       - name: Compilar para iOS (Xcode)
         run: |
+          set -o pipefail
           xcodebuild -project MeuJogo/frameworks/runtime-src/proj.ios_mac/HelloLua.xcodeproj \
             -scheme "HelloLua-mobile" \
             -configuration Release \
             -sdk iphoneos \
             ARCHS=arm64 \
+            IPHONEOS_DEPLOYMENT_TARGET=12.0 \
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO \
-            CONFIGURATION_BUILD_DIR="$PWD/output"
+            CONFIGURATION_BUILD_DIR="$PWD/output" | tee build.log || (grep -i "error:" build.log | tail -n 25 && exit 1)
 
       - name: Empacotar em .ipa
         run: |
