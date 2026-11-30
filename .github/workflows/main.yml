@@ -30,7 +30,7 @@ jobs:
       - name: Compilar para iOS (Xcode)
         run: |
           set -o pipefail
-          xcodebuild -project cocos2d-x/tests/lua-empty-test/project/proj.ios_mac/lua-empty-test.xcodeproj \
+          xcodebuild -project cocos2d-x/build/cocos2d_tests.xcodeproj \
             -scheme "lua-empty-test iOS" \
             -configuration Release \
             -sdk iphoneos \
@@ -52,3 +52,4 @@ jobs:
         with:
           name: MeuJogo-IPA
           path: MeuJogo.ipa
+
