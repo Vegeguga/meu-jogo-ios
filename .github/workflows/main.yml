@@ -11,28 +11,33 @@ jobs:
       - name: Baixar arquivos do jogo
         uses: actions/checkout@v4
 
-      - name: Instalar Python 2 e baixar Cocos2d-x 3.17.2
+      - name: Baixar Cocos2d-x 3.17.2 oficial
         run: |
-          brew install python@2 || true
-          curl -L -o cocos2d-x.zip https://cocos2d-x.org
-          unzip -q cocos2d-x.zip
-          cd cocos2d-x-3.17.2
-          python setup.py <<< $'\n\n\n'
+          git clone --depth 1 --branch cocos2d-x-3.17.2 https://github.com
+          cd cocos2d-x
+          git submodule update --init --depth 1
+          python3 download-deps.py --remove-download=yes <<< $'y\n'
 
-      - name: Criar projeto iOS e configurar senha XXTEA
+      - name: Montar projeto iOS e configurar senha XXTEA
         run: |
-          ./cocos2d-x-3.17.2/tools/cocos2d-console/bin/cocos new MeuJogo -p com.playwhale.meujogo -l lua -d ./build_proj
-          rm -rf ./build_proj/MeuJogo/res ./build_proj/MeuJogo/src
-          cp -r ./res ./build_proj/MeuJogo/res
-          cp -r ./src ./build_proj/MeuJogo/src
-          sed -i '' 's/stack->setXXTEAKeyAndSign("2dxLua", strlen("2dxLua"), "XXTEA", strlen("XXTEA"));/stack->setXXTEAKeyAndSign("hapyfish", strlen("hapyfish"), "playwhale", strlen("playwhale"));/g' ./build_proj/MeuJogo/Frameworks/runtime-src/Classes/AppDelegate.cpp
+          mkdir -p MeuJogo
+          cp -r cocos2d-x/templates/lua-template-default/* MeuJogo/
+          mkdir -p MeuJogo/frameworks/cocos2d-x
+          cp -r cocos2d-x/cocos MeuJogo/frameworks/cocos2d-x/
+          cp -r cocos2d-x/external MeuJogo/frameworks/cocos2d-x/
+          cp -r cocos2d-x/extensions MeuJogo/frameworks/cocos2d-x/
+          rm -rf MeuJogo/res MeuJogo/src
+          cp -r ./res MeuJogo/res
+          cp -r ./src MeuJogo/src
+          sed -i '' 's/stack->setXXTEAKeyAndSign("2dxLua", strlen("2dxLua"), "XXTEA", strlen("XXTEA"));/stack->setXXTEAKeyAndSign("hapyfish", strlen("hapyfish"), "playwhale", strlen("playwhale"));/g' MeuJogo/frameworks/runtime-src/Classes/AppDelegate.cpp
 
       - name: Compilar para iOS (Xcode)
         run: |
-          xcodebuild -project ./build_proj/MeuJogo/Frameworks/runtime-src/proj.ios_mac/MeuJogo.xcodeproj \
-            -scheme "MeuJogo-mobile" \
+          xcodebuild -project MeuJogo/frameworks/runtime-src/proj.ios_mac/HelloLua.xcodeproj \
+            -scheme "HelloLua-mobile" \
             -configuration Release \
             -sdk iphoneos \
+            ARCHS=arm64 \
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO \
@@ -41,7 +46,7 @@ jobs:
       - name: Empacotar em .ipa
         run: |
           mkdir -p Payload
-          cp -r output/MeuJogo-mobile.app Payload/
+          cp -r output/HelloLua-mobile.app Payload/MeuJogo.app
           zip -r MeuJogo.ipa Payload
 
       - name: Disponibilizar .ipa para download
