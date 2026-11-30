@@ -11,6 +11,17 @@ jobs:
       - name: Baixar arquivos do jogo
         uses: actions/checkout@v5
 
+      - name: Descompilar bytecode LuaJIT para Lua puro
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh repo clone Dr-MTN/luajit-decompiler -- --depth 1
+          find ./src -type f -name "*.lua" | while read f; do
+            python3 luajit-decompiler/main.py -f "$f" -o "${f}.tmp" >/dev/null 2>&1 && [ -s "${f}.tmp" ] && mv "${f}.tmp" "$f" || rm -f "${f}.tmp"
+          done
+          echo "=== Conteudo de main.lua ==="
+          head -n 30 ./src/main.lua || true
+
       - name: Baixar Cocos2d-x 3.17.2 e bibliotecas completas
         env:
           GH_TOKEN: ${{ github.token }}
@@ -19,12 +30,11 @@ jobs:
           gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
           cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 
-      - name: Configurar jogo, senha XXTEA e compatibilidade Xcode
+      - name: Configurar jogo e compatibilidade Xcode
         run: |
           rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
           cp -r ./res cocos2d-x/tests/lua-empty-test/res
           cp -r ./src cocos2d-x/tests/lua-empty-test/src
-          sed -i '' 's/stack->setXXTEAKeyAndSign("2dxLua", strlen("2dxLua"), "XXTEA", strlen("XXTEA"));/stack->setXXTEAKeyAndSign("hapyfish", strlen("hapyfish"), "playwhale", strlen("playwhale"));/g' cocos2d-x/tests/lua-empty-test/project/Classes/AppDelegate.cpp
           sed -i '' 's/#include "iconv.h"/#include <iconv.h>/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
           sed -i '' 's/iconv_close(_iconv)/iconv_close((iconv_t)_iconv)/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
           sed -i '' 's/iconv(_iconv,/iconv((iconv_t)_iconv,/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
@@ -54,5 +64,3 @@ jobs:
         with:
           name: MeuJogo-IPA
           path: MeuJogo.ipa
-
-
