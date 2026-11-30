@@ -15,7 +15,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh repo clone bobs-luajit-decompiler/luajit-decompiler -- --depth 1
+          gh repo clone Dr-MTN/luajit-decompiler -- --depth 1
           mkdir -p src_puro
           python3 luajit-decompiler/main.py -r ./src -o ./src_puro || true
           if [ "$(ls -A src_puro)" ]; then
@@ -66,5 +66,4 @@ jobs:
         with:
           name: MeuJogo-IPA
           path: MeuJogo.ipa
-
 
