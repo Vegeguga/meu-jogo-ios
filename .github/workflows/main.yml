@@ -12,8 +12,10 @@ jobs:
         uses: actions/checkout@v5
 
       - name: Baixar Cocos2d-x 3.17.2 oficial
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git clone --depth 1 --branch cocos2d-x-3.17.2 https://github.com
+          gh repo clone cocos2d/cocos2d-x -- --depth 1 --branch cocos2d-x-3.17.2
           cd cocos2d-x
           git submodule update --init --depth 1
           python3 download-deps.py --remove-download=yes <<< $'y\n'
