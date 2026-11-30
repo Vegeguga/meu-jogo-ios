@@ -22,12 +22,10 @@ jobs:
 
       - name: Montar projeto iOS e configurar senha XXTEA
         run: |
-          mkdir -p MeuJogo
+          mkdir -p MeuJogo/frameworks
           cp -r cocos2d-x/templates/lua-template-default/* MeuJogo/
-          mkdir -p MeuJogo/frameworks/cocos2d-x
-          cp -r cocos2d-x/cocos MeuJogo/frameworks/cocos2d-x/
-          cp -r cocos2d-x/external MeuJogo/frameworks/cocos2d-x/
-          cp -r cocos2d-x/extensions MeuJogo/frameworks/cocos2d-x/
+          rm -rf MeuJogo/frameworks/cocos2d-x
+          mv cocos2d-x MeuJogo/frameworks/cocos2d-x
           rm -rf MeuJogo/res MeuJogo/src
           cp -r ./res MeuJogo/res
           cp -r ./src MeuJogo/src
