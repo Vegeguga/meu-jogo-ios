@@ -16,12 +16,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh repo clone 0o120/python-luajit-decompiler -- --depth 1
-          python3 python-luajit-decompiler/luajit-decompiler.py --help || true
-          find ./src -type f -name "*.lua" | while read f; do
-            python3 python-luajit-decompiler/luajit-decompiler.py "$f" -o "${f}.tmp" >/dev/null 2>&1 && [ -s "${f}.tmp" ] && mv "${f}.tmp" "$f" || rm -f "${f}.tmp"
-          done
+          mkdir -p src_puro
+          python3 python-luajit-decompiler/luajit-decompiler.py -o ./src_puro -e .lua -f -w 4 ./src || true
+          cp -rn ./src/* ./src_puro/
+          rm -rf ./src
+          mv ./src_puro ./src
           echo "=== Conteudo de main.lua ==="
-          head -n 50 ./src/main.lua || true
+          head -n 60 ./src/main.lua || true
 
       - name: Baixar Cocos2d-x 3.17.2 e bibliotecas completas
         env:
