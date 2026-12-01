@@ -1,7 +1,40 @@
 #!/bin/bash
 set -e
 
-# 1. UpdaterScene.lua que entra direto no StartGame e reporta qualquer erro
+# Copia as tabelas de dados (res/enstruct, etc.) para dentro de src/ onde o jogo procura
+cp -rn res/*struct src/ 2>/dev/null || true
+
+# 1. UpdaterScene.lua e UpdaterLite.lua que entram direto no jogo e reportam qualquer erro
+cat << 'EOF' > src/module/updater/UpdaterScene.lua
+local UpdaterScene = {}
+function UpdaterScene:create()
+    local scene = cc.Scene:create()
+    local started = false
+    local function go()
+        if started then return end
+        started = true
+        xpcall(function() require("StartGame") end, function(err)
+            local msg = tostring(err) .. "\n" .. debug.traceback("", 2)
+            print("LUA ERROR: " .. msg)
+            if showNativeAlert then showNativeAlert(msg) end
+        end)
+    end
+    scene:registerScriptHandler(function(event)
+        if event == "enter" or event == "enterTransitionFinish" then
+            local sc = cc.Director:getInstance():getScheduler()
+            local id
+            id = sc:scheduleScriptFunc(function()
+                sc:unscheduleScriptEntry(id)
+                go()
+            end, 0.05, false)
+        end
+    end)
+    return scene
+end
+UpdaterScene.new = UpdaterScene.create
+return UpdaterScene
+EOF
+
 cat << 'EOF' > src/module/updater/UpdaterLite.lua
 local UpdaterLite = {}
 function UpdaterLite:create()
@@ -31,14 +64,14 @@ end
 UpdaterLite.new = UpdaterLite.create
 return UpdaterLite
 EOF
+
 gh repo clone cocos2d/cocos2d-x -- --depth 1 --branch cocos2d-x-3.17.2
 gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
 gh repo clone brimworks/lua-zlib -- --depth 1
 gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
 cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
-
-# 2. Compila o LuaJIT GC64 nativo do macOS para testar os scripts compilados do jogo aqui mesmo
+# 2. Compila o LuaJIT GC64 nativo do macOS + zlib.so para testar os scripts do jogo aqui mesmo
 cd LuaJIT/src
 MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
@@ -51,12 +84,9 @@ cp libluajit.a ../../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
 cp *.h ../../cocos2d-x/external/lua/luajit/include/
 cd ../..
 
-echo "=== FORMATO LOCALWORDS ==="
-file res/enstruct/localWords.lua || true
-xxd -l 64 res/enstruct/localWords.lua || true
+clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
 
 # 3. Teste completo do jogo no GitHub Actions (roda shim + main + UpdaterScene + StartGame)
-clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
 ./luajit_host -e '
   package.path = "src/?.lua;src/?/init.lua;" .. package.path
   local scheduled = {}
@@ -76,6 +106,7 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       getRunningScene = function() return dummy() end,
       runWithScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
       replaceScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
+      getOpenGLView = function() return dummy() end,
       getWinSize = function() return {width=1280, height=720} end,
       getVisibleSize = function() return {width=1280, height=720} end,
       getVisibleOrigin = function() return {x=0, y=0} end
