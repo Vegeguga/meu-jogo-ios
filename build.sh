@@ -73,7 +73,6 @@ gh repo clone brimworks/lua-zlib -- --depth 1
 gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
 cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
-
 cd LuaJIT/src
 MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
