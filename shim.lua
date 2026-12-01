@@ -290,4 +290,3 @@ function H:start()
 end
 function H:getState() return self._st end function H:getResponseStatusCode() return self._sc end function H:getResponseString() return self._res end function H:getResponseData() return self._res end function H:getErrorCode() return self._sc==0 and -1 or 0 end function H:getErrorMessage() return "" end
 cc.HTTPRequest=H; network.createHTTPRequest=function(c,u,m) return H:createWithUrl(c,u,m) end; cc.network=network
-
