@@ -39,39 +39,117 @@ require=function(m)
   return r
 end
 
-local function try_decode_file(mod, path)
-  local ok_ls, LS = pcall(_req, "utils.LoaderStruct")
-  if ok_ls and type(LS)=="table" then
-    local short = mod:gsub("^struct%.", ""):gsub("^languages%.config%.", "")
-    for _, name in ipairs({short, mod, path}) do
-      for _, fn in pairs(LS) do
-        if type(fn)=="function" then
-          local ok, res = pcall(fn, LS, name)
-          if ok and type(res)=="table" then return function() return res end end
-          local ok2, res2 = pcall(fn, name)
-          if ok2 and type(res2)=="table" then return function() return res2 end end
-        end
-      end
+local bit=require("bit")
+local band,bxor,lshift,rshift=bit.band,bit.bxor,bit.lshift,bit.rshift
+local b64c='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'
+local b64m={} for i=1,64 do b64m[b64c:byte(i)]=i-1 end
+
+local function real_b64dec(data)
+  if type(data)~="string" then return "" end
+  local out,acc,bits={},0,0
+  for i=1,#data do
+    local v=b64m[data:byte(i)]
+    if v then
+      acc=acc*64+v; bits=bits+6
+      if bits>=8 then bits=bits-8; out[#out+1]=string.char(band(rshift(acc,bits),255)) end
     end
   end
-  return function() return {} end
+  return table.concat(out)
 end
 
-table.insert(package.loaders,2,function(mod)
-  local rel=mod:gsub('%.','/')..'.lua'
-  for _,prefix in ipairs({'src/','res/en/','res/'}) do
-    local path=prefix..rel
-    local f=io.open(path,'rb')
-    if f then
-      local raw=f:read('*a'); f:close()
-      if raw and #raw>16 and raw:sub(1,3)~='\x1bLJ' and raw:match('^[A-Za-z0-9+/=\r\n]+$') then
-        return try_decode_file(mod, path)
-      end
-      break
-    end
+local function real_b64enc(data)
+  if type(data)~="string" then return "" end
+  local out={}
+  for i=1,#data,3 do
+    local a,b,c=data:byte(i),data:byte(i+1),data:byte(i+2)
+    local n=(a or 0)*65536+(b or 0)*256+(c or 0)
+    out[#out+1]=b64c:sub(band(rshift(n,18),63)+1,band(rshift(n,18),63)+1)
+    out[#out+1]=b64c:sub(band(rshift(n,12),63)+1,band(rshift(n,12),63)+1)
+    out[#out+1]=b and b64c:sub(band(rshift(n,6),63)+1,band(rshift(n,6),63)+1) or "="
+    out[#out+1]=c and b64c:sub(band(n,63)+1,band(n,63)+1) or "="
   end
-end)
+  return table.concat(out)
+end
 
+local function str2longs(s,w)
+  local n=math.ceil(#s/4)
+  local v={}
+  for i=1,n do
+    local o=(i-1)*4
+    v[i]=(s:byte(o+1) or 0)+lshift(s:byte(o+2) or 0,8)+lshift(s:byte(o+3) or 0,16)+lshift(s:byte(o+4) or 0,24)
+  end
+  if w then v[n+1]=#s end
+  return v
+end
+
+local function longs2str(v,w)
+  local n=#v
+  local m=(n-1)*4
+  if w then
+    local l=v[n]
+    if l<m-3 or l>m then return "" end
+    m=l; n=n-1
+  end
+  local out={}
+  for i=1,n do
+    local x=v[i]
+    out[i]=string.char(band(x,255),band(rshift(x,8),255),band(rshift(x,16),255),band(rshift(x,24),255))
+  end
+  local s=table.concat(out)
+  return w and s:sub(1,m) or s
+end
+
+local function real_xxtea_dec(data,key)
+  if type(data)~="string" or #data==0 then return "" end
+  key=tostring(key or "")
+  if #key<16 then key=key..string.rep("\0",16-#key) end
+  local v=str2longs(data,false)
+  local k=str2longs(key:sub(1,16),false)
+  local n=#v
+  if n<2 then return data end
+  local z,y,delta=v[n],v[1],0x9E3779B9
+  local q=math.floor(6+52/n)
+  local sum=band(q*delta,0xFFFFFFFF)
+  while sum~=0 do
+    local e=band(rshift(sum,2),3)
+    for p=n,2,-1 do
+      z=v[p-1]
+      local mx=bxor(bxor(rshift(z,5),lshift(y,2))+bxor(rshift(y,3),lshift(z,4)),bxor(sum,y)+bxor(k[bxor(band(p-1,3),e)+1],z))
+      y=band(v[p]-mx,0xFFFFFFFF); v[p]=y
+    end
+    z=v[n]
+    local mx=bxor(bxor(rshift(z,5),lshift(y,2))+bxor(rshift(y,3),lshift(z,4)),bxor(sum,y)+bxor(k[bxor(0,e)+1],z))
+    y=band(v[1]-mx,0xFFFFFFFF); v[1]=y
+    sum=band(sum-delta,0xFFFFFFFF)
+  end
+  return longs2str(v,true)
+end
+
+local function real_xxtea_enc(data,key)
+  if type(data)~="string" or #data==0 then return "" end
+  key=tostring(key or "")
+  if #key<16 then key=key..string.rep("\0",16-#key) end
+  local v=str2longs(data,true)
+  local k=str2longs(key:sub(1,16),false)
+  local n=#v
+  local z,y,delta,sum=v[n],v[1],0x9E3779B9,0
+  local q=math.floor(6+52/n)
+  while q>0 do
+    q=q-1; sum=band(sum+delta,0xFFFFFFFF)
+    local e=band(rshift(sum,2),3)
+    for p=1,n-1 do
+      y=v[p+1]
+      local mx=bxor(bxor(rshift(z,5),lshift(y,2))+bxor(rshift(y,3),lshift(z,4)),bxor(sum,y)+bxor(k[bxor(band(p-1,3),e)+1],z))
+      z=band(v[p]+mx,0xFFFFFFFF); v[p]=z
+    end
+    y=v[1]
+    local mx=bxor(bxor(rshift(z,5),lshift(y,2))+bxor(rshift(y,3),lshift(z,4)),bxor(sum,y)+bxor(k[bxor(band(n-1,3),e)+1],z))
+    z=band(v[n]+mx,0xFFFFFFFF); v[n]=z
+  end
+  return longs2str(v,false)
+end
+
+_G._REAL_CR={md5=function() return "00000000000000000000000000000000" end,encodeBase64=real_b64enc,decodeBase64=real_b64dec,encryptXXTEA=real_xxtea_enc,decryptXXTEA=real_xxtea_dec,encryptAES256=function(p) return tostring(p or "") end,decryptAES256=function(c) return tostring(c or "") end}
 function string.split(s,d)
   s,d=tostring(s),tostring(d) if d=="" then return false end
   local p,a=0,{}
@@ -90,6 +168,7 @@ LUACLEAR=setmetatable({},{__call=function(_,...) return ... end,__index=function
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 SDKUtil=setmetatable({callOCInterface=function() return "0" end,getSouceKeyData=function() return "0" end,getMetaDataByKey=function() return "0" end,getUniquePsuedoID=function() return "offline-device" end,getGoogleAAID=function() return "offline-device" end},{__index=function() return function() return "0" end end})
 package.preload["SDKUtil"]=function() return SDKUtil end
+
 LuaObjcBridge=LuaObjcBridge or cc.LuaObjcBridge or {callStaticMethod=function(c,m,a)
   local s=tostring(m)
   if s:find("Version") or s:find("version") then return true,"1.0.2" end
@@ -103,7 +182,7 @@ cc.LuaJavaBridge=LuaJavaBridge
 cc.Native=cc.Native or {showAlert=showAlert,createAlert=function() end,addAlertButton=function() end,removeAlert=function() end,getOpenUDID=function() return "0000000000000000" end,getDeviceName=function() return "iPhone" end,vibrate=function() end}
 cc.Network=cc.Network or {isLocalWiFiAvailable=function() return true end,isInternetConnectionAvailable=function() return true end,getInternetConnectionStatus=function() return 1 end}
 
-local cr={md5=function() return "00000000000000000000000000000000" end,encodeBase64=function(s) return tostring(s or "") end,decodeBase64=function(s) return tostring(s or "") end,encryptXXTEA=function(p) return tostring(p or "") end,decryptXXTEA=function(c) return tostring(c or "") end,encryptAES256=function(p) return tostring(p or "") end,decryptAES256=function(c) return tostring(c or "") end}
+local cr=_G._REAL_CR
 crypto=cr; cc.Crypto=cr; Crypto=cr; package.preload["Crypto"]=function() return cr end
 
 if not cc.AssetsManagerEx then
@@ -211,3 +290,4 @@ function H:start()
 end
 function H:getState() return self._st end function H:getResponseStatusCode() return self._sc end function H:getResponseString() return self._res end function H:getResponseData() return self._res end function H:getErrorCode() return self._sc==0 and -1 or 0 end function H:getErrorMessage() return "" end
 cc.HTTPRequest=H; network.createHTTPRequest=function(c,u,m) return H:createWithUrl(c,u,m) end; cc.network=network
+
