@@ -101,10 +101,22 @@ cd ../..
   local ok1, err1 = pcall(dofile, "src/main.lua")
   if not ok1 then print(">>> ERRO NO MAIN.LUA: " .. tostring(err1)) end
 
-  print("--- 3. Rodando timers agendados (UpdaterScene -> StartGame) ---")
-  for i = 1, #scheduled do
-    local ok2, err2 = pcall(scheduled[i])
-    if not ok2 then print(">>> ERRO NO TIMER " .. i .. ": " .. tostring(err2)) end
+  print("--- 3. Rodando timers agendados ---")
+  local idx = 1
+  while idx <= #scheduled do
+    local ok2, err2 = pcall(scheduled[idx])
+    if not ok2 then print(">>> ERRO NO TIMER " .. idx .. ": " .. tostring(err2)) end
+    idx = idx + 1
+  end
+
+  print("--- 4. Testando StartGame direto ---")
+  local ok3, err3 = pcall(require, "StartGame")
+  if not ok3 then print(">>> ERRO NO STARTGAME: " .. tostring(err3)) end
+
+  while idx <= #scheduled do
+    local ok4, err4 = pcall(scheduled[idx])
+    if not ok4 then print(">>> ERRO NO TIMER POS-STARTGAME " .. idx .. ": " .. tostring(err4)) end
+    idx = idx + 1
   end
 
   print("=== FIM DO TESTE NO ACTIONS ===")
