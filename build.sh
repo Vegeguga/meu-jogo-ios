@@ -102,7 +102,8 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       getRunningScene = function() return dummy() end,
       runWithScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
       replaceScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
-      getOpenGLView = function() return dummy() end,
+            getOpenGLView = function() return setmetatable({getFrameSize=function() return {width=1280,height=720} end}, dummy_mt) end,
+
       getWinSize = function() return {width=1280, height=720} end,
       getVisibleSize = function() return {width=1280, height=720} end,
       getVisibleOrigin = function() return {x=0, y=0} end
