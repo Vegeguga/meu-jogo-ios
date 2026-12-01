@@ -14,23 +14,30 @@ function __G__TRACKBACK__(m)
   return m
 end
 
-local java_calls={}
+local app_logs={}
+local function add_log(s)
+  table.insert(app_logs, tostring(s):sub(1,80))
+  if #app_logs > 8 then table.remove(app_logs, 1) end
+end
+
+local old_print=print
+print=function(...)
+  local t={}
+  for i=1,select("#",...) do t[i]=tostring(select(i,...)) end
+  add_log("P: "..table.concat(t," "))
+  old_print(...)
+end
+
 local function jcall(cls,mth,args,sig)
   local m=tostring(mth)
   local astr=""
   if type(args)=="table" then
-    for i,v in ipairs(args) do
-      if type(v)=="function" then
-        astr=astr.."[fn]"
-        v('{"code":0,"channel":"0","version":"1.0.0"}')
-      else
-        astr=astr..tostring(v):sub(1,30)..","
-      end
+    for _,v in ipairs(args) do
+      if type(v)=="function" then v('{"code":0,"channel":"0","version":"1.0.0"}')
+      else astr=astr..tostring(v).." " end
     end
   end
-  if m~="printMsg" then
-    table.insert(java_calls, m.."("..astr..") -> "..tostring(sig))
-  end
+  add_log(m..": "..astr)
   if m:find("Version") or m:find("version") then return true,"1.0.0" end
   if m:find("Json") or m:find("Info") or m:find("Config") then return true,'{"code":0,"channel":"0","version":"1.0.0"}' end
   if sig and sig:sub(-1)=="Z" then return true,true end
@@ -41,6 +48,27 @@ package.preload["luaj"]=function() return {callStaticMethod=jcall} end
 package.preload["luaoc"]=package.preload["luaj"]
 luaj={callStaticMethod=jcall}
 luaoc=luaj
+
+if ccexp and ccexp.VideoPlayer then
+  local old_create=ccexp.VideoPlayer.create
+  ccexp.VideoPlayer.create=function(...)
+    local vp=old_create(...)
+    if vp and vp.addEventListener then
+      local old_add=vp.addEventListener
+      vp.addEventListener=function(self,cb)
+        old_add(self,cb)
+        if cb then
+          local s
+          s=cc.Director:getInstance():getScheduler():scheduleScriptFunc(function()
+            cc.Director:getInstance():getScheduler():unscheduleScriptEntry(s)
+            pcall(cb, self, 3)
+          end, 1.5, false)
+        end
+      end
+    end
+    return vp
+  end
+end
 
 package.preload["lfs"]=function()
   return {
@@ -86,7 +114,7 @@ network={isLocalWiFiAvailable=function() return true end,isInternetConnectionAva
 local active_reqs={}
 local H={} H.__index=H
 function H:createWithUrl(c,u,m)
-  table.insert(java_calls,"HTTP: "..tostring(u):sub(1,60))
+  add_log("HTTP: "..tostring(u))
   local r=setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
   r._xhr=cc.XMLHttpRequest:new()
   r._xhr.responseType=cc.XMLHTTPREQUEST_RESPONSE_STRING
@@ -109,7 +137,7 @@ function H:start()
     self._sc=x.status or 0
     self._res=x.response or ""
     self._st=(self._sc>=200 and self._sc<400) and 3 or 5
-    table.insert(java_calls,"RESP("..tostring(self._sc).."): "..tostring(self._res):sub(1,50))
+    add_log("RESP("..tostring(self._sc).."): "..tostring(self._res))
     if self._cb then self._cb({name=(self._st==3)and"completed"or"failed",request=self}) end
   end)
   local b=self._pd or (#self._pv>0 and table.concat(self._pv,"&") or nil)
@@ -129,6 +157,6 @@ local sid
 sid=cc.Director:getInstance():getScheduler():scheduleScriptFunc(function()
   cc.Director:getInstance():getScheduler():unscheduleScriptEntry(sid)
   if showNativeAlert then
-    showNativeAlert("Chamadas SDK/Rede:\n"..table.concat(java_calls,"\n"))
+    showNativeAlert("Logs do Jogo:\n"..table.concat(app_logs,"\n"))
   end
 end, 6, false)
