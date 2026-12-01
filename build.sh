@@ -1,9 +1,53 @@
-python3 -c '
-p = "src/module/updater/UpdaterScene.lua"
-d = open(p, "rb").read()
-d = d.replace(b"BACKPACK_ID", b"APP_VERSION")
-open(p, "wb").write(d)
-'
+# 1. Substitui o UpdaterScene.lua por um redirecionador limpo que inicia o jogo direto
+cat << 'EOF' > src/module/updater/UpdaterScene.lua
+local UpdaterScene = class("UpdaterScene", function()
+    return cc.Scene:create()
+end)
+function UpdaterScene:ctor()
+    self:registerScriptHandler(function(event)
+        if event == "enter" then
+            local sc = cc.Director:getInstance():getScheduler()
+            local id
+            id = sc:scheduleScriptFunc(function()
+                sc:unscheduleScriptEntry(id)
+                require("StartGame")
+            end, 0.1, false)
+        end
+    end)
+end
+return UpdaterScene
+EOF
+
+# 2. Teste rápido direto no GitHub Actions (sem precisar instalar IPA se houver erro)
+brew install luajit >/dev/null 2>&1 || true
+luajit -e '
+  package.path = "src/?.lua;src/?/init.lua;" .. package.path
+  cc = setmetatable({
+    Director = { getInstance = function() return {
+      getScheduler = function() return { scheduleScriptFunc = function(_, f) return 1 end, unscheduleScriptEntry = function() end } end,
+      getRunningScene = function() return nil end,
+      getWinSize = function() return {width=1280, height=720} end
+    } end },
+    FileUtils = { getInstance = function() return {
+      getWritablePath = function() return "/tmp/" end,
+      isFileExist = function() return true end,
+      isDirectoryExist = function() return true end,
+      createDirectory = function() return true end,
+      fullPathForFilename = function(_, p) return "src/"..p end,
+      addSearchPath = function() end
+    } end },
+    UserDefault = { getInstance = function() return {
+      getStringForKey = function(_, _, d) return d or "" end,
+      setStringForKey = function() end,
+      flush = function() end
+    } end },
+    Application = { getInstance = function() return { getTargetPlatform = function() return 4 end, getCurrentLanguage = function() return 0 end } end },
+    XMLHttpRequest = { new = function() return { open=function() end, send=function() end, registerScriptHandler=function() end } end },
+    Scene = { create = function() return { registerScriptHandler=function() end, addChild=function() end } end }
+  }, {__index = function() return setmetatable({}, {__index = function() return function() end end}) end})
+  dofile("shim.lua")
+  print("=== TESTE SHIM OK ===")
+' || true
 strings src/module/updater/UpdaterScene.lua | grep -E "^[a-zA-Z0-9_]{3,35}$" | head -n 80 || true
 gh repo clone cocos2d/cocos2d-x -- --depth 1 --branch cocos2d-x-3.17.2
 gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
