@@ -18,24 +18,18 @@ end)
 BACKPACK_ID,CHANNEL_ID,PACK_VER="0","0","1"
 GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
 function requestGuideLog() end function requestLog() end
+function showAlert(t,m,b,cb) if cb then pcall(cb,{buttonIndex=1}) end end
+
+package.path="res/en?.lua;res/en?/init.lua;res/?.lua;res/?/init.lua;"..package.path
+pcall(function()
+  local fu=cc.FileUtils:getInstance()
+  fu:addSearchPath("res/en",true)
+  fu:addSearchPath("res",true)
+  fu:addSearchPath("src",true)
+end)
 
 local _req=require
 require=function(m)
-  table.insert(package.loaders, function(mod)
-  if mod:find("^struct%.") or mod:find("^config%.") or mod:find("^data%.") then
-    log("[STUB] "..mod)
-    print("[AUTO-STUB] modulo ausente criado: "..mod)
-    return function()
-      local mt
-      mt={__index=function(_,k)
-        if k=="id" or k=="ID" or k=="level" or k=="num" or k=="count" then return 1 end
-        return setmetatable({},mt)
-      end,__tostring=function() return "" end,__concat=function(a,b) return tostring(a)..tostring(b) end}
-      return setmetatable({},mt)
-    end
-  end
-end)
-
   log("req: "..tostring(m))
   local r=_req(m)
   BACKPACK_ID,CHANNEL_ID,PACK_VER=BACKPACK_ID or"0",CHANNEL_ID or"0",PACK_VER or"1"
@@ -51,6 +45,7 @@ end
 function string.ltrim(s) return (s:gsub("^[ \t\n\r]+","")) end
 function string.rtrim(s) return (s:gsub("[ \t\n\r]+$","")) end
 function string.trim(s) return s:rtrim():ltrim() end
+
 cc,ccui,ccs,sp=cc or {},ccui or {},ccs or {},sp or {}
 Application,UserDefault,SimpleAudioEngine=cc.Application,cc.UserDefault,cc.SimpleAudioEngine
 NotificationCenter,FileUtils,Director=cc.NotificationCenter,cc.FileUtils,cc.Director
@@ -67,29 +62,12 @@ end}
 cc.LuaObjcBridge=LuaObjcBridge
 LuaJavaBridge=LuaJavaBridge or cc.LuaJavaBridge or LuaObjcBridge
 cc.LuaJavaBridge=LuaJavaBridge
-cc.Native=cc.Native or {
-  showAlert=function(t,m,b,cb) if cb then pcall(cb,{buttonIndex=1}) end end,
-  createAlert=function() end,addAlertButton=function() end,removeAlert=function() end,
-  getOpenUDID=function() return "0000000000000000" end,getDeviceName=function() return "iPhone" end,
-  vibrate=function() end
-}
-cc.Network=cc.Network or {
-  isLocalWiFiAvailable=function() return true end,
-  isInternetConnectionAvailable=function() return true end,
-  getInternetConnectionStatus=function() return 1 end
-}
 
-local cr={
-  md5=function(s) return "00000000000000000000000000000000" end,
-  encodeBase64=function(s) return tostring(s or "") end,
-  decodeBase64=function(s) return tostring(s or "") end,
-  encryptXXTEA=function(p) return tostring(p or "") end,
-  decryptXXTEA=function(c) return tostring(c or "") end,
-  encryptAES256=function(p) return tostring(p or "") end,
-  decryptAES256=function(c) return tostring(c or "") end
-}
-crypto=cr
-package.preload["Crypto"]=function() return cr end
+cc.Native=cc.Native or {showAlert=showAlert,createAlert=function() end,addAlertButton=function() end,removeAlert=function() end,getOpenUDID=function() return "0000000000000000" end,getDeviceName=function() return "iPhone" end,vibrate=function() end}
+cc.Network=cc.Network or {isLocalWiFiAvailable=function() return true end,isInternetConnectionAvailable=function() return true end,getInternetConnectionStatus=function() return 1 end}
+
+local cr={md5=function() return "00000000000000000000000000000000" end,encodeBase64=function(s) return tostring(s or "") end,decodeBase64=function(s) return tostring(s or "") end,encryptXXTEA=function(p) return tostring(p or "") end,decryptXXTEA=function(c) return tostring(c or "") end,encryptAES256=function(p) return tostring(p or "") end,decryptAES256=function(c) return tostring(c or "") end}
+crypto=cr; package.preload["Crypto"]=function() return cr end
 
 if not cc.AssetsManagerEx then
   local AM={} AM.__index=AM
