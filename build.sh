@@ -74,6 +74,7 @@ gh repo clone brimworks/lua-zlib -- --depth 1
 gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
 cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
+
 cd LuaJIT/src
 MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
@@ -87,7 +88,6 @@ cp *.h ../../cocos2d-x/external/lua/luajit/include/
 cd ../..
 
 clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
-
 ./luajit_host -e '
   local bit = require("bit")
   local zlib = require("zlib")
@@ -136,7 +136,8 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
     local k = str2longs(key:sub(1,16))
     local n = #v
     if n < 2 then return nil end
-    local z, y, delta = v[n], v[1], 0x9E3779B9
+    local first = 1
+    local z, y, delta = v[n], v[first], 0x9E3779B9
     local q = math.floor(6 + 52/n)
     local sum = band(q * delta, 0xFFFFFFFF)
     while sum ~= 0 do
@@ -148,20 +149,21 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       end
       z = v[n]
       local mx = bxor(bxor(rshift(z,5),lshift(y,2)) + bxor(rshift(y,3),lshift(z,4)), bxor(sum,y) + bxor(k[bxor(0,e)+1],z))
-      y = band(v[1] - mx, 0xFFFFFFFF); v[1] = y
+      y = band(v[first] - mx, 0xFFFFFFFF); v[first] = y
       sum = band(sum - delta, 0xFFFFFFFF)
     end
     return longs2str(v)
   end
 
   local key = "dfesd3434lf#%#$99874#$@ff"
-  local p = io.popen("find src/struct src/languages -name \"*.lua\"")
-  local count = 0
+  local p = io.popen("find src/struct src/languages -type f -name \"*.lua\" 2>/dev/null")
+  local count, total = 0, 0
   for path in p:lines() do
+    total = total + 1
     local f = io.open(path, "rb")
     if f then
       local raw = f:read("*a"); f:close()
-      if raw and #raw > 16 and raw:sub(1,3) ~= "\x1bLJ" and raw:match("^[A-Za-z0-9+/=\r\n]+$") then
+      if raw and #raw > 16 and raw:sub(1,3) ~= "\x1bLJ" then
         local dec = b64dec(raw)
         local xx = xxtea_dec(dec, key)
         if xx then
@@ -170,13 +172,17 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
             local wf = io.open(path, "wb")
             wf:write(plain); wf:close()
             count = count + 1
+          elseif count == 0 then
+            print("DEBUG inflate falhou em:", path, tostring(plain))
           end
+        elseif count == 0 then
+          print("DEBUG xxtea falhou em:", path, "dec_len=", #dec)
         end
       end
     end
   end
   p:close()
-  print("=== ARQUIVOS DESCRIPTOGRAFADOS COM SUCESSO: " .. count .. " ===")
+  print("=== TOTAL ENCONTRADOS:", total, "| DESCRIPTOGRAFADOS:", count, "===")
 ' > teste_actions.log 2>&1 || true
 
 ./luajit_host -e '
