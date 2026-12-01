@@ -1,4 +1,5 @@
 set -e
+strings src/module/updater/UpdaterScene.lua | grep -E "^[a-zA-Z0-9_]{3,35}$" | tail -n 80 || true
 gh repo clone cocos2d/cocos2d-x -- --depth 1 --branch cocos2d-x-3.17.2
 gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
 gh repo clone brimworks/lua-zlib -- --depth 1
