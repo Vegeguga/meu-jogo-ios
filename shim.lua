@@ -49,7 +49,7 @@ function string.trim(s) return s:rtrim():ltrim() end
 cc,ccui,ccs,sp=cc or {},ccui or {},ccs or {},sp or {}
 Application,UserDefault,SimpleAudioEngine=cc.Application,cc.UserDefault,cc.SimpleAudioEngine
 NotificationCenter,FileUtils,Director=cc.NotificationCenter,cc.FileUtils,cc.Director
-LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
+LUACLEAR=setmetatable({},{__call=function(_,...) return ... end,__index=function() return function(_,...) return ... end end})
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 SDKUtil=setmetatable({callOCInterface=function() return "0" end,getSouceKeyData=function() return "0" end,getMetaDataByKey=function() return "0" end,getUniquePsuedoID=function() return "offline-device" end,getGoogleAAID=function() return "offline-device" end},{__index=function() return function() return "0" end end})
 package.preload["SDKUtil"]=function() return SDKUtil end
