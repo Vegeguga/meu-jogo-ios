@@ -103,6 +103,7 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       runWithScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
       replaceScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
             getOpenGLView = function() return setmetatable({getFrameSize=function() return {width=1280,height=720} end}, dummy_mt) end,
+      getActionManager = function() return dummy() end,
 
       getWinSize = function() return {width=1280, height=720} end,
       getVisibleSize = function() return {width=1280, height=720} end,
@@ -116,6 +117,9 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       fullPathForFilename = function(_, p) return "src/"..tostring(p) end,
       getStringFromFile = function(_, p) local f=io.open(p,"rb") or io.open("src/"..p,"rb") or io.open("res/en/"..p,"rb") or io.open("res/"..p,"rb") if f then local c=f:read("*a") f:close() return c end return "" end,
       addSearchPath = function() end
+            getSearchPaths = function() return {"res/en", "res", "src"} end,
+      setSearchPaths = function() end
+
     } end },
     UserDefault = { getInstance = function() return {
       getStringForKey = function(_, _, d) return d or "" end,
