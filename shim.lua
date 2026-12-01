@@ -60,6 +60,38 @@ LUACLEAR=setmetatable({},{__index=function() return function() return "" end end
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 SDKUtil=setmetatable({callOCInterface=function() return "0" end,getSouceKeyData=function() return "0" end,getMetaDataByKey=function() return "0" end,getUniquePsuedoID=function() return "offline-device" end,getGoogleAAID=function() return "offline-device" end},{__index=function() return function() return "0" end end})
 package.preload["SDKUtil"]=function() return SDKUtil end
+cc.LuaObjcBridge=cc.LuaObjcBridge or {callStaticMethod=function(c,m,a)
+  local s=tostring(m)
+  if s:find("Version") or s:find("version") then return true,"1.0.2" end
+  if s:find("Info") or s:find("Json") or s:find("Config") then return true,'{"code":0,"channel":"0","version":"1.0.2"}' end
+  return true,"0"
+end}
+cc.LuaJavaBridge=cc.LuaJavaBridge or cc.LuaObjcBridge
+
+cc.Native=cc.Native or {
+  showAlert=function(t,m,b,cb) if cb then pcall(cb,{buttonIndex=1}) end end,
+  createAlert=function() end,addAlertButton=function() end,removeAlert=function() end,
+  getOpenUDID=function() return "0000000000000000" end,getDeviceName=function() return "iPhone" end,
+  vibrate=function() end
+}
+cc.Network=cc.Network or {
+  isLocalWiFiAvailable=function() return true end,
+  isInternetConnectionAvailable=function() return true end,
+  getInternetConnectionStatus=function() return 1 end
+}
+
+local cr={
+  md5=function(s) return "00000000000000000000000000000000" end,
+  encodeBase64=function(s) return tostring(s or "") end,
+  decodeBase64=function(s) return tostring(s or "") end,
+  encryptXXTEA=function(p) return tostring(p or "") end,
+  decryptXXTEA=function(c) return tostring(c or "") end,
+  encryptAES256=function(p) return tostring(p or "") end,
+  decryptAES256=function(c) return tostring(c or "") end
+}
+crypto=cr
+package.preload["Crypto"]=function() return cr end
+
 if not cc.AssetsManagerEx then
   local AM={} AM.__index=AM
   function AM:create(m,s) return setmetatable({_m=m,_s=s},AM) end
