@@ -88,6 +88,98 @@ cd ../..
 
 clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
 
+# Descriptografa e descompacta todos os .lua cifrados (Base64 + XXTEA + zlib) para Lua puro
+./luajit_host -e '
+  local bit = require("bit")
+  local zlib = require("zlib")
+  local band, bxor, lshift, rshift = bit.band, bit.bxor, bit.lshift, bit.rshift
+  local b64c = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+  local b64m = {} for i=1,64 do b64m[b64c:byte(i)] = i-1 end
+
+  local function b64dec(data)
+    local out, acc, bits = {}, 0, 0
+    for i=1,#data do
+      local v = b64m[data:byte(i)]
+      if v then
+        acc = acc * 64 + v; bits = bits + 6
+        if bits >= 8 then bits = bits - 8; out[#out+1] = string.char(band(rshift(acc,bits),255)) end
+      end
+    end
+    return table.concat(out)
+  end
+
+  local function str2longs(s)
+    local n = math.ceil(#s/4)
+    local v = {}
+    for i=1,n do
+      local o = (i-1)*4
+      v[i] = (s:byte(o+1) or 0) + lshift(s:byte(o+2) or 0,8) + lshift(s:byte(o+3) or 0,16) + lshift(s:byte(o+4) or 0,24)
+    end
+    return v
+  end
+
+  local function longs2str(v)
+    local n = #v
+    local l = v[n]
+    local m = (n-1)*4
+    if l < m-3 or l > m then return nil end
+    local out = {}
+    for i=1,n-1 do
+      local x = v[i]
+      out[i] = string.char(band(x,255), band(rshift(x,8),255), band(rshift(x,16),255), band(rshift(x,24),255))
+    end
+    return table.concat(out):sub(1,l)
+  end
+
+  local function xxtea_dec(data, key)
+    if #key < 16 then key = key .. string.rep("\0", 16-#key) end
+    local v = str2longs(data)
+    local k = str2longs(key:sub(1,16))
+    local n = #v
+    if n < 2 then return nil end
+    local z, y, delta = v[n], v[1], 0x9E3779B9
+    local q = math.floor(6 + 52/n)
+    local sum = band(q * delta, 0xFFFFFFFF)
+    while sum ~= 0 do
+      local e = band(rshift(sum, 2), 3)
+      for p = n, 2, -1 do
+        z = v[p-1]
+        local mx = bxor(bxor(rshift(z,5),lshift(y,2)) + bxor(rshift(y,3),lshift(z,4)), bxor(sum,y) + bxor(k[bxor(band(p-1,3),e)+1],z))
+        y = band(v[p] - mx, 0xFFFFFFFF); v[p] = y
+      end
+      z = v[n]
+      local mx = bxor(bxor(rshift(z,5),lshift(y,2)) + bxor(rshift(y,3),lshift(z,4)), bxor(sum,y) + bxor(k[bxor(0,e)+1],z))
+      y = band(v[1] - mx, 0xFFFFFFFF); v[1] = y
+      sum = band(sum - delta, 0xFFFFFFFF)
+    end
+    return longs2str(v)
+  end
+
+  local key = "dfesd3434lf#%#$99874#$@ff"
+  local p = io.popen("find src res -name \"*.lua\"")
+  local count = 0
+  for path in p:lines() do
+    local f = io.open(path, "rb")
+    if f then
+      local raw = f:read("*a"); f:close()
+      if raw and #raw > 16 and raw:sub(1,3) ~= "\x1bLJ" and raw:match("^[A-Za-z0-9+/=\r\n]+$") then
+        local dec = b64dec(raw)
+        local xx = xxtea_dec(dec, key)
+        if xx then
+          local ok, plain = pcall(function() return zlib.inflate()(xx) end)
+          if ok and type(plain) == "string" and #plain > 0 then
+            local wf = io.open(path, "wb")
+            wf:write(plain); wf:close()
+            count = count + 1
+          end
+        end
+      end
+    end
+  end
+  p:close()
+  print("=== ARQUIVOS DESCRIPTOGRAFADOS COM SUCESSO: " .. count .. " ===")
+' > teste_actions.log 2>&1 || true
+
 ./luajit_host -e '
   package.path = "src/?.lua;src/?/init.lua;" .. package.path
   local scheduled = {}
@@ -187,7 +279,7 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
   end
 
   print("=== FIM DO TESTE NO ACTIONS ===")
-' > teste_actions.log 2>&1 || true
+' >> teste_actions.log 2>&1 || true
 
 rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
 cp -r ./res ./src cocos2d-x/tests/lua-empty-test/
