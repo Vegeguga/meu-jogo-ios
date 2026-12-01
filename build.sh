@@ -69,6 +69,7 @@ gh repo clone brimworks/lua-zlib -- --depth 1
 gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
 cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
+
 cd LuaJIT/src
 MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
@@ -102,9 +103,8 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       getRunningScene = function() return dummy() end,
       runWithScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
       replaceScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
-            getOpenGLView = function() return setmetatable({getFrameSize=function() return {width=1280,height=720} end}, dummy_mt) end,
+      getOpenGLView = function() return setmetatable({getFrameSize=function() return {width=1280,height=720} end}, dummy_mt) end,
       getActionManager = function() return dummy() end,
-
       getWinSize = function() return {width=1280, height=720} end,
       getVisibleSize = function() return {width=1280, height=720} end,
       getVisibleOrigin = function() return {x=0, y=0} end
@@ -116,10 +116,9 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       createDirectory = function() return true end,
       fullPathForFilename = function(_, p) return "src/"..tostring(p) end,
       getStringFromFile = function(_, p) local f=io.open(p,"rb") or io.open("src/"..p,"rb") or io.open("res/en/"..p,"rb") or io.open("res/"..p,"rb") if f then local c=f:read("*a") f:close() return c end return "" end,
-      addSearchPath = function() end
-            getSearchPaths = function() return {"res/en", "res", "src"} end,
+      addSearchPath = function() end,
+      getSearchPaths = function() return {"res/en", "res", "src"} end,
       setSearchPaths = function() end
-
     } end },
     UserDefault = { getInstance = function() return {
       getStringForKey = function(_, _, d) return d or "" end,
@@ -175,7 +174,7 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
   end
 
   print("=== FIM DO TESTE NO ACTIONS ===")
-' || true
+' > teste_actions.log 2>&1 || true
 
 rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
 cp -r ./res ./src cocos2d-x/tests/lua-empty-test/
@@ -187,8 +186,5 @@ sed -i '' -e 's/#include "iconv.h"/#include <iconv.h>/g' -e 's/iconv_close(_icon
 /usr/libexec/PlistBuddy -c "Add :NSAppTransportSecurity dict" -c "Add :NSAppTransportSecurity:NSAllowsArbitraryLoads bool true" cocos2d-x/tests/lua-empty-test/project/ios/Info.plist || true
 
 xcodebuild -project cocos2d-x/build/cocos2d_tests.xcodeproj -scheme "lua-empty-test iOS" -configuration Release -sdk iphoneos ARCHS=arm64 IPHONEOS_DEPLOYMENT_TARGET=12.0 CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO CONFIGURATION_BUILD_DIR="$PWD/output"
-mkdir -p Payload && cp -r "output/lua-empty-test iOS.app" Payload/MeuJogo.app && zip -r MeuJogo.ipa Payload
-/usr/libexec/PlistBuddy -c "Add :NSAppTransportSecurity dict" -c "Add :NSAppTransportSecurity:NSAllowsArbitraryLoads bool true" cocos2d-x/tests/lua-empty-test/project/ios/Info.plist || true
-
-xcodebuild -project cocos2d-x/build/cocos2d_tests.xcodeproj -scheme "lua-empty-test iOS" -configuration Release -sdk iphoneos ARCHS=arm64 IPHONEOS_DEPLOYMENT_TARGET=12.0 CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO CONFIGURATION_BUILD_DIR="$PWD/output"
-mkdir -p Payload && cp -r "output/lua-empty-test iOS.app" Payload/MeuJogo.app && zip -r MeuJogo.ipa Payload
+mkdir -p Payload && cp -r "output/lua-empty-test iOS.app" Payload/MeuJogo.app && zip -rq MeuJogo.ipa Payload
+cat teste_actions.log
