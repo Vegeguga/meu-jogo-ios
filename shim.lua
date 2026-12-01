@@ -8,36 +8,33 @@ LUACLEAR=setmetatable({},{__index=function() return function() return "" end end
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 setmetatable(_G,{__index=function(_,k) if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end end})
 
-local last_trace=""
-debug.sethook(function()
-  local info=debug.getinfo(2,"Sl")
-  if info and info.short_src and not info.short_src:find("http_shim") then
-    last_trace=tostring(info.short_src)..":"..tostring(info.currentline)
-  end
-end,"l")
-
-local old_xpcall=xpcall
-xpcall=function(f,err,...)
-  return old_xpcall(f,function(m)
-    if showNativeAlert then showNativeAlert("XPCALL: "..tostring(m).."\n"..debug.traceback("",2)) end
-    return err and err(m) or m
-  end,...)
-end
-
 function __G__TRACKBACK__(m)
   local t=tostring(m).."\n"..debug.traceback("",2)
   if showNativeAlert then showNativeAlert(t) end
   return m
 end
 
-local req_log="Nenhuma HTTP chamada"
-local function jcall(cls,mth,args)
-  req_log="JAVA: "..tostring(cls).."."..tostring(mth)
+local java_calls={}
+local function jcall(cls,mth,args,sig)
+  local m=tostring(mth)
+  local astr=""
   if type(args)=="table" then
-    for _,v in ipairs(args) do
-      if type(v)=="function" then v("0") end
+    for i,v in ipairs(args) do
+      if type(v)=="function" then
+        astr=astr.."[fn]"
+        v('{"code":0,"channel":"0","version":"1.0.0"}')
+      else
+        astr=astr..tostring(v):sub(1,30)..","
+      end
     end
   end
+  if m~="printMsg" then
+    table.insert(java_calls, m.."("..astr..") -> "..tostring(sig))
+  end
+  if m:find("Version") or m:find("version") then return true,"1.0.0" end
+  if m:find("Json") or m:find("Info") or m:find("Config") then return true,'{"code":0,"channel":"0","version":"1.0.0"}' end
+  if sig and sig:sub(-1)=="Z" then return true,true end
+  if sig and sig:sub(-1)=="I" then return true,0 end
   return true,"0"
 end
 package.preload["luaj"]=function() return {callStaticMethod=jcall} end
@@ -89,7 +86,7 @@ network={isLocalWiFiAvailable=function() return true end,isInternetConnectionAva
 local active_reqs={}
 local H={} H.__index=H
 function H:createWithUrl(c,u,m)
-  req_log="HTTP: "..tostring(u)
+  table.insert(java_calls,"HTTP: "..tostring(u):sub(1,60))
   local r=setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
   r._xhr=cc.XMLHttpRequest:new()
   r._xhr.responseType=cc.XMLHTTPREQUEST_RESPONSE_STRING
@@ -112,7 +109,7 @@ function H:start()
     self._sc=x.status or 0
     self._res=x.response or ""
     self._st=(self._sc>=200 and self._sc<400) and 3 or 5
-    req_log="RESP ("..tostring(self._sc).."): "..tostring(self._res):sub(1,120)
+    table.insert(java_calls,"RESP("..tostring(self._sc).."): "..tostring(self._res):sub(1,50))
     if self._cb then self._cb({name=(self._st==3)and"completed"or"failed",request=self}) end
   end)
   local b=self._pd or (#self._pv>0 and table.concat(self._pv,"&") or nil)
@@ -131,8 +128,7 @@ cc.network=network
 local sid
 sid=cc.Director:getInstance():getScheduler():scheduleScriptFunc(function()
   cc.Director:getInstance():getScheduler():unscheduleScriptEntry(sid)
-  debug.sethook()
   if showNativeAlert then
-    showNativeAlert("Status 6s:\nUltimo: "..last_trace.."\n"..req_log)
+    showNativeAlert("Chamadas SDK/Rede:\n"..table.concat(java_calls,"\n"))
   end
 end, 6, false)
