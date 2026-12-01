@@ -1,5 +1,7 @@
 BACKPACK_ID="0"
 CHANNEL_ID="0"
+function requestGuideLog() end
+function requestLog() end
 cc=cc or {}
 Application=cc.Application
 LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
