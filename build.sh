@@ -32,7 +32,6 @@ UpdaterScene.new = UpdaterScene.create
 return UpdaterScene
 EOF
 
-
 gh repo clone cocos2d/cocos2d-x -- --depth 1 --branch cocos2d-x-3.17.2
 gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
 gh repo clone brimworks/lua-zlib -- --depth 1
@@ -45,6 +44,7 @@ cd LuaJIT/src
 MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
 MACOSX_DEPLOYMENT_TARGET=11.0 make clean
+
 ISDKP=$(xcrun --sdk iphoneos --show-sdk-path)
 ICC=$(xcrun --sdk iphoneos --find clang)
 make HOST_CC="clang" CC="clang" CROSS="$(dirname $ICC)/" TARGET_FLAGS="-arch arm64 -isysroot $ISDKP -miphoneos-version-min=12.0" TARGET_SYS=iOS XCFLAGS="-DLUAJIT_ENABLE_GC64" libluajit.a
@@ -52,9 +52,9 @@ cp libluajit.a ../../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
 cp *.h ../../cocos2d-x/external/lua/luajit/include/
 cd ../..
 
+echo "=== STRINGS UPDATER LITE ==="
+strings -n 4 src/module/updater/UpdaterLite.lua | head -n 80 || true
 # 3. Teste completo do jogo no GitHub Actions (roda shim + main + UpdaterScene + StartGame)
-find src res -maxdepth 3 2>/dev/null | head -n 80 || true
-find . -iname "*localWords*" -o -iname "*.zip" -o -iname "*.obb" 2>/dev/null || true
 ./luajit_host -e '
   package.path = "src/?.lua;src/?/init.lua;" .. package.path
   local scheduled = {}
@@ -80,11 +80,11 @@ find . -iname "*localWords*" -o -iname "*.zip" -o -iname "*.obb" 2>/dev/null || 
     } end },
     FileUtils = { getInstance = function() return {
       getWritablePath = function() return "/tmp/" end,
-      isFileExist = function(_, p) local f=io.open("src/"..tostring(p),"r") if f then f:close() return true end return false end,
+      isFileExist = function(_, p) local f=io.open("src/"..tostring(p),"r") or io.open("res/en/"..tostring(p),"r") or io.open("res/"..tostring(p),"r") if f then f:close() return true end return false end,
       isDirectoryExist = function() return true end,
       createDirectory = function() return true end,
       fullPathForFilename = function(_, p) return "src/"..tostring(p) end,
-      getStringFromFile = function(_, p) local f=io.open(p,"rb") or io.open("src/"..p,"rb") if f then local c=f:read("*a") f:close() return c end return "" end,
+      getStringFromFile = function(_, p) local f=io.open(p,"rb") or io.open("src/"..p,"rb") or io.open("res/en/"..p,"rb") or io.open("res/"..p,"rb") if f then local c=f:read("*a") f:close() return c end return "" end,
       addSearchPath = function() end
     } end },
     UserDefault = { getInstance = function() return {
