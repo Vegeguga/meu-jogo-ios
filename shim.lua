@@ -1,7 +1,28 @@
 BACKPACK_ID="0"
 CHANNEL_ID="0"
+GAME_PACKAGE_NAME="com.playwhale.game"
+PACK_VER="1"
+APP_VERSION="1.0.0"
+APP_BUILD_VERSION="1"
 function requestGuideLog() end
 function requestLog() end
+
+function string.split(input, delimiter)
+  input = tostring(input)
+  delimiter = tostring(delimiter)
+  if (delimiter == "") then return false end
+  local pos, arr = 0, {}
+  for st, sp in function() return string.find(input, delimiter, pos, true) end do
+    table.insert(arr, string.sub(input, pos, st - 1))
+    pos = sp + 1
+  end
+  table.insert(arr, string.sub(input, pos))
+  return arr
+end
+function string.ltrim(input) return string.gsub(input, "^[ \t\n\r]+", "") end
+function string.rtrim(input) return string.gsub(input, "[ \t\n\r]+$", "") end
+function string.trim(input) return string.rtrim(string.ltrim(input)) end
+
 cc=cc or {}
 Application=cc.Application
 UserDefault=cc.UserDefault
@@ -39,10 +60,14 @@ local function jcall(cls,mth,args,sig)
       if type(v)=="function" then v('{"code":0,"channel":"0","version":"1.0.0"}') end
     end
   end
+  if m:find("AndroidInfo") or m:find("DeviceInfo") then
+    return true,"000000000000000,0000000000000000,02:00:00:00:00:00,iPhone,15.0,1.0.0,1,0,0,0"
+  end
   if m:find("Version") or m:find("version") then return true,"1.0.0" end
   if m:find("Json") or m:find("Info") or m:find("Config") then return true,'{"code":0,"channel":"0","version":"1.0.0"}' end
+  if m:find("Url") or m:find("URL") then return true,"" end
   if sig and sig:sub(-1)=="Z" then return true,true end
-  if sig and sig:sub(-1)=="I" then return true,0 end
+  if sig and sig:sub(-1)=="I" then return true,1 end
   return true,"0"
 end
 package.preload["luaj"]=function() return {callStaticMethod=jcall} end
