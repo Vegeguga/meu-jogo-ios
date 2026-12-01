@@ -23,6 +23,20 @@ function string.ltrim(input) return string.gsub(input, "^[ \t\n\r]+", "") end
 function string.rtrim(input) return string.gsub(input, "[ \t\n\r]+$", "") end
 function string.trim(input) return string.rtrim(string.ltrim(input)) end
 
+local old_setmetatable = setmetatable
+setmetatable = function(t, mt)
+  if t == _G and type(mt) == "table" and type(mt.__index) == "function" then
+    local orig_idx = mt.__index
+    mt.__index = function(tbl, k)
+      if k == "BACKPACK_ID" or k == "CHANNEL_ID" or k == "PACK_VER" then return "0" end
+      local ok, res = pcall(orig_idx, tbl, k)
+      if ok and res ~= nil then return res end
+      return nil
+    end
+  end
+  return old_setmetatable(t, mt)
+end
+
 cc=cc or {}
 Application=cc.Application
 UserDefault=cc.UserDefault
@@ -30,7 +44,7 @@ SimpleAudioEngine=cc.SimpleAudioEngine
 NotificationCenter=cc.NotificationCenter
 FileUtils=cc.FileUtils
 Director=cc.Director
-LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
+LUACLEAR=old_setmetatable({},{__index=function() return function() return "" end end})
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 
 function __G__TRACKBACK__(m)
@@ -93,21 +107,19 @@ local function escape_str(s)
   for i, c in ipairs(in_char) do s = s:gsub(c, '\\' .. out_char[i]) end
   return s
 end
-local function skip_delim(str, pos, delim, err_if_missing)
+local function skip_delim(str, pos, delim)
   pos = pos + #str:match('^%s*', pos)
   if str:sub(pos, pos) ~= delim then return pos, false end
   return pos + 1, true
 end
 local function parse_str_val(str, pos, val)
   val = val or ''
-  local early_end_error = 'End of input found while parsing string.'
-  if pos > #str then error(early_end_error) end
+  if pos > #str then return val, pos end
   local c = str:sub(pos, pos)
   if c == '"'  then return val, pos + 1 end
   if c ~= '\\' then return parse_str_val(str, pos + 1, val .. c) end
   local esc_map = {b = '\b', f = '\f', n = '\n', r = '\r', t = '\t'}
   local nextc = str:sub(pos + 1, pos + 1)
-  if not nextc then error(early_end_error) end
   return parse_str_val(str, pos + 2, val .. (esc_map[nextc] or nextc))
 end
 local function parse_num_val(str, pos)
@@ -148,23 +160,23 @@ function json_mod.decode(str, pos, end_delim)
   pos = pos + #str:match('^%s*', pos)
   local first = str:sub(pos, pos)
   if first == '{' then
-    local obj, key, delim_found = {}, true, true
+    local obj, key = {}, true
     pos = pos + 1
     while true do
       key, pos = json_mod.decode(str, pos, '}')
       if key == nil then return obj, pos end
-      pos = skip_delim(str, pos, ':', true)
+      pos = skip_delim(str, pos, ':')
       obj[key], pos = json_mod.decode(str, pos)
-      pos, delim_found = skip_delim(str, pos, ',')
+      pos = skip_delim(str, pos, ',')
     end
   elseif first == '[' then
-    local arr, val, delim_found = {}, true, true
+    local arr, val = {}, true
     pos = pos + 1
     while true do
       val, pos = json_mod.decode(str, pos, ']')
       if val == nil then return arr, pos end
       arr[#arr + 1] = val
-      pos, delim_found = skip_delim(str, pos, ',')
+      pos = skip_delim(str, pos, ',')
     end
   elseif first == '"' then return parse_str_val(str, pos + 1)
   elseif first == '-' or first:match('%d') then return parse_num_val(str, pos)
@@ -188,7 +200,7 @@ network={isLocalWiFiAvailable=function() return true end,isInternetConnectionAva
 local active_reqs={}
 local H={} H.__index=H
 function H:createWithUrl(c,u,m)
-  local r=setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
+  local r=old_setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
   r._xhr=cc.XMLHttpRequest:new()
   r._xhr.responseType=cc.XMLHTTPREQUEST_RESPONSE_STRING
   active_reqs[r]=true
