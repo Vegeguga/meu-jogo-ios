@@ -1,5 +1,7 @@
 BACKPACK_ID="0"
 CHANNEL_ID="0"
+cc=cc or {}
+Application=cc.Application
 LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 setmetatable(_G,{__index=function(_,k) if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end end})
@@ -53,7 +55,6 @@ package.preload["cjson"]=function() return cjson end
 device={platform="ios",model="iPhone",language="pt",writablePath=cc.FileUtils:getInstance():getWritablePath(),cachePath=cc.FileUtils:getInstance():getWritablePath(),directorySeparator="/",pathSeparator=":",getOpenUDID=function() return "0000000000000000" end}
 network={isLocalWiFiAvailable=function() return true end,isInternetConnectionAvailable=function() return true end,getInternetConnectionStatus=function() return 1 end}
 
-cc=cc or {}
 local H={} H.__index=H
 function H:createWithUrl(c,u,m)
   local r=setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
