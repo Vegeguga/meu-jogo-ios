@@ -32,7 +32,7 @@ jobs:
           cp libluajit.a ../../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
           cp *.h ../../cocos2d-x/external/lua/luajit/include/
 
-      - name: Configurar jogo, ponte cc.HTTPRequest, Android stub e alerta
+      - name: Configurar jogo, ponte HTTP, modulo zlib e alerta
         run: |
           rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
           cp -r ./res cocos2d-x/tests/lua-empty-test/res
@@ -127,81 +127,191 @@ jobs:
           #include "scripting/lua-bindings/manual/CCLuaEngine.h"
           #include "cocos2d.h"
           #include "scripting/lua-bindings/manual/lua_module_register.h"
+          #include <zlib.h>
+          #include <vector>
 
           USING_NS_CC;
 
-          AppDelegate::AppDelegate() {}
-          AppDelegate::~AppDelegate() {}
-
-          void AppDelegate::initGLContextAttrs() {
-              GLContextAttrs glContextAttrs = {8, 8, 8, 8, 24, 8, 0};
-              GLView::setGLContextAttrs(glContextAttrs);
-          }
-
-          bool AppDelegate::applicationDidFinishLaunching() {
-              auto engine = LuaEngine::getInstance();
-              ScriptEngineManager::getInstance()->setScriptEngine(engine);
-              lua_State* L = engine->getLuaStack()->getLuaState();
-              lua_module_register(L);
-
-              FileUtils::getInstance()->addSearchPath("src");
-              FileUtils::getInstance()->addSearchPath("res");
-
-              std::string shimPath = FileUtils::getInstance()->fullPathForFilename("http_shim.lua");
-              if (!shimPath.empty()) {
-                  luaL_dofile(L, shimPath.c_str());
+          static int l_zlib_compress_impl(lua_State* L, int level, int windowBits) {
+              size_t len = 0;
+              const char* src = luaL_checklstring(L, 1, &len);
+              z_stream strm;
+              memset(&strm, 0, sizeof(strm));
+              if (deflateInit2(&strm, level, Z_DEFLATED, windowBits, 8, Z_DEFAULT_STRATEGY) != Z_OK) {
+                  lua_pushnil(L);
+                  return 1;
               }
-
-              std::string path = FileUtils::getInstance()->fullPathForFilename("main.lua");
-              int status = luaL_loadfile(L, path.c_str());
-              if (status != 0) {
-                  const char* err = lua_tostring(L, -1);
-                  MessageBox(err ? err : "Erro ao carregar main.lua", "Erro LoadFile");
-                  return true;
+              std::vector<Bytef> out(deflateBound(&strm, (uLong)len) + 64);
+              strm.next_in = (Bytef*)src;
+              strm.avail_in = (uInt)len;
+              strm.next_out = out.data();
+              strm.avail_out = (uInt)out.size();
+              int ret = deflate(&strm, Z_FINISH);
+              deflateEnd(&strm);
+              if (ret != Z_STREAM_END) {
+                  lua_pushnil(L);
+                  return 1;
               }
+              lua_pushlstring(L, (const char*)out.data(), strm.total_out);
+              lua_pushboolean(L, 1);
+              lua_pushinteger(L, (lua_Integer)len);
+              lua_pushinteger(L, (lua_Integer)strm.total_out);
+              return 4;
+          }
 
-              if (lua_pcall(L, 0, LUA_MULTRET, 0) != 0) {
-                  const char* err = lua_tostring(L, -1);
-                  MessageBox(err ? err : "Erro ao executar main.lua", "Erro Execucao");
-                  return true;
+          static int l_zlib_decompress_impl(lua_State* L, int windowBits) {
+              size_t len = 0;
+              const char* src = luaL_checklstring(L, 1, &len);
+              z_stream strm;
+              memset(&strm, 0, sizeof(strm));
+              if (inflateInit2(&strm, windowBits) != Z_OK) {
+                  lua_pushnil(L);
+                  return 1;
               }
-              return true;
+              strm.next_in = (Bytef*)src;
+              strm.avail_in = (uInt)len;
+              std::vector<Bytef> out;
+              Bytef chunk[16384];
+              int ret = Z_OK;
+              while (ret == Z_OK) {
+                  strm.next_out = chunk;
+                  strm.avail_out = sizeof(chunk);
+                  ret = inflate(&strm, Z_NO_FLUSH);
+                  if (ret != Z_OK && ret != Z_STREAM_END) {
+                      inflateEnd(&strm);
+                      lua_pushnil(L);
+                      return 1;
+                  }
+                  size_t have = sizeof(chunk) - strm.avail_out;
+                  out.insert(out.end(), chunk, chunk + have);
+              }
+              inflateEnd(&strm);
+              lua_pushlstring(L, (const char*)out.data(), out.size());
+              lua_pushboolean(L, 1);
+              lua_pushinteger(L, (lua_Integer)len);
+              lua_pushinteger(L, (lua_Integer)out.size());
+              return 4;
           }
 
-          void AppDelegate::applicationDidEnterBackground() {
-              Director::getInstance()->stopAnimation();
+          static int l_zlib_deflate_closure(lua_State* L) {
+              int level = (int)lua_tointeger(L, lua_upvalueindex(1));
+              int windowBits = (int)lua_tointeger(L, lua_upvalueindex(2));
+              return l_zlib_compress_impl(L, level, windowBits);
           }
 
-          void AppDelegate::applicationWillEnterForeground() {
-              Director::getInstance()->startAnimation();
+          static int l_zlib_inflate_closure(lua_State* L) {
+              int windowBits = (int)lua_tointeger(L, lua_upvalueindex(1));
+              return l_zlib_decompress_impl(L, windowBits);
           }
-          EOF
-          sed -i '' 's/#include "iconv.h"/#include <iconv.h>/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
-          sed -i '' 's/iconv_close(_iconv)/iconv_close((iconv_t)_iconv)/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
-          sed -i '' 's/iconv(_iconv,/iconv((iconv_t)_iconv,/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
 
-      - name: Compilar para iOS (Xcode)
-        run: |
-          set -o pipefail
-          xcodebuild -project cocos2d-x/build/cocos2d_tests.xcodeproj \
-            -scheme "lua-empty-test iOS" \
-            -configuration Release \
-            -sdk iphoneos \
-            ARCHS=arm64 \
-            IPHONEOS_DEPLOYMENT_TARGET=12.0 \
-            CODE_SIGN_IDENTITY="" \
-            CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGNING_ALLOWED=NO \
-            CONFIGURATION_BUILD_DIR="$PWD/output" | tee build.log || (grep -i "error:" build.log | tail -n 25 && exit 1)
+          static int l_zlib_deflate(lua_State* L) {
+              int level = (int)luaL_optinteger(L, 1, Z_DEFAULT_COMPRESSION);
+              int windowBits = (int)luaL_optinteger(L, 2, MAX_WBITS);
+              lua_pushinteger(L, level);
+              lua_pushinteger(L, windowBits);
+              lua_pushcclosure(L, l_zlib_deflate_closure, 2);
+              return 1;
+          }
 
-      - name: Empacotar em .ipa
-        run: |
-          mkdir -p Payload
-          cp -r "output/lua-empty-test iOS.app" Payload/MeuJogo.app
-          zip -r MeuJogo.ipa Payload
+          static int l_zlib_inflate(lua_State* L) {
+              int windowBits = (int)luaL_optinteger(L, 1, MAX_WBITS + 32);
+              lua_pushinteger(L, windowBits);
+              lua_pushcclosure(L, l_zlib_inflate_closure, 1);
+              return 1;
+          }
 
-      - name: Disponibilizar .ipa para download
-        uses: actions/upload-artifact@v4
-        with:
-          name: MeuJogo-IPA
-          path: MeuJogo.ipa
+          static int l_zlib_compress(lua_State* L) {
+              int level = (int)luaL_optinteger(L, 2, Z_DEFAULT_COMPRESSION);
+              int windowBits = (int)luaL_optinteger(L, 3, MAX_WBITS);
+              return l_zlib_compress_impl(L, level, windowBits);
+          }
+
+          static int l_zlib_uncompress(lua_State* L) {
+              int windowBits = (int)luaL_optinteger(L, 2, MAX_WBITS + 32);
+              return l_zlib_decompress_impl(L, windowBits);
+          }
+
+          static int l_zlib_version(lua_State* L) {
+              lua_pushstring(L, zlibVersion());
+              return 1;
+          }
+
+          static int luaopen_zlib(lua_State* L) {
+              lua_newtable(L);
+              lua_pushcfunction(L, l_zlib_deflate); lua_setfield(L, -2, "deflate");
+lua_pushcfunction(L, l_zlib_inflate); lua_setfield(L, -2, "inflate");
+lua_pushcfunction(L, l_zlib_compress); lua_setfield(L, -2, "compress");
+lua_pushcfunction(L, l_zlib_uncompress); lua_setfield(L, -2, "uncompress");
+lua_pushcfunction(L, l_zlib_version); lua_setfield(L, -2, "version");
+return 1;
+}
+AppDelegate::AppDelegate() {}
+AppDelegate::~AppDelegate() {}
+void AppDelegate::initGLContextAttrs() {
+GLContextAttrs glContextAttrs = {8, 8, 8, 8, 24, 8, 0};
+GLView::setGLContextAttrs(glContextAttrs);
+}
+bool AppDelegate::applicationDidFinishLaunching() {
+auto engine = LuaEngine::getInstance();
+ScriptEngineManager::getInstance()->setScriptEngine(engine);
+lua_State* L = engine->getLuaStack()->getLuaState();
+lua_module_register(L);
+// Registra modulo zlib em package.preload["zlib"]
+lua_getglobal(L, "package");
+lua_getfield(L, -1, "preload");
+lua_pushcfunction(L, luaopen_zlib);
+lua_setfield(L, -2, "zlib");
+lua_pop(L, 2);
+FileUtils::getInstance()->addSearchPath("src");
+FileUtils::getInstance()->addSearchPath("res");
+std::string shimPath = FileUtils::getInstance()->fullPathForFilename("http_shim.lua");
+if (!shimPath.empty()) {
+luaL_dofile(L, shimPath.c_str());
+}
+std::string path = FileUtils::getInstance()->fullPathForFilename("main.lua");
+int status = luaL_loadfile(L, path.c_str());
+if (status != 0) {
+const char* err = lua_tostring(L, -1);
+MessageBox(err ? err : "Erro ao carregar main.lua", "Erro LoadFile");
+return true;
+}
+if (lua_pcall(L, 0, LUA_MULTRET, 0) != 0) {
+const char* err = lua_tostring(L, -1);
+MessageBox(err ? err : "Erro ao executar main.lua", "Erro Execucao");
+return true;
+}
+return true;
+}
+void AppDelegate::applicationDidEnterBackground() {
+Director::getInstance()->stopAnimation();
+}
+void AppDelegate::applicationWillEnterForeground() {
+Director::getInstance()->startAnimation();
+}
+EOF
+sed -i '' 's/#include "iconv.h"/#include <iconv.h>/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
+sed -i '' 's/iconv_close(_iconv)/iconv_close((iconv_t)_iconv)/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
+sed -i '' 's/iconv(_iconv,/iconv((iconv_t)_iconv,/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
+- name: Compilar para iOS (Xcode)
+run: |
+set -o pipefail
+xcodebuild -project cocos2d-x/build/cocos2d_tests.xcodeproj 
+-scheme "lua-empty-test iOS" 
+-configuration Release 
+-sdk iphoneos 
+ARCHS=arm64 
+IPHONEOS_DEPLOYMENT_TARGET=12.0 
+CODE_SIGN_IDENTITY="" 
+CODE_SIGNING_REQUIRED=NO 
+CODE_SIGNING_ALLOWED=NO 
+CONFIGURATION_BUILD_DIR="$PWD/output" | tee build.log || (grep -i "error:" build.log | tail -n 25 && exit 1)
+- name: Empacotar em .ipa
+run: |
+mkdir -p Payload
+cp -r "output/lua-empty-test iOS.app" Payload/MeuJogo.app
+zip -r MeuJogo.ipa Payload
+- name: Disponibilizar .ipa para download
+uses: actions/upload-artifact@v4
+with:
+name: MeuJogo-IPA
+path: MeuJogo.ipa
