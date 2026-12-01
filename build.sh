@@ -21,5 +21,7 @@ cp ./shim.lua cocos2d-x/tests/lua-empty-test/src/http_shim.lua
 cp ./AppDelegate.cpp cocos2d-x/tests/lua-empty-test/project/Classes/AppDelegate.cpp
 sed -i '' -e 's/#include "iconv.h"/#include <iconv.h>/g' -e 's/iconv_close(_iconv)/iconv_close((iconv_t)_iconv)/g' -e 's/iconv(_iconv,/iconv((iconv_t)_iconv,/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
 
+/usr/libexec/PlistBuddy -c "Add :NSAppTransportSecurity dict" -c "Add :NSAppTransportSecurity:NSAllowsArbitraryLoads bool true" cocos2d-x/tests/lua-empty-test/project/ios/Info.plist || true
+
 xcodebuild -project cocos2d-x/build/cocos2d_tests.xcodeproj -scheme "lua-empty-test iOS" -configuration Release -sdk iphoneos ARCHS=arm64 IPHONEOS_DEPLOYMENT_TARGET=12.0 CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO CONFIGURATION_BUILD_DIR="$PWD/output"
 mkdir -p Payload && cp -r "output/lua-empty-test iOS.app" Payload/MeuJogo.app && zip -r MeuJogo.ipa Payload
