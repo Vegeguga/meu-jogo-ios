@@ -55,6 +55,18 @@ local function b64dec(data)
   end))
 end
 
+local function try_inflate(dec)
+  local ok_z,zlib=pcall(require,'zlib')
+  if not (ok_z and zlib and zlib.inflate) then return nil end
+  for _,wb in ipairs({15+32, 15, -15}) do
+    local ok,res=pcall(function() return zlib.inflate(wb)(dec) end)
+    if ok and type(res)=='string' and #res>0 then return res end
+  end
+  local ok2,res2=pcall(function() return zlib.inflate()(dec) end)
+  if ok2 and type(res2)=='string' and #res2>0 then return res2 end
+  return nil
+end
+
 table.insert(package.loaders,2,function(mod)
   local rel=mod:gsub('%.','/')..'.lua'
   for _,prefix in ipairs({'src/','res/en/','res/'}) do
@@ -62,15 +74,10 @@ table.insert(package.loaders,2,function(mod)
     if f then
       local raw=f:read('*a'); f:close()
       if raw and #raw>16 and raw:sub(1,3)~='\x1bLJ' and raw:match('^[A-Za-z0-9+/=\r\n]+$') then
-        local ok_z,zlib=pcall(require,'zlib')
-        if ok_z and zlib and zlib.inflate then
-          local dec=b64dec(raw)
-          local ok_i,unp=pcall(function() return zlib.inflate()(dec) end)
-          if ok_i and type(unp)=='string' and #unp>0 then
-            local fn=loadstring(unp,'@'..prefix..rel)
-            if fn then return fn end
-          end
-        end
+        local dec=b64dec(raw)
+        local unp=try_inflate(dec) or dec
+        local fn=loadstring(unp,'@'..prefix..rel)
+        if fn then return fn end
       end
       break
     end
