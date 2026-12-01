@@ -74,7 +74,6 @@ gh repo clone brimworks/lua-zlib -- --depth 1
 gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
 cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
-
 cd LuaJIT/src
 MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
@@ -88,6 +87,28 @@ cp *.h ../../cocos2d-x/external/lua/luajit/include/
 cd ../..
 
 clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
+
+{
+  echo "=== ANALISE LOADERSTRUCT E ZLIB ==="
+  strings -n 4 src/utils/LoaderStruct.lua | head -n 60 || true
+  python3 -c '
+import base64, zlib
+raw = open("res/enstruct/static_client_log.lua", "rb").read().strip()
+dec = base64.b64decode(raw)
+print("len dec:", len(dec), "head:", dec[:16].hex())
+for off in range(0, 32):
+    for w in [15, -15, 31]:
+        try:
+            out = zlib.decompress(dec[off:], w)
+            print("MATCH off=", off, "w=", w, "out[:80]=", out[:80])
+        except Exception:
+            pass
+for k in range(1, 256):
+    x = bytes(b ^ k for b in dec[:32])
+    if x[0] == 0x78 and x[1] in (0x01, 0x5e, 0x9c, 0xda):
+        print("XOR_KEY=", hex(k))
+' || true
+} > teste_actions.log 2>&1
 
 ./luajit_host -e '
   package.path = "src/?.lua;src/?/init.lua;" .. package.path
@@ -188,7 +209,7 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
   end
 
   print("=== FIM DO TESTE NO ACTIONS ===")
-' > teste_actions.log 2>&1 || true
+' >> teste_actions.log 2>&1 || true
 
 rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
 cp -r ./res ./src cocos2d-x/tests/lua-empty-test/
