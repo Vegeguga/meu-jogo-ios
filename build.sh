@@ -2,15 +2,15 @@
 set -e
 
 # 1. UpdaterScene.lua que entra direto no StartGame e reporta qualquer erro
-cat << 'EOF' > src/module/updater/UpdaterScene.lua
-local UpdaterScene = {}
-function UpdaterScene:create()
+cat << 'EOF' > src/module/updater/UpdaterLite.lua
+local UpdaterLite = {}
+function UpdaterLite:create()
     local scene = cc.Scene:create()
     local started = false
     local function go()
         if started then return end
         started = true
-        xpcall(function() require("StartGame") end, function(err)
+        xpcall(function() require("StartGame2") end, function(err)
             local msg = tostring(err) .. "\n" .. debug.traceback("", 2)
             print("LUA ERROR: " .. msg)
             if showNativeAlert then showNativeAlert(msg) end
@@ -28,10 +28,9 @@ function UpdaterScene:create()
     end)
     return scene
 end
-UpdaterScene.new = UpdaterScene.create
-return UpdaterScene
+UpdaterLite.new = UpdaterLite.create
+return UpdaterLite
 EOF
-
 gh repo clone cocos2d/cocos2d-x -- --depth 1 --branch cocos2d-x-3.17.2
 gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
 gh repo clone brimworks/lua-zlib -- --depth 1
@@ -52,8 +51,10 @@ cp libluajit.a ../../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
 cp *.h ../../cocos2d-x/external/lua/luajit/include/
 cd ../..
 
-echo "=== STRINGS UPDATER LITE ==="
-strings -n 4 src/module/updater/UpdaterLite.lua | head -n 80 || true
+echo "=== FORMATO LOCALWORDS ==="
+file res/enstruct/localWords.lua || true
+xxd -l 64 res/enstruct/localWords.lua || true
+
 # 3. Teste completo do jogo no GitHub Actions (roda shim + main + UpdaterScene + StartGame)
 ./luajit_host -e '
   package.path = "src/?.lua;src/?/init.lua;" .. package.path
