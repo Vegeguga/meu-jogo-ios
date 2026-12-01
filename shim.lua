@@ -55,29 +55,43 @@ local function b64dec(data)
   end))
 end
 
-local function try_inflate(dec)
-  local ok_z,zlib=pcall(require,'zlib')
-  if not (ok_z and zlib and zlib.inflate) then return nil end
-  for _,wb in ipairs({15+32, 15, -15}) do
-    local ok,res=pcall(function() return zlib.inflate(wb)(dec) end)
-    if ok and type(res)=='string' and #res>0 then return res end
+local function try_decode_file(path, raw)
+  local ok_ls, LS = pcall(_req, "utils.LoaderStruct")
+  if ok_ls and type(LS)=="table" then
+    for _, fn in pairs(LS) do
+      if type(fn)=="function" then
+        local ok, res = pcall(fn, LS, path)
+        if ok and type(res)=="table" then return function() return res end end
+        local ok2, res2 = pcall(fn, path)
+        if ok2 and type(res2)=="table" then return function() return res2 end end
+      end
+    end
   end
-  local ok2,res2=pcall(function() return zlib.inflate()(dec) end)
-  if ok2 and type(res2)=='string' and #res2>0 then return res2 end
-  return nil
+  local dec = b64dec(raw)
+  local ok_z, zlib = pcall(_req, "zlib")
+  if ok_z and zlib and zlib.inflate then
+    for _, wb in ipairs({15+32, 15, -15}) do
+      local ok, res = pcall(function() return zlib.inflate(wb)(dec) end)
+      if ok and type(res)=="string" and #res>0 then
+        local f = loadstring(res, "@"..path)
+        if f then return f end
+      end
+    end
+  end
+  local f = loadstring(dec, "@"..path)
+  if f then return f end
 end
 
 table.insert(package.loaders,2,function(mod)
   local rel=mod:gsub('%.','/')..'.lua'
   for _,prefix in ipairs({'src/','res/en/','res/'}) do
-    local f=io.open(prefix..rel,'rb')
+    local path=prefix..rel
+    local f=io.open(path,'rb')
     if f then
       local raw=f:read('*a'); f:close()
       if raw and #raw>16 and raw:sub(1,3)~='\x1bLJ' and raw:match('^[A-Za-z0-9+/=\r\n]+$') then
-        local dec=b64dec(raw)
-        local unp=try_inflate(dec) or dec
-        local fn=loadstring(unp,'@'..prefix..rel)
-        if fn then return fn end
+        local loader = try_decode_file(path, raw)
+        if loader then return loader end
       end
       break
     end
