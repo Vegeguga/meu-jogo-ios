@@ -3,6 +3,25 @@ GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
 function requestGuideLog() end
 function requestLog() end
 
+local _orig_smt=setmetatable
+setmetatable=function(t,mt)
+  if t==_G and type(mt)=="table" then
+    local oi=mt.__index
+    mt.__index=function(tbl,k)
+      if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end
+      if k=="PACK_VER" then return "1" end
+      if k=="GAME_PACKAGE_NAME" then return "com.playwhale.game" end
+      if type(oi)=="function" then return oi(tbl,k) elseif type(oi)=="table" then return oi[k] end
+    end
+  end
+  return _orig_smt(t,mt)
+end
+_orig_smt(_G,{__index=function(_,k)
+  if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end
+  if k=="PACK_VER" then return "1" end
+  if k=="GAME_PACKAGE_NAME" then return "com.playwhale.game" end
+end})
+
 function string.split(s,d)
   s,d=tostring(s),tostring(d)
   if d=="" then return false end
