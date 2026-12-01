@@ -17,6 +17,9 @@ end)
 
 BACKPACK_ID,CHANNEL_ID,PACK_VER="0","0","1"
 GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
+CONFIG_SCREEN_WIDTH,CONFIG_SCREEN_HEIGHT=1280,720
+CONFIG_SCREEN_AUTOSCALE="FIXED_HEIGHT"
+i18n=i18n or {}
 function requestGuideLog() end function requestLog() end
 function showAlert(t,m,b,cb) if cb then pcall(cb,{buttonIndex=1}) end end
 
