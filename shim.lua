@@ -48,6 +48,7 @@ end
 function string.ltrim(s) return (s:gsub("^[ \t\n\r]+","")) end
 function string.rtrim(s) return (s:gsub("[ \t\n\r]+$","")) end
 function string.trim(s) return s:rtrim():ltrim() end
+function splitString(s,d) return string.split(s,d) end
 
 cc,ccui,ccs,sp=cc or {},ccui or {},ccs or {},sp or {}
 Application,UserDefault,SimpleAudioEngine=cc.Application,cc.UserDefault,cc.SimpleAudioEngine
