@@ -1,10 +1,12 @@
-# 1. Substitui o UpdaterScene.lua por um redirecionador limpo que inicia o jogo direto
+#!/bin/bash
+set -e
+
+# 1. Substitui o UpdaterScene.lua sem depender de 'class' (usa cc.Scene:create() puro)
 cat << 'EOF' > src/module/updater/UpdaterScene.lua
-local UpdaterScene = class("UpdaterScene", function()
-    return cc.Scene:create()
-end)
-function UpdaterScene:ctor()
-    self:registerScriptHandler(function(event)
+local UpdaterScene = {}
+function UpdaterScene:create()
+    local scene = cc.Scene:create()
+    scene:registerScriptHandler(function(event)
         if event == "enter" then
             local sc = cc.Director:getInstance():getScheduler()
             local id
@@ -14,41 +16,12 @@ function UpdaterScene:ctor()
             end, 0.1, false)
         end
     end)
+    return scene
 end
+UpdaterScene.new = UpdaterScene.create
 return UpdaterScene
 EOF
 
-# 2. Teste rápido direto no GitHub Actions (sem precisar instalar IPA se houver erro)
-brew install luajit >/dev/null 2>&1 || true
-luajit -e '
-  package.path = "src/?.lua;src/?/init.lua;" .. package.path
-  cc = setmetatable({
-    Director = { getInstance = function() return {
-      getScheduler = function() return { scheduleScriptFunc = function(_, f) return 1 end, unscheduleScriptEntry = function() end } end,
-      getRunningScene = function() return nil end,
-      getWinSize = function() return {width=1280, height=720} end
-    } end },
-    FileUtils = { getInstance = function() return {
-      getWritablePath = function() return "/tmp/" end,
-      isFileExist = function() return true end,
-      isDirectoryExist = function() return true end,
-      createDirectory = function() return true end,
-      fullPathForFilename = function(_, p) return "src/"..p end,
-      addSearchPath = function() end
-    } end },
-    UserDefault = { getInstance = function() return {
-      getStringForKey = function(_, _, d) return d or "" end,
-      setStringForKey = function() end,
-      flush = function() end
-    } end },
-    Application = { getInstance = function() return { getTargetPlatform = function() return 4 end, getCurrentLanguage = function() return 0 end } end },
-    XMLHttpRequest = { new = function() return { open=function() end, send=function() end, registerScriptHandler=function() end } end },
-    Scene = { create = function() return { registerScriptHandler=function() end, addChild=function() end } end }
-  }, {__index = function() return setmetatable({}, {__index = function() return function() end end}) end})
-  dofile("shim.lua")
-  print("=== TESTE SHIM OK ===")
-' || true
-strings src/module/updater/UpdaterScene.lua | grep -E "^[a-zA-Z0-9_]{3,35}$" | head -n 80 || true
 gh repo clone cocos2d/cocos2d-x -- --depth 1 --branch cocos2d-x-3.17.2
 gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
 gh repo clone brimworks/lua-zlib -- --depth 1
@@ -56,13 +29,87 @@ gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
 cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
 
+# 2. Compila o LuaJIT GC64 nativo do macOS para testar os scripts compilados do jogo aqui mesmo
 cd LuaJIT/src
+make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
+cp luajit ../../luajit_host
+make clean
+
 ISDKP=$(xcrun --sdk iphoneos --show-sdk-path)
 ICC=$(xcrun --sdk iphoneos --find clang)
 make HOST_CC="clang" CC="clang" CROSS="$(dirname $ICC)/" TARGET_FLAGS="-arch arm64 -isysroot $ISDKP -miphoneos-version-min=12.0" TARGET_SYS=iOS XCFLAGS="-DLUAJIT_ENABLE_GC64" libluajit.a
 cp libluajit.a ../../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
 cp *.h ../../cocos2d-x/external/lua/luajit/include/
 cd ../..
+
+# 3. Teste completo do jogo no GitHub Actions (roda shim + main + UpdaterScene + StartGame)
+./luajit_host -e '
+  package.path = "src/?.lua;src/?/init.lua;" .. package.path
+  local scheduled = {}
+  local dummy_mt
+  dummy_mt = {
+    __index = function() return setmetatable({}, dummy_mt) end,
+    __call = function() return setmetatable({}, dummy_mt) end
+  }
+  local function dummy() return setmetatable({}, dummy_mt) end
+
+  cc = setmetatable({
+    Director = { getInstance = function() return {
+      getScheduler = function() return {
+        scheduleScriptFunc = function(_, f) scheduled[#scheduled+1] = f; return #scheduled end,
+        unscheduleScriptEntry = function() end
+      } end,
+      getRunningScene = function() return dummy() end,
+      runWithScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
+      replaceScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
+      getWinSize = function() return {width=1280, height=720} end,
+      getVisibleSize = function() return {width=1280, height=720} end,
+      getVisibleOrigin = function() return {x=0, y=0} end
+    } end },
+    FileUtils = { getInstance = function() return {
+      getWritablePath = function() return "/tmp/" end,
+      isFileExist = function(_, p) local f=io.open("src/"..tostring(p),"r") if f then f:close() return true end return false end,
+      isDirectoryExist = function() return true end,
+      createDirectory = function() return true end,
+      fullPathForFilename = function(_, p) return "src/"..tostring(p) end,
+      getStringFromFile = function(_, p) local f=io.open(p,"rb") or io.open("src/"..p,"rb") if f then local c=f:read("*a") f:close() return c end return "" end,
+      addSearchPath = function() end
+    } end },
+    UserDefault = { getInstance = function() return {
+      getStringForKey = function(_, _, d) return d or "" end,
+      getIntegerForKey = function(_, _, d) return d or 0 end,
+      getBoolForKey = function(_, _, d) return d or false end,
+      setStringForKey = function() end,
+      setIntegerForKey = function() end,
+      setBoolForKey = function() end,
+      flush = function() end
+    } end },
+    Application = { getInstance = function() return { getTargetPlatform = function() return 4 end, getCurrentLanguage = function() return 0 end } end },
+    XMLHttpRequest = { new = function() return { open=function() end, send=function() end, registerScriptHandler=function() end } end },
+    Scene = { create = function()
+      local s = { addChild=function() end }
+      s.registerScriptHandler = function(_, fn) s._onEnter = fn end
+      return s
+    end }
+  }, dummy_mt)
+
+  showNativeAlert = function(msg) print(">>> ALERTA NA TELA DO JOGO:\n" .. tostring(msg)) end
+
+  print("--- 1. Carregando shim.lua ---")
+  dofile("shim.lua")
+
+  print("--- 2. Carregando src/main.lua ---")
+  local ok1, err1 = pcall(dofile, "src/main.lua")
+  if not ok1 then print(">>> ERRO NO MAIN.LUA: " .. tostring(err1)) end
+
+  print("--- 3. Rodando timers agendados (UpdaterScene -> StartGame) ---")
+  for i = 1, #scheduled do
+    local ok2, err2 = pcall(scheduled[i])
+    if not ok2 then print(">>> ERRO NO TIMER " .. i .. ": " .. tostring(err2)) end
+  end
+
+  print("=== FIM DO TESTE NO ACTIONS ===")
+' || true
 
 rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
 cp -r ./res ./src cocos2d-x/tests/lua-empty-test/
