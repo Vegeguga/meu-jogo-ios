@@ -3,14 +3,18 @@ GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
 function requestGuideLog() end
 function requestLog() end
 
-local _req=require
-require=function(m)
-  local r=_req(m)
-  BACKPACK_ID=BACKPACK_ID or "0"
-  CHANNEL_ID=CHANNEL_ID or "0"
-  PACK_VER=PACK_VER or "1"
-  return r
+local function fix_globals()
+  if BACKPACK_ID==nil then BACKPACK_ID="0" end
+  if CHANNEL_ID==nil then CHANNEL_ID="0" end
+  if PACK_VER==nil then PACK_VER="1" end
+  if GAME_PACKAGE_NAME==nil then GAME_PACKAGE_NAME="com.playwhale.game" end
 end
+
+local _req,_do,_ls,_lf=require,dofile,loadstring,loadfile
+require=function(m) fix_globals() local r=_req(m) fix_globals() return r end
+dofile=function(f) fix_globals() local r=_do(f) fix_globals() return r end
+if _ls then loadstring=function(s,n) fix_globals() local f,e=_ls(s,n) if not f then return f,e end return function(...) fix_globals() local r={f(...)} fix_globals() return unpack(r) end end end
+if _lf then loadfile=function(p) fix_globals() local f,e=_lf(p) if not f then return f,e end return function(...) fix_globals() local r={f(...)} fix_globals() return unpack(r) end end end
 
 function string.split(s,d)
   s,d=tostring(s),tostring(d)
@@ -31,8 +35,17 @@ NotificationCenter,FileUtils,Director=cc.NotificationCenter,cc.FileUtils,cc.Dire
 LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 
+if cc.LuaLoadChunksFromZIP then
+  local _ll=cc.LuaLoadChunksFromZIP
+  cc.LuaLoadChunksFromZIP=function(...) fix_globals() local r=_ll(...) fix_globals() return r end
+end
+
+pcall(function()
+  cc.Director:getInstance():getScheduler():scheduleScriptFunc(fix_globals,0,false)
+end)
+
 SDKUtil=setmetatable({
-  callOCInterface=function(m) return "0" end,
+  callOCInterface=function() return "0" end,
   getSouceKeyData=function() return "0" end,
   getMetaDataByKey=function() return "0" end,
   getUniquePsuedoID=function() return "offline-device" end,
