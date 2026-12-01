@@ -1,8 +1,9 @@
 #!/bin/bash
 set -e
 
-cp -rn res/*struct src/ 2>/dev/null || true
-mkdir -p src/languages/config
+mkdir -p src/struct src/languages/config
+cp -rn res/enstruct/* src/struct/ 2>/dev/null || true
+cp -rn res/*struct/* src/struct/ 2>/dev/null || true
 find res -iname "*static_config_num*" -exec cp -n {} src/languages/config/ \; 2>/dev/null || true
 find res -type d -iname "*languages*" -exec sh -c 'cp -rn "$1"/* src/languages/ 2>/dev/null || true' _ {} \;
 
@@ -72,6 +73,7 @@ gh repo clone brimworks/lua-zlib -- --depth 1
 gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
 cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
+
 cd LuaJIT/src
 MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
