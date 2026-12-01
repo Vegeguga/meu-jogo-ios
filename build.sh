@@ -2,6 +2,8 @@
 set -e
 
 cp -rn res/*struct src/ 2>/dev/null || true
+cp -rn res/languages src/ 2>/dev/null || true
+cp -rn res/en/languages src/ 2>/dev/null || true
 
 cat << 'EOF' > src/module/updater/UpdaterScene.lua
 local UpdaterScene = {}
@@ -105,6 +107,8 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       replaceScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
       getOpenGLView = function() return setmetatable({getFrameSize=function() return {width=1280,height=720} end}, dummy_mt) end,
       getActionManager = function() return dummy() end,
+            getTextureCache = function() return dummy() end,
+
       getWinSize = function() return {width=1280, height=720} end,
       getVisibleSize = function() return {width=1280, height=720} end,
       getVisibleOrigin = function() return {x=0, y=0} end
