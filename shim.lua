@@ -23,19 +23,7 @@ function string.ltrim(input) return string.gsub(input, "^[ \t\n\r]+", "") end
 function string.rtrim(input) return string.gsub(input, "[ \t\n\r]+$", "") end
 function string.trim(input) return string.rtrim(string.ltrim(input)) end
 
-local old_setmetatable = setmetatable
-setmetatable = function(t, mt)
-  if t == _G and type(mt) == "table" and type(mt.__index) == "function" then
-    local orig_idx = mt.__index
-    mt.__index = function(tbl, k)
-      if k == "BACKPACK_ID" or k == "CHANNEL_ID" or k == "PACK_VER" then return "0" end
-      local ok, res = pcall(orig_idx, tbl, k)
-      if ok and res ~= nil then return res end
-      return nil
-    end
-  end
-  return old_setmetatable(t, mt)
-end
+setmetatable(_G,{__index=function(_,k) if k=="BACKPACK_ID" or k=="CHANNEL_ID" or k=="PACK_VER" then return "0" end end})
 
 cc=cc or {}
 Application=cc.Application
@@ -44,7 +32,7 @@ SimpleAudioEngine=cc.SimpleAudioEngine
 NotificationCenter=cc.NotificationCenter
 FileUtils=cc.FileUtils
 Director=cc.Director
-LUACLEAR=old_setmetatable({},{__index=function() return function() return "" end end})
+LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 
 function __G__TRACKBACK__(m)
@@ -200,7 +188,7 @@ network={isLocalWiFiAvailable=function() return true end,isInternetConnectionAva
 local active_reqs={}
 local H={} H.__index=H
 function H:createWithUrl(c,u,m)
-  local r=old_setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
+  local r=setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
   r._xhr=cc.XMLHttpRequest:new()
   r._xhr.responseType=cc.XMLHTTPREQUEST_RESPONSE_STRING
   active_reqs[r]=true
