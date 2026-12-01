@@ -31,7 +31,7 @@ sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"
 
 # 2. Compila o LuaJIT GC64 nativo do macOS para testar os scripts compilados do jogo aqui mesmo
 cd LuaJIT/src
-make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
+MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
 make clean
 
