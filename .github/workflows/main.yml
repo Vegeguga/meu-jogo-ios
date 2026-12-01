@@ -32,7 +32,7 @@ jobs:
           cp libluajit.a ../../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
           cp *.h ../../cocos2d-x/external/lua/luajit/include/
 
-      - name: Configurar jogo, rede HTTP completa e alerta de erro
+      - name: Configurar jogo, ponte cc.HTTPRequest, Android stub e alerta
         run: |
           rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
           cp -r ./res cocos2d-x/tests/lua-empty-test/res
@@ -45,12 +45,88 @@ jobs:
           end
           return luaj
           EOF
+          cat << 'EOF' > cocos2d-x/tests/lua-empty-test/src/http_shim.lua
+          cc = cc or {}
+          if not cc.HTTPRequest then
+              local HTTPRequest = {}
+              HTTPRequest.__index = HTTPRequest
+
+              function HTTPRequest:createWithUrl(callback, url, method)
+                  local req = setmetatable({}, HTTPRequest)
+                  req._callback = callback
+                  req._url = url
+                  req._method = method or "GET"
+                  req._headers = {}
+                  req._postData = nil
+                  req._postValues = {}
+                  req._state = 0
+                  req._statusCode = 0
+                  req._response = ""
+                  req._xhr = cc.XMLHttpRequest:new()
+                  req._xhr.responseType = cc.XMLHTTPREQUEST_RESPONSE_STRING
+                  return req
+              end
+
+              function HTTPRequest:addRequestHeader(header)
+                  table.insert(self._headers, header)
+              end
+
+              function HTTPRequest:addPOSTValue(key, value)
+                  table.insert(self._postValues, tostring(key) .. "=" .. tostring(value))
+              end
+
+              function HTTPRequest:setPOSTData(data)
+                  self._postData = data
+              end
+
+              function HTTPRequest:setTimeout(timeout)
+                  if self._xhr then self._xhr.timeout = timeout end
+              end
+
+              function HTTPRequest:start()
+                  local xhr = self._xhr
+                  xhr:open(self._method, self._url)
+                  for _, h in ipairs(self._headers) do
+                      local k, v = string.match(h, "^([^:]+):%s*(.+)$")
+                      if k and v then xhr:setRequestHeader(k, v) end
+                  end
+                  xhr:registerScriptHandler(function()
+                      self._statusCode = xhr.status or 0
+                      self._response = xhr.response or ""
+                      self._state = (self._statusCode >= 200 and self._statusCode < 400) and 3 or 5
+                      if self._callback then
+                          self._callback({
+                              name = (self._state == 3) and "completed" or "failed",
+                              request = self
+                          })
+                      end
+                  end)
+                  local body = self._postData
+                  if not body and #self._postValues > 0 then
+                      body = table.concat(self._postValues, "&")
+                  end
+                  if body then
+                      xhr:send(body)
+                  else
+                      xhr:send()
+                  end
+              end
+
+              function HTTPRequest:getState() return self._state end
+              function HTTPRequest:getResponseStatusCode() return self._statusCode end
+              function HTTPRequest:getResponseString() return self._response end
+              function HTTPRequest:getResponseData() return self._response end
+              function HTTPRequest:getErrorCode() return self._statusCode == 0 and -1 or 0 end
+              function HTTPRequest:getErrorMessage() return "" end
+
+              cc.HTTPRequest = HTTPRequest
+          end
+          EOF
           cat << 'EOF' > cocos2d-x/tests/lua-empty-test/project/Classes/AppDelegate.cpp
           #include "AppDelegate.h"
           #include "scripting/lua-bindings/manual/CCLuaEngine.h"
           #include "cocos2d.h"
           #include "scripting/lua-bindings/manual/lua_module_register.h"
-          #include "network/HttpClient.h"
 
           USING_NS_CC;
 
@@ -68,11 +144,13 @@ jobs:
               lua_State* L = engine->getLuaStack()->getLuaState();
               lua_module_register(L);
 
-              // Garante que a fabrica HTTP (HttpClient) esteja inicializada antes do Lua rodar
-              network::HttpClient::getInstance();
-
               FileUtils::getInstance()->addSearchPath("src");
               FileUtils::getInstance()->addSearchPath("res");
+
+              std::string shimPath = FileUtils::getInstance()->fullPathForFilename("http_shim.lua");
+              if (!shimPath.empty()) {
+                  luaL_dofile(L, shimPath.c_str());
+              }
 
               std::string path = FileUtils::getInstance()->fullPathForFilename("main.lua");
               int status = luaL_loadfile(L, path.c_str());
