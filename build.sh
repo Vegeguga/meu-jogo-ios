@@ -2,8 +2,9 @@
 set -e
 
 cp -rn res/*struct src/ 2>/dev/null || true
-cp -rn res/languages src/ 2>/dev/null || true
-cp -rn res/en/languages src/ 2>/dev/null || true
+mkdir -p src/languages/config
+find res -iname "*static_config_num*" -exec cp -n {} src/languages/config/ \; 2>/dev/null || true
+find res -type d -iname "*languages*" -exec sh -c 'cp -rn "$1"/* src/languages/ 2>/dev/null || true' _ {} \;
 
 cat << 'EOF' > src/module/updater/UpdaterScene.lua
 local UpdaterScene = {}
@@ -107,8 +108,7 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
       replaceScene = function(_, s) if s and s._onEnter then s._onEnter("enter") end end,
       getOpenGLView = function() return setmetatable({getFrameSize=function() return {width=1280,height=720} end}, dummy_mt) end,
       getActionManager = function() return dummy() end,
-            getTextureCache = function() return dummy() end,
-
+      getTextureCache = function() return dummy() end,
       getWinSize = function() return {width=1280, height=720} end,
       getVisibleSize = function() return {width=1280, height=720} end,
       getVisibleOrigin = function() return {x=0, y=0} end
@@ -135,6 +135,13 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
     } end },
     Application = { getInstance = function() return { getTargetPlatform = function() return 4 end, getCurrentLanguage = function() return 0 end } end },
     XMLHttpRequest = { new = function() return { open=function() end, send=function() end, registerScriptHandler=function() end } end },
+    Node = dummy(),
+    Sprite = dummy(),
+    Layer = dummy(),
+    Menu = dummy(),
+    MenuItem = dummy(),
+    Label = dummy(),
+    Texture2D = dummy(),
     Scene = { create = function()
       local s = { addChild=function() end }
       s.registerScriptHandler = function(_, fn) s._onEnter = fn end
