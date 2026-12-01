@@ -1,214 +1,163 @@
-BACKPACK_ID="0"
-CHANNEL_ID="0"
-GAME_PACKAGE_NAME="com.playwhale.game"
-PACK_VER="1"
-APP_VERSION="1.0.0"
-APP_BUILD_VERSION="1"
+BACKPACK_ID,CHANNEL_ID,PACK_VER="0","0","1"
+GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
 function requestGuideLog() end
 function requestLog() end
 
-function string.split(input, delimiter)
-  input = tostring(input)
-  delimiter = tostring(delimiter)
-  if (delimiter == "") then return false end
-  local pos, arr = 0, {}
-  for st, sp in function() return string.find(input, delimiter, pos, true) end do
-    table.insert(arr, string.sub(input, pos, st - 1))
-    pos = sp + 1
+function string.split(s,d)
+  s,d=tostring(s),tostring(d)
+  if d=="" then return false end
+  local p,a=0,{}
+  for st,sp in function() return string.find(s,d,p,true) end do
+    table.insert(a,string.sub(s,p,st-1));p=sp+1
   end
-  table.insert(arr, string.sub(input, pos))
-  return arr
+  table.insert(a,string.sub(s,p));return a
 end
-function string.ltrim(input) return string.gsub(input, "^[ \t\n\r]+", "") end
-function string.rtrim(input) return string.gsub(input, "[ \t\n\r]+$", "") end
-function string.trim(input) return string.rtrim(string.ltrim(input)) end
+function string.ltrim(s) return string.gsub(s,"^[ \t\n\r]+","") end
+function string.rtrim(s) return string.gsub(s,"[ \t\n\r]+$","") end
+function string.trim(s) return string.rtrim(string.ltrim(s)) end
 
-setmetatable(_G,{__index=function(_,k) if k=="BACKPACK_ID" or k=="CHANNEL_ID" or k=="PACK_VER" then return "0" end end})
-
-cc=cc or {}
-Application=cc.Application
-UserDefault=cc.UserDefault
-SimpleAudioEngine=cc.SimpleAudioEngine
-NotificationCenter=cc.NotificationCenter
-FileUtils=cc.FileUtils
-Director=cc.Director
+cc,ccui,ccs,sp=cc or {},ccui or {},ccs or {},sp or {}
+Application,UserDefault,SimpleAudioEngine=cc.Application,cc.UserDefault,cc.SimpleAudioEngine
+NotificationCenter,FileUtils,Director=cc.NotificationCenter,cc.FileUtils,cc.Director
 LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
 package.preload["LUACLEAR"]=function() return LUACLEAR end
+
+if not cc.AssetsManagerEx then
+  local AM={} AM.__index=AM
+  function AM:create(m,s) return setmetatable({_m=m,_s=s},AM) end
+  function AM:retain() end function AM:release() end
+  function AM:update() end function AM:checkUpdate() end
+  function AM:getState() return 0 end
+  function AM:getLocalManifest()
+    return {isLoaded=function() return true end,getVersion=function() return "1.0.2" end,
+      getPackageUrl=function() return "http://127.0.0" end,
+      getManifestFileUrl=function() return "http://127.0.0" end,
+      getVersionFileUrl=function() return "http://127.0.0" end,
+      getSearchPaths=function() return {} end}
+  end
+  function AM:getRemoteManifest() return self:getLocalManifest() end
+  cc.AssetsManagerEx=AM
+end
+AssetsManagerEx=cc.AssetsManagerEx
+
+if not cc.EventListenerAssetsManagerEx then
+  local EL={} EL.__index=EL
+  function EL:create(am,cb)
+    local sc=cc.Director:getInstance():getScheduler()
+    local id; id=sc:scheduleScriptFunc(function()
+      sc:unscheduleScriptEntry(id)
+      if cb then cb({getEventCode=function() return 4 end,getAssetId=function() return "" end,getMessage=function() return "" end,getPercent=function() return 100 end,getPercentByFile=function() return 100 end}) end
+    end,0.05,false)
+    return setmetatable({},EL)
+  end
+  cc.EventListenerAssetsManagerEx=EL
+end
+EventListenerAssetsManagerEx=cc.EventListenerAssetsManagerEx
+cc.EventAssetsManagerEx=cc.EventAssetsManagerEx or {EventCode={ERROR_NO_LOCAL_MANIFEST=0,ERROR_DOWNLOAD_MANIFEST=1,ERROR_PARSE_MANIFEST=2,NEW_VERSION_FOUND=3,ALREADY_UP_TO_DATE=4,UPDATE_PROGRESSION=5,ASSET_UPDATED=6,ERROR_UPDATING=7,UPDATE_FINISHED=8,UPDATE_FAILED=9,ERROR_DECOMPRESS=10}}
 
 function __G__TRACKBACK__(m)
   local t=tostring(m).."\n"..debug.traceback("",2)
   if showNativeAlert then showNativeAlert(t) end
   return m
 end
-
-local shown_err=false
-local old_print=print
+local shown,op=false,print
 print=function(...)
-  local t={}
-  for i=1,select("#",...) do t[i]=tostring(select(i,...)) end
-  local msg=table.concat(t," ")
-  if not shown_err and msg:find("LUA ERROR") and showNativeAlert then
-    shown_err=true
-    showNativeAlert(msg)
-  end
-  old_print(...)
+  local t={} for i=1,select("#",...) do t[i]=tostring(select(i,...)) end
+  local m=table.concat(t," ")
+  if not shown and m:find("LUA ERROR") and showNativeAlert then shown=true;showNativeAlert(m) end
+  op(...)
 end
 
-local function jcall(cls,mth,args,sig)
+local function jcall(c,mth,args,sig)
   local m=tostring(mth)
-  if type(args)=="table" then
-    for _,v in ipairs(args) do
-      if type(v)=="function" then v('{"code":0,"channel":"0","version":"1.0.0"}') end
-    end
-  end
-  if m:find("AndroidInfo") or m:find("DeviceInfo") then
-    return true,"000000000000000,0000000000000000,02:00:00:00:00:00,iPhone,15.0,1.0.0,1,0,0,0"
-  end
-  if m:find("Version") or m:find("version") then return true,"1.0.0" end
-  if m:find("Json") or m:find("Info") or m:find("Config") then return true,'{"code":0,"channel":"0","version":"1.0.0"}' end
-  if m:find("MetaData") or m:find("SouceKey") then return true,"0" end
+  if type(args)=="table" then for _,v in ipairs(args) do if type(v)=="function" then v('{"code":0,"channel":"0","version":"1.0.2"}') end end end
+  if m:find("AndroidInfo") or m:find("DeviceInfo") then return true,"000000000000000,0000000000000000,02:00:00:00:00:00,iPhone,15.0,1.0.2,1,0,0,0" end
+  if m:find("Version") or m:find("version") then return true,"1.0.2" end
+  if m:find("Json") or m:find("Info") or m:find("Config") then return true,'{"code":0,"channel":"0","version":"1.0.2"}' end
   if sig and sig:sub(-1)=="Z" then return true,true end
   if sig and sig:sub(-1)=="I" then return true,1 end
   return true,"0"
 end
-package.preload["luaj"]=function() return {callStaticMethod=jcall} end
-package.preload["luaoc"]=package.preload["luaj"]
-luaj={callStaticMethod=jcall}
-luaoc=luaj
+luaj={callStaticMethod=jcall} luaoc=luaj
+package.preload["luaj"]=function() return luaj end
+package.preload["luaoc"]=function() return luaj end
 
 package.preload["lfs"]=function()
   return {
     mkdir=function(p) cc.FileUtils:getInstance():createDirectory(p) return true end,
-    attributes=function(p)
-      local f=cc.FileUtils:getInstance()
-      return f:isDirectoryExist(p) and {mode="directory"} or (f:isFileExist(p) and {mode="file",size=1} or nil)
-    end,
+    attributes=function(p) local f=cc.FileUtils:getInstance() return f:isDirectoryExist(p) and {mode="directory"} or (f:isFileExist(p) and {mode="file",size=1} or nil) end,
     dir=function() return function() return nil end end,
     currentdir=function() return cc.FileUtils:getInstance():getWritablePath() end
   }
 end
 
-local json_mod = {}
-local function escape_str(s)
-  local in_char  = {'\\', '"', '/', '\b', '\f', '\n', '\r', '\t'}
-  local out_char = {'\\', '"', '/',  'b',  'f',  'n',  'r',  't'}
-  for i, c in ipairs(in_char) do s = s:gsub(c, '\\' .. out_char[i]) end
-  return s
-end
-local function skip_delim(str, pos, delim)
-  pos = pos + #str:match('^%s*', pos)
-  if str:sub(pos, pos) ~= delim then return pos, false end
-  return pos + 1, true
-end
-local function parse_str_val(str, pos, val)
-  val = val or ''
-  if pos > #str then return val, pos end
-  local c = str:sub(pos, pos)
-  if c == '"'  then return val, pos + 1 end
-  if c ~= '\\' then return parse_str_val(str, pos + 1, val .. c) end
-  local esc_map = {b = '\b', f = '\f', n = '\n', r = '\r', t = '\t'}
-  local nextc = str:sub(pos + 1, pos + 1)
-  return parse_str_val(str, pos + 2, val .. (esc_map[nextc] or nextc))
-end
-local function parse_num_val(str, pos)
-  local num_str = str:match('^-?%d+%.?%d*[eE]?[+-]?%d*', pos)
-  local val = tonumber(num_str)
-  return val, pos + #num_str
-end
-function json_mod.encode(obj)
-  local kind = type(obj)
-  if kind == 'table' then
-    local is_arr = true
-    local max = 0
-    for k, _ in pairs(obj) do
-      if type(k) ~= 'number' or k < 1 or math.floor(k) ~= k then is_arr = false break end
-      if k > max then max = k end
-    end
-    local s = {}
-    if is_arr and max > 0 then
-      for i = 1, max do s[#s + 1] = json_mod.encode(obj[i]) end
-      return '[' .. table.concat(s, ',') .. ']'
-    elseif is_arr and next(obj) == nil then
-      return '[]'
+local jm={}
+local function esc(s) return (tostring(s):gsub('\\','\\\\'):gsub('"','\\"'):gsub('\n','\\n'):gsub('\r','\\r'):gsub('\t','\\t')) end
+function jm.encode(o)
+  local k=type(o)
+  if k=="table" then
+    local arr,n=true,0
+    for x in pairs(o) do if type(x)~="number" or x<1 or math.floor(x)~=x then arr=false break end if x>n then n=x end end
+    local s={}
+    if arr and (n>0 or next(o)==nil) then
+      for i=1,n do s[i]=jm.encode(o[i]) end return "["..table.concat(s,",").."]"
     else
-      for k, v in pairs(obj) do
-        s[#s + 1] = '"' .. escape_str(tostring(k)) .. '":' .. json_mod.encode(v)
-      end
-      return '{' .. table.concat(s, ',') .. '}'
+      for x,v in pairs(o) do s[#s+1]='"'..esc(x)..'":'..jm.encode(v) end return "{"..table.concat(s,",").."}"
     end
-  elseif kind == 'string' then return '"' .. escape_str(obj) .. '"'
-  elseif kind == 'number' then return tostring(obj)
-  elseif kind == 'boolean' then return tostring(obj)
-  elseif kind == 'nil' then return 'null'
-  else return 'null' end
+  elseif k=="string" then return '"'..esc(o)..'"'
+  elseif k=="number" or k=="boolean" then return tostring(o)
+  else return "null" end
 end
-function json_mod.decode(str, pos, end_delim)
-  if type(str) ~= 'string' or str == '' then return nil end
-  pos = pos or 1
-  pos = pos + #str:match('^%s*', pos)
-  local first = str:sub(pos, pos)
-  if first == '{' then
-    local obj, key = {}, true
-    pos = pos + 1
+function jm.decode(s,p)
+  if type(s)~="string" or s=="" then return nil end
+  p=(p or 1)+#s:match("^%s*",p)
+  local c=s:sub(p,p)
+  if c=="{" then
+    local o,k={} p=p+1
     while true do
-      key, pos = json_mod.decode(str, pos, '}')
-      if key == nil then return obj, pos end
-      pos = skip_delim(str, pos, ':')
-      obj[key], pos = json_mod.decode(str, pos)
-      pos = skip_delim(str, pos, ',')
+      p=p+#s:match("^%s*",p) if s:sub(p,p)=="}" then return o,p+1 end
+      k,p=jm.decode(s,p) p=p+#s:match("^%s*:%s*",p) o[k],p=jm.decode(s,p) p=p+#s:match("^%s*,?%s*",p)
     end
-  elseif first == '[' then
-    local arr, val = {}, true
-    pos = pos + 1
+  elseif c=="[" then
+    local a,v={} p=p+1
     while true do
-      val, pos = json_mod.decode(str, pos, ']')
-      if val == nil then return arr, pos end
-      arr[#arr + 1] = val
-      pos = skip_delim(str, pos, ',')
+      p=p+#s:match("^%s*",p) if s:sub(p,p)=="]" then return a,p+1 end
+      v,p=jm.decode(s,p) a[#a+1]=v p=p+#s:match("^%s*,?%s*",p)
     end
-  elseif first == '"' then return parse_str_val(str, pos + 1)
-  elseif first == '-' or first:match('%d') then return parse_num_val(str, pos)
-  elseif first == end_delim then return nil, pos + 1
-  else
-    local literals = {['true'] = true, ['false'] = false, ['null'] = json_mod.null}
-    for lit_str, lit_val in pairs(literals) do
-      local lit_end = pos + #lit_str - 1
-      if str:sub(pos, lit_end) == lit_str then return lit_val, lit_end + 1 end
+  elseif c=='"' then
+    local b,i={},p+1
+    while i<=#s do
+      local ch=s:sub(i,i)
+      if ch=='"' then return table.concat(b),i+1 end
+      if ch=='\\' then local nx=s:sub(i+1,i+1) b[#b+1]=({n="\n",r="\r",t="\t"})[nx] or nx i=i+2
+      else b[#b+1]=ch i=i+1 end
     end
-    return nil, pos
-  end
+  elseif c=="-" or c:match("%d") then
+    local ns=s:match("^-?%d+%.?%d*[eE]?[+-]?%d*",p) return tonumber(ns),p+#ns
+  elseif s:sub(p,p+3)=="true" then return true,p+4
+  elseif s:sub(p,p+4)=="false" then return false,p+5
+  elseif s:sub(p,p+3)=="null" then return nil,p+4 end
 end
-cjson=json_mod
-json=json_mod
-package.preload["cjson"]=function() return json_mod end
+cjson,json=jm,jm
+package.preload["cjson"]=function() return jm end
 
 device={platform="ios",model="iPhone",language="pt",writablePath=cc.FileUtils:getInstance():getWritablePath(),cachePath=cc.FileUtils:getInstance():getWritablePath(),directorySeparator="/",pathSeparator=":",getOpenUDID=function() return "0000000000000000" end}
 network={isLocalWiFiAvailable=function() return true end,isInternetConnectionAvailable=function() return true end,getInternetConnectionStatus=function() return 1 end}
 
-local active_reqs={}
-local H={} H.__index=H
+local act,H={},{} H.__index=H
 function H:createWithUrl(c,u,m)
   local r=setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
-  r._xhr=cc.XMLHttpRequest:new()
-  r._xhr.responseType=cc.XMLHTTPREQUEST_RESPONSE_STRING
-  active_reqs[r]=true
-  return r
+  r._x=cc.XMLHttpRequest:new();r._x.responseType=cc.XMLHTTPREQUEST_RESPONSE_STRING;act[r]=true;return r
 end
 function H:addRequestHeader(h) table.insert(self._h,h) end
 function H:addPOSTValue(k,v) table.insert(self._pv,tostring(k).."="..tostring(v)) end
 function H:setPOSTData(d) self._pd=d end
-function H:setTimeout(t) if self._xhr then self._xhr.timeout=t end end
+function H:setTimeout(t) if self._x then self._x.timeout=t end end
 function H:start()
-  local x=self._xhr
-  x:open(self._m,self._url)
-  for _,h in ipairs(self._h) do
-    local k,v=string.match(h,"^([^:]+):%s*(.+)$")
-    if k and v then x:setRequestHeader(k,v) end
-  end
+  local x=self._x;x:open(self._m,self._url)
+  for _,h in ipairs(self._h) do local k,v=h:match("^([^:]+):%s*(.+)$") if k and v then x:setRequestHeader(k,v) end end
   x:registerScriptHandler(function()
-    active_reqs[self]=nil
-    self._sc=x.status or 0
-    self._res=x.response or ""
+    act[self]=nil;self._sc=x.status or 0;self._res=x.response or ""
     self._st=(self._sc>=200 and self._sc<400) and 3 or 5
     if self._cb then self._cb({name=(self._st==3)and"completed"or"failed",request=self}) end
   end)
