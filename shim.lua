@@ -5,43 +5,27 @@ local function log(s)
 end
 pcall(function()
   cc.Director:getInstance():getScheduler():scheduleScriptFunc(function()
+    BACKPACK_ID,CHANNEL_ID,PACK_VER=BACKPACK_ID or"0",CHANNEL_ID or"0",PACK_VER or"1"
     local sc=cc.Director:getInstance():getRunningScene()
     if sc and not lbl and cc.Label then
       lbl=cc.Label:createWithSystemFont(table.concat(dbg,"\n"),"Helvetica",14)
       lbl:setAnchorPoint(0,1);lbl:setPosition(20,cc.Director:getInstance():getWinSize().height-40)
       lbl:setColor({r=0,g=255,b=0});sc:addChild(lbl,999999)
     end
-  end,0.2,false)
+  end,0.05,false)
 end)
 
 BACKPACK_ID,CHANNEL_ID,PACK_VER="0","0","1"
 GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
 function requestGuideLog() end function requestLog() end
 
-local _og,_os=debug.getmetatable,debug.setmetatable
-local function patch_g()
-  BACKPACK_ID,CHANNEL_ID,PACK_VER=BACKPACK_ID or"0",CHANNEL_ID or"0",PACK_VER or"1"
-  local mt=_og(_G)
-  if type(mt)=="table" and not mt._p then
-    local oi=mt.__index; mt._p=true
-    mt.__index=function(t,k)
-      if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end
-      if k=="PACK_VER" then return "1" end
-      if type(oi)=="function" then return oi(t,k) elseif type(oi)=="table" then return oi[k] end
-    end
-    mt.__newindex=function(t,k,v)
-      if (k=="BACKPACK_ID" or k=="CHANNEL_ID") and v==nil then v="0" end
-      if k=="PACK_VER" and v==nil then v="1" end
-      rawset(t,k,v)
-    end
-  elseif not mt then
-    _os(_G,{_p=true,__index=function(_,k) return (k=="BACKPACK_ID" or k=="CHANNEL_ID") and "0" or (k=="PACK_VER" and "1" or nil) end,
-      __newindex=function(t,k,v) if (k=="BACKPACK_ID" or k=="CHANNEL_ID") and v==nil then v="0" elseif k=="PACK_VER" and v==nil then v="1" end rawset(t,k,v) end})
-  end
-end
-
 local _req=require
-require=function(m) log("req: "..tostring(m)) local r=_req(m) patch_g() return r end
+require=function(m)
+  log("req: "..tostring(m))
+  local r=_req(m)
+  BACKPACK_ID,CHANNEL_ID,PACK_VER=BACKPACK_ID or"0",CHANNEL_ID or"0",PACK_VER or"1"
+  return r
+end
 
 function string.split(s,d)
   s,d=tostring(s),tostring(d) if d=="" then return false end
