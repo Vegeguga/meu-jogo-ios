@@ -32,7 +32,6 @@ FileUtils=cc.FileUtils
 Director=cc.Director
 LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
 package.preload["LUACLEAR"]=function() return LUACLEAR end
-setmetatable(_G,{__index=function(_,k) if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end end})
 
 function __G__TRACKBACK__(m)
   local t=tostring(m).."\n"..debug.traceback("",2)
@@ -65,7 +64,7 @@ local function jcall(cls,mth,args,sig)
   end
   if m:find("Version") or m:find("version") then return true,"1.0.0" end
   if m:find("Json") or m:find("Info") or m:find("Config") then return true,'{"code":0,"channel":"0","version":"1.0.0"}' end
-  if m:find("Url") or m:find("URL") then return true,"" end
+  if m:find("MetaData") or m:find("SouceKey") then return true,"0" end
   if sig and sig:sub(-1)=="Z" then return true,true end
   if sig and sig:sub(-1)=="I" then return true,1 end
   return true,"0"
@@ -87,31 +86,101 @@ package.preload["lfs"]=function()
   }
 end
 
-local function enc(v)
-  local t=type(v)
-  if v==nil then return "null"
-  elseif t=="boolean" or t=="number" then return tostring(v)
-  elseif t=="string" then return string.format("%q",v)
-  elseif t=="table" then
-    local a,n=true,0
-    for k in pairs(v) do n=n+1 if type(k)~="number" then a=false break end end
-    local o={}
-    if a then for i=1,n do o[i]=enc(v[i]) end return "["..table.concat(o,",").."]"
-    else for k,val in pairs(v) do table.insert(o,string.format("%q",tostring(k))..":"..enc(val)) end return "{"..table.concat(o,",").."}" end
+local json_mod = {}
+local function escape_str(s)
+  local in_char  = {'\\', '"', '/', '\b', '\f', '\n', '\r', '\t'}
+  local out_char = {'\\', '"', '/',  'b',  'f',  'n',  'r',  't'}
+  for i, c in ipairs(in_char) do s = s:gsub(c, '\\' .. out_char[i]) end
+  return s
+end
+local function skip_delim(str, pos, delim, err_if_missing)
+  pos = pos + #str:match('^%s*', pos)
+  if str:sub(pos, pos) ~= delim then return pos, false end
+  return pos + 1, true
+end
+local function parse_str_val(str, pos, val)
+  val = val or ''
+  local early_end_error = 'End of input found while parsing string.'
+  if pos > #str then error(early_end_error) end
+  local c = str:sub(pos, pos)
+  if c == '"'  then return val, pos + 1 end
+  if c ~= '\\' then return parse_str_val(str, pos + 1, val .. c) end
+  local esc_map = {b = '\b', f = '\f', n = '\n', r = '\r', t = '\t'}
+  local nextc = str:sub(pos + 1, pos + 1)
+  if not nextc then error(early_end_error) end
+  return parse_str_val(str, pos + 2, val .. (esc_map[nextc] or nextc))
+end
+local function parse_num_val(str, pos)
+  local num_str = str:match('^-?%d+%.?%d*[eE]?[+-]?%d*', pos)
+  local val = tonumber(num_str)
+  return val, pos + #num_str
+end
+function json_mod.encode(obj)
+  local kind = type(obj)
+  if kind == 'table' then
+    local is_arr = true
+    local max = 0
+    for k, _ in pairs(obj) do
+      if type(k) ~= 'number' or k < 1 or math.floor(k) ~= k then is_arr = false break end
+      if k > max then max = k end
+    end
+    local s = {}
+    if is_arr and max > 0 then
+      for i = 1, max do s[#s + 1] = json_mod.encode(obj[i]) end
+      return '[' .. table.concat(s, ',') .. ']'
+    elseif is_arr and next(obj) == nil then
+      return '[]'
+    else
+      for k, v in pairs(obj) do
+        s[#s + 1] = '"' .. escape_str(tostring(k)) .. '":' .. json_mod.encode(v)
+      end
+      return '{' .. table.concat(s, ',') .. '}'
+    end
+  elseif kind == 'string' then return '"' .. escape_str(obj) .. '"'
+  elseif kind == 'number' then return tostring(obj)
+  elseif kind == 'boolean' then return tostring(obj)
+  elseif kind == 'nil' then return 'null'
+  else return 'null' end
+end
+function json_mod.decode(str, pos, end_delim)
+  if type(str) ~= 'string' or str == '' then return nil end
+  pos = pos or 1
+  pos = pos + #str:match('^%s*', pos)
+  local first = str:sub(pos, pos)
+  if first == '{' then
+    local obj, key, delim_found = {}, true, true
+    pos = pos + 1
+    while true do
+      key, pos = json_mod.decode(str, pos, '}')
+      if key == nil then return obj, pos end
+      pos = skip_delim(str, pos, ':', true)
+      obj[key], pos = json_mod.decode(str, pos)
+      pos, delim_found = skip_delim(str, pos, ',')
+    end
+  elseif first == '[' then
+    local arr, val, delim_found = {}, true, true
+    pos = pos + 1
+    while true do
+      val, pos = json_mod.decode(str, pos, ']')
+      if val == nil then return arr, pos end
+      arr[#arr + 1] = val
+      pos, delim_found = skip_delim(str, pos, ',')
+    end
+  elseif first == '"' then return parse_str_val(str, pos + 1)
+  elseif first == '-' or first:match('%d') then return parse_num_val(str, pos)
+  elseif first == end_delim then return nil, pos + 1
+  else
+    local literals = {['true'] = true, ['false'] = false, ['null'] = json_mod.null}
+    for lit_str, lit_val in pairs(literals) do
+      local lit_end = pos + #lit_str - 1
+      if str:sub(pos, lit_end) == lit_str then return lit_val, lit_end + 1 end
+    end
+    return nil, pos
   end
-  return "null"
 end
-
-local function dec(s)
-  if type(s)~="string" or s=="" then return {} end
-  local fn=loadstring("return "..s:gsub('"(.-)"%s*:','["%1"]='):gsub("%[","{"):gsub("%]","}"):gsub(":null",":nil"))
-  if fn then local ok,r=pcall(fn) if ok then return r end end
-  return {}
-end
-
-cjson={encode=enc,decode=dec}
-json=cjson
-package.preload["cjson"]=function() return cjson end
+cjson=json_mod
+json=json_mod
+package.preload["cjson"]=function() return json_mod end
 
 device={platform="ios",model="iPhone",language="pt",writablePath=cc.FileUtils:getInstance():getWritablePath(),cachePath=cc.FileUtils:getInstance():getWritablePath(),directorySeparator="/",pathSeparator=":",getOpenUDID=function() return "0000000000000000" end}
 network={isLocalWiFiAvailable=function() return true end,isInternetConnectionAvailable=function() return true end,getInternetConnectionStatus=function() return 1 end}
