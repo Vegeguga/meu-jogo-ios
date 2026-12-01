@@ -32,7 +32,7 @@ jobs:
           cp libluajit.a ../../cocos2d-x/external/lua/luajit/prebuilt/ios/libluajit.a
           cp *.h ../../cocos2d-x/external/lua/luajit/include/
 
-      - name: Configurar jogo, neutralizar Android (luaj) e ativar alerta de erro na tela
+      - name: Configurar jogo, rede HTTP completa e alerta de erro
         run: |
           rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
           cp -r ./res cocos2d-x/tests/lua-empty-test/res
@@ -50,6 +50,7 @@ jobs:
           #include "scripting/lua-bindings/manual/CCLuaEngine.h"
           #include "cocos2d.h"
           #include "scripting/lua-bindings/manual/lua_module_register.h"
+          #include "network/HttpClient.h"
 
           USING_NS_CC;
 
@@ -67,25 +68,23 @@ jobs:
               lua_State* L = engine->getLuaStack()->getLuaState();
               lua_module_register(L);
 
+              // Garante que a fabrica HTTP (HttpClient) esteja inicializada antes do Lua rodar
+              network::HttpClient::getInstance();
+
               FileUtils::getInstance()->addSearchPath("src");
               FileUtils::getInstance()->addSearchPath("res");
 
               std::string path = FileUtils::getInstance()->fullPathForFilename("main.lua");
-              if (path.empty() || !FileUtils::getInstance()->isFileExist("main.lua")) {
-                  MessageBox("Arquivo main.lua NAO encontrado no bundle!", "Erro de Arquivo");
-                  return true;
-              }
-
               int status = luaL_loadfile(L, path.c_str());
               if (status != 0) {
                   const char* err = lua_tostring(L, -1);
-                  MessageBox(err ? err : "Erro desconhecido ao carregar main.lua", "Erro LoadFile");
+                  MessageBox(err ? err : "Erro ao carregar main.lua", "Erro LoadFile");
                   return true;
               }
 
               if (lua_pcall(L, 0, LUA_MULTRET, 0) != 0) {
                   const char* err = lua_tostring(L, -1);
-                  MessageBox(err ? err : "Erro desconhecido ao executar main.lua", "Erro Execucao");
+                  MessageBox(err ? err : "Erro ao executar main.lua", "Erro Execucao");
                   return true;
               }
               return true;
