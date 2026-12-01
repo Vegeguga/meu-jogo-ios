@@ -3,24 +3,14 @@ GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
 function requestGuideLog() end
 function requestLog() end
 
-local _orig_smt=setmetatable
-setmetatable=function(t,mt)
-  if t==_G and type(mt)=="table" then
-    local oi=mt.__index
-    mt.__index=function(tbl,k)
-      if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end
-      if k=="PACK_VER" then return "1" end
-      if k=="GAME_PACKAGE_NAME" then return "com.playwhale.game" end
-      if type(oi)=="function" then return oi(tbl,k) elseif type(oi)=="table" then return oi[k] end
-    end
-  end
-  return _orig_smt(t,mt)
+local _req=require
+require=function(m)
+  local r=_req(m)
+  BACKPACK_ID=BACKPACK_ID or "0"
+  CHANNEL_ID=CHANNEL_ID or "0"
+  PACK_VER=PACK_VER or "1"
+  return r
 end
-_orig_smt(_G,{__index=function(_,k)
-  if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end
-  if k=="PACK_VER" then return "1" end
-  if k=="GAME_PACKAGE_NAME" then return "com.playwhale.game" end
-end})
 
 function string.split(s,d)
   s,d=tostring(s),tostring(d)
@@ -40,6 +30,15 @@ Application,UserDefault,SimpleAudioEngine=cc.Application,cc.UserDefault,cc.Simpl
 NotificationCenter,FileUtils,Director=cc.NotificationCenter,cc.FileUtils,cc.Director
 LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
 package.preload["LUACLEAR"]=function() return LUACLEAR end
+
+SDKUtil=setmetatable({
+  callOCInterface=function(m) return "0" end,
+  getSouceKeyData=function() return "0" end,
+  getMetaDataByKey=function() return "0" end,
+  getUniquePsuedoID=function() return "offline-device" end,
+  getGoogleAAID=function() return "offline-device" end
+},{__index=function() return function() return "0" end end})
+package.preload["SDKUtil"]=function() return SDKUtil end
 
 if not cc.AssetsManagerEx then
   local AM={} AM.__index=AM
