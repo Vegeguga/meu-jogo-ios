@@ -20,7 +20,7 @@ GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
 function requestGuideLog() end function requestLog() end
 function showAlert(t,m,b,cb) if cb then pcall(cb,{buttonIndex=1}) end end
 
-package.path="res/en?.lua;res/en?/init.lua;res/?.lua;res/?/init.lua;"..package.path
+package.path="src/?.lua;src/?/init.lua;"..package.path
 pcall(function()
   local fu=cc.FileUtils:getInstance()
   fu:addSearchPath("res/en",true)
