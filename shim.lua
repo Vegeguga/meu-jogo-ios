@@ -1,5 +1,7 @@
 BACKPACK_ID="0"
 CHANNEL_ID="0"
+LUACLEAR=setmetatable({},{__index=function() return function() return "" end end})
+package.preload["LUACLEAR"]=function() return LUACLEAR end
 setmetatable(_G,{__index=function(_,k) if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end end})
 
 function __G__TRACKBACK__(m)
