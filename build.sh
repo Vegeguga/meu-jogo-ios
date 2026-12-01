@@ -88,7 +88,6 @@ cd ../..
 
 clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
 
-# Descriptografa e descompacta todos os .lua cifrados (Base64 + XXTEA + zlib) para Lua puro
 ./luajit_host -e '
   local bit = require("bit")
   local zlib = require("zlib")
@@ -156,7 +155,7 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
   end
 
   local key = "dfesd3434lf#%#$99874#$@ff"
-  local p = io.popen("find src res -name \"*.lua\"")
+  local p = io.popen("find src/struct src/languages -name \"*.lua\"")
   local count = 0
   for path in p:lines() do
     local f = io.open(path, "rb")
