@@ -39,47 +39,22 @@ require=function(m)
   return r
 end
 
-local b64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'
-local function b64dec(data)
-  data=data:gsub('[^'..b64..'=]','')
-  return (data:gsub('.',function(x)
-    if x=='=' then return '' end
-    local r,f='',(b64:find(x,1,true)-1)
-    for i=6,1,-1 do r=r..(f%2^i-f%2^(i-1)>0 and '1' or '0') end
-    return r
-  end):gsub('%d%d%d?%d?%d?%d?%d?%d?',function(x)
-    if #x~=8 then return '' end
-    local c=0
-    for i=1,8 do c=c+(x:sub(i,i)=='1' and 2^(8-i) or 0) end
-    return string.char(c)
-  end))
-end
-
-local function try_decode_file(path, raw)
+local function try_decode_file(mod, path)
   local ok_ls, LS = pcall(_req, "utils.LoaderStruct")
   if ok_ls and type(LS)=="table" then
-    for _, fn in pairs(LS) do
-      if type(fn)=="function" then
-        local ok, res = pcall(fn, LS, path)
-        if ok and type(res)=="table" then return function() return res end end
-        local ok2, res2 = pcall(fn, path)
-        if ok2 and type(res2)=="table" then return function() return res2 end end
+    local short = mod:gsub("^struct%.", ""):gsub("^languages%.config%.", "")
+    for _, name in ipairs({short, mod, path}) do
+      for _, fn in pairs(LS) do
+        if type(fn)=="function" then
+          local ok, res = pcall(fn, LS, name)
+          if ok and type(res)=="table" then return function() return res end end
+          local ok2, res2 = pcall(fn, name)
+          if ok2 and type(res2)=="table" then return function() return res2 end end
+        end
       end
     end
   end
-  local dec = b64dec(raw)
-  local ok_z, zlib = pcall(_req, "zlib")
-  if ok_z and zlib and zlib.inflate then
-    for _, wb in ipairs({15+32, 15, -15}) do
-      local ok, res = pcall(function() return zlib.inflate(wb)(dec) end)
-      if ok and type(res)=="string" and #res>0 then
-        local f = loadstring(res, "@"..path)
-        if f then return f end
-      end
-    end
-  end
-  local f = loadstring(dec, "@"..path)
-  if f then return f end
+  return function() return {} end
 end
 
 table.insert(package.loaders,2,function(mod)
@@ -90,8 +65,7 @@ table.insert(package.loaders,2,function(mod)
     if f then
       local raw=f:read('*a'); f:close()
       if raw and #raw>16 and raw:sub(1,3)~='\x1bLJ' and raw:match('^[A-Za-z0-9+/=\r\n]+$') then
-        local loader = try_decode_file(path, raw)
-        if loader then return loader end
+        return try_decode_file(mod, path)
       end
       break
     end
@@ -130,7 +104,7 @@ cc.Native=cc.Native or {showAlert=showAlert,createAlert=function() end,addAlertB
 cc.Network=cc.Network or {isLocalWiFiAvailable=function() return true end,isInternetConnectionAvailable=function() return true end,getInternetConnectionStatus=function() return 1 end}
 
 local cr={md5=function() return "00000000000000000000000000000000" end,encodeBase64=function(s) return tostring(s or "") end,decodeBase64=function(s) return tostring(s or "") end,encryptXXTEA=function(p) return tostring(p or "") end,decryptXXTEA=function(c) return tostring(c or "") end,encryptAES256=function(p) return tostring(p or "") end,decryptAES256=function(c) return tostring(c or "") end}
-crypto=cr; package.preload["Crypto"]=function() return cr end
+crypto=cr; cc.Crypto=cr; Crypto=cr; package.preload["Crypto"]=function() return cr end
 
 if not cc.AssetsManagerEx then
   local AM={} AM.__index=AM
