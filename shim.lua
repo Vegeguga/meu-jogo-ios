@@ -21,6 +21,21 @@ function requestGuideLog() end function requestLog() end
 
 local _req=require
 require=function(m)
+  table.insert(package.loaders, function(mod)
+  if mod:find("^struct%.") or mod:find("^config%.") or mod:find("^data%.") then
+    log("[STUB] "..mod)
+    print("[AUTO-STUB] modulo ausente criado: "..mod)
+    return function()
+      local mt
+      mt={__index=function(_,k)
+        if k=="id" or k=="ID" or k=="level" or k=="num" or k=="count" then return 1 end
+        return setmetatable({},mt)
+      end,__tostring=function() return "" end,__concat=function(a,b) return tostring(a)..tostring(b) end}
+      return setmetatable({},mt)
+    end
+  end
+end)
+
   log("req: "..tostring(m))
   local r=_req(m)
   BACKPACK_ID,CHANNEL_ID,PACK_VER=BACKPACK_ID or"0",CHANNEL_ID or"0",PACK_VER or"1"
