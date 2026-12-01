@@ -19,7 +19,7 @@ jobs:
           gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
           gh repo clone brimworks/lua-zlib -- --depth 1
           cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
-          cp lua-zlib/lua_zlib.c cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
+          sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
 
       - name: Compilar LuaJIT 2.1 GC64 para iOS
         env:
