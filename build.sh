@@ -1,10 +1,8 @@
 #!/bin/bash
 set -e
 
-# Copia as tabelas de dados (res/enstruct, etc.) para dentro de src/ onde o jogo procura
 cp -rn res/*struct src/ 2>/dev/null || true
 
-# 1. UpdaterScene.lua e UpdaterLite.lua que entram direto no jogo e reportam qualquer erro
 cat << 'EOF' > src/module/updater/UpdaterScene.lua
 local UpdaterScene = {}
 function UpdaterScene:create()
@@ -71,7 +69,6 @@ gh repo clone brimworks/lua-zlib -- --depth 1
 gh repo clone LuaJIT/LuaJIT -- --depth 1 --branch v2.1
 cp -r cocos2d-x-3rd-party-libs-bin/* cocos2d-x/external/
 sed -e 's/<lua.h>/"lua.h"/g' -e 's/<lauxlib.h>/"lauxlib.h"/g' -e 's/<lualib.h>/"lualib.h"/g' lua-zlib/lua_zlib.c > cocos2d-x/tests/lua-empty-test/project/Classes/lua_zlib.c
-# 2. Compila o LuaJIT GC64 nativo do macOS + zlib.so para testar os scripts do jogo aqui mesmo
 cd LuaJIT/src
 MACOSX_DEPLOYMENT_TARGET=11.0 make XCFLAGS="-DLUAJIT_ENABLE_GC64" luajit
 cp luajit ../../luajit_host
@@ -85,10 +82,7 @@ cp *.h ../../cocos2d-x/external/lua/luajit/include/
 cd ../..
 
 clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
-echo "=== STRINGS STARTGAME / STARTGAME2 / CHECKOBB ==="
-strings -n 4 src/StartGame.lua src/StartGame2.lua src/module/updater/checkObbVersion.lua | head -n 100 || true
 
-# 3. Teste completo do jogo no GitHub Actions (roda shim + main + UpdaterScene + StartGame)
 ./luajit_host -e '
   package.path = "src/?.lua;src/?/init.lua;" .. package.path
   local scheduled = {}
@@ -159,19 +153,19 @@ strings -n 4 src/StartGame.lua src/StartGame2.lua src/module/updater/checkObbVer
 
   print("--- 4. Testando StartGame direto ---")
   local ok3, err3 = pcall(require, "StartGame")
-    print("--- 5. Testando StartGame2 direto ---")
-  local ok5, err5 = pcall(require, "StartGame2")
-  print("--- 6. Testando StartGame3 direto ---")
-local ok6, err6 = pcall(require, "StartGame3")
-if not ok6 then print(">>> ERRO NO STARTGAME3: " .. tostring(err6)) end
-
-  if not ok5 then print(">>> ERRO NO STARTGAME2: " .. tostring(err5)) end
-
   if not ok3 then print(">>> ERRO NO STARTGAME: " .. tostring(err3)) end
 
+  print("--- 5. Testando StartGame2 direto ---")
+  local ok5, err5 = pcall(require, "StartGame2")
+  if not ok5 then print(">>> ERRO NO STARTGAME2: " .. tostring(err5)) end
+
+  print("--- 6. Testando StartGame3 direto ---")
+  local ok6, err6 = pcall(require, "StartGame3")
+  if not ok6 then print(">>> ERRO NO STARTGAME3: " .. tostring(err6)) end
+
   while idx <= #scheduled do
-    local ok4, err4 = pcall(scheduled[idx])
-    if not ok4 then print(">>> ERRO NO TIMER POS-STARTGAME " .. idx .. ": " .. tostring(err4)) end
+    local ok7, err7 = pcall(scheduled[idx])
+    if not ok7 then print(">>> ERRO NO TIMER POS-STARTGAME3 " .. idx .. ": " .. tostring(err7)) end
     idx = idx + 1
   end
 
@@ -185,6 +179,10 @@ cp ./shim.lua cocos2d-x/tests/lua-empty-test/src/http_shim.lua
 cp ./AppDelegate.cpp cocos2d-x/tests/lua-empty-test/project/Classes/AppDelegate.cpp
 sed -i '' -e 's/#include "iconv.h"/#include <iconv.h>/g' -e 's/iconv_close(_iconv)/iconv_close((iconv_t)_iconv)/g' -e 's/iconv(_iconv,/iconv((iconv_t)_iconv,/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
 
+/usr/libexec/PlistBuddy -c "Add :NSAppTransportSecurity dict" -c "Add :NSAppTransportSecurity:NSAllowsArbitraryLoads bool true" cocos2d-x/tests/lua-empty-test/project/ios/Info.plist || true
+
+xcodebuild -project cocos2d-x/build/cocos2d_tests.xcodeproj -scheme "lua-empty-test iOS" -configuration Release -sdk iphoneos ARCHS=arm64 IPHONEOS_DEPLOYMENT_TARGET=12.0 CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO CONFIGURATION_BUILD_DIR="$PWD/output"
+mkdir -p Payload && cp -r "output/lua-empty-test iOS.app" Payload/MeuJogo.app && zip -r MeuJogo.ipa Payload
 /usr/libexec/PlistBuddy -c "Add :NSAppTransportSecurity dict" -c "Add :NSAppTransportSecurity:NSAllowsArbitraryLoads bool true" cocos2d-x/tests/lua-empty-test/project/ios/Info.plist || true
 
 xcodebuild -project cocos2d-x/build/cocos2d_tests.xcodeproj -scheme "lua-empty-test iOS" -configuration Release -sdk iphoneos ARCHS=arm64 IPHONEOS_DEPLOYMENT_TARGET=12.0 CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO CONFIGURATION_BUILD_DIR="$PWD/output"
