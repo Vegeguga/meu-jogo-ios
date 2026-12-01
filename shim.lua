@@ -36,7 +36,6 @@ end
 function string.ltrim(s) return (s:gsub("^[ \t\n\r]+","")) end
 function string.rtrim(s) return (s:gsub("[ \t\n\r]+$","")) end
 function string.trim(s) return s:rtrim():ltrim() end
-
 cc,ccui,ccs,sp=cc or {},ccui or {},ccs or {},sp or {}
 Application,UserDefault,SimpleAudioEngine=cc.Application,cc.UserDefault,cc.SimpleAudioEngine
 NotificationCenter,FileUtils,Director=cc.NotificationCenter,cc.FileUtils,cc.Director
@@ -44,14 +43,15 @@ LUACLEAR=setmetatable({},{__index=function() return function() return "" end end
 package.preload["LUACLEAR"]=function() return LUACLEAR end
 SDKUtil=setmetatable({callOCInterface=function() return "0" end,getSouceKeyData=function() return "0" end,getMetaDataByKey=function() return "0" end,getUniquePsuedoID=function() return "offline-device" end,getGoogleAAID=function() return "offline-device" end},{__index=function() return function() return "0" end end})
 package.preload["SDKUtil"]=function() return SDKUtil end
-cc.LuaObjcBridge=cc.LuaObjcBridge or {callStaticMethod=function(c,m,a)
+LuaObjcBridge=LuaObjcBridge or cc.LuaObjcBridge or {callStaticMethod=function(c,m,a)
   local s=tostring(m)
   if s:find("Version") or s:find("version") then return true,"1.0.2" end
   if s:find("Info") or s:find("Json") or s:find("Config") then return true,'{"code":0,"channel":"0","version":"1.0.2"}' end
   return true,"0"
 end}
-cc.LuaJavaBridge=cc.LuaJavaBridge or cc.LuaObjcBridge
-
+cc.LuaObjcBridge=LuaObjcBridge
+LuaJavaBridge=LuaJavaBridge or cc.LuaJavaBridge or LuaObjcBridge
+cc.LuaJavaBridge=LuaJavaBridge
 cc.Native=cc.Native or {
   showAlert=function(t,m,b,cb) if cb then pcall(cb,{buttonIndex=1}) end end,
   createAlert=function() end,addAlertButton=function() end,removeAlert=function() end,
