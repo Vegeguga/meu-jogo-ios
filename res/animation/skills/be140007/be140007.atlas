@@ -1,0 +1,48 @@
+
+be140007.png
+size: 555,351
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk (1)
+  rotate: false
+  xy: 185, 2
+  size: 152, 151
+  orig: 203, 191
+  offset: 32, 0
+  index: -1
+atk (2)
+  rotate: true
+  xy: 369, 5
+  size: 164, 169
+  orig: 203, 191
+  offset: 20, 0
+  index: -1
+atk (3)
+  rotate: false
+  xy: 369, 171
+  size: 184, 178
+  orig: 203, 191
+  offset: 10, 1
+  index: -1
+atk (4)
+  rotate: true
+  xy: 185, 155
+  size: 194, 182
+  orig: 203, 191
+  offset: 7, 6
+  index: -1
+atk (5)
+  rotate: true
+  xy: 2, 146
+  size: 203, 181
+  orig: 203, 191
+  offset: 0, 10
+  index: -1
+atk (6)
+  rotate: false
+  xy: 2, 18
+  size: 120, 126
+  orig: 203, 191
+  offset: 53, 20
+  index: -1

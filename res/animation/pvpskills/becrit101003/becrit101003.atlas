@@ -1,0 +1,90 @@
+
+becrit101003.png
+size: 856,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10001
+  rotate: false
+  xy: 400, 26
+  size: 26, 24
+  orig: 240, 240
+  offset: 110, 132
+  index: -1
+10002
+  rotate: false
+  xy: 400, 52
+  size: 76, 74
+  orig: 240, 240
+  offset: 84, 114
+  index: -1
+10003
+  rotate: false
+  xy: 133, 11
+  size: 124, 107
+  orig: 240, 240
+  offset: 60, 99
+  index: -1
+10004
+  rotate: false
+  xy: 2, 2
+  size: 129, 116
+  orig: 240, 240
+  offset: 60, 94
+  index: -1
+10005
+  rotate: false
+  xy: 259, 4
+  size: 139, 121
+  orig: 240, 240
+  offset: 56, 91
+  index: -1
+10006
+  rotate: false
+  xy: 478, 2
+  size: 145, 123
+  orig: 240, 240
+  offset: 52, 90
+  index: -1
+10007
+  rotate: false
+  xy: 699, 2
+  size: 149, 129
+  orig: 240, 240
+  offset: 50, 83
+  index: -1
+10008
+  rotate: false
+  xy: 699, 133
+  size: 155, 136
+  orig: 240, 240
+  offset: 45, 74
+  index: -1
+10009
+  rotate: false
+  xy: 533, 127
+  size: 164, 142
+  orig: 240, 240
+  offset: 38, 65
+  index: -1
+10010
+  rotate: false
+  xy: 365, 128
+  size: 166, 141
+  orig: 240, 240
+  offset: 35, 56
+  index: -1
+10011
+  rotate: false
+  xy: 188, 127
+  size: 175, 142
+  orig: 240, 240
+  offset: 30, 45
+  index: -1
+10012
+  rotate: false
+  xy: 2, 120
+  size: 184, 149
+  orig: 240, 240
+  offset: 24, 30
+  index: -1

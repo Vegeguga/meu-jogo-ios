@@ -1,0 +1,69 @@
+
+lord_wind_02.png
+size: 309,318
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk-ljf (1)
+  rotate: true
+  xy: 2, 207
+  size: 109, 105
+  orig: 922, 576
+  offset: 230, 171
+  index: -1
+atk-ljf (2)
+  rotate: true
+  xy: 112, 104
+  size: 109, 100
+  orig: 922, 576
+  offset: 230, 170
+  index: -1
+atk-ljf (3)
+  rotate: false
+  xy: 109, 215
+  size: 107, 101
+  orig: 922, 576
+  offset: 230, 170
+  index: -1
+atk-ljf (4)
+  rotate: true
+  xy: 2, 101
+  size: 104, 108
+  orig: 922, 576
+  offset: 232, 170
+  index: -1
+atk-ljf (5)
+  rotate: true
+  xy: 112, 5
+  size: 97, 99
+  orig: 922, 576
+  offset: 237, 171
+  index: -1
+atk-ljf (6)
+  rotate: false
+  xy: 214, 116
+  size: 91, 97
+  orig: 922, 576
+  offset: 240, 173
+  index: -1
+atk-ljf (7)
+  rotate: true
+  xy: 218, 225
+  size: 91, 89
+  orig: 922, 576
+  offset: 241, 173
+  index: -1
+atk-ljf (8)
+  rotate: false
+  xy: 2, 7
+  size: 94, 92
+  orig: 922, 576
+  offset: 241, 174
+  index: -1
+atk-ljf (9)
+  rotate: false
+  xy: 213, 2
+  size: 93, 100
+  orig: 922, 576
+  offset: 243, 172
+  index: -1

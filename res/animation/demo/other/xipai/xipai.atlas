@@ -1,0 +1,13 @@
+
+xipai.png
+size: 77,109
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuka
+  rotate: false
+  xy: 2, 2
+  size: 73, 105
+  orig: 75, 107
+  offset: 1, 1
+  index: -1

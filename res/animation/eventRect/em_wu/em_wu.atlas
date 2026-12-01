@@ -1,0 +1,20 @@
+
+em_wu.png
+size: 306,181
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+frog
+  rotate: true
+  xy: 2, 2
+  size: 177, 173
+  orig: 179, 179
+  offset: 0, 2
+  index: -1
+wu
+  rotate: true
+  xy: 177, 6
+  size: 173, 127
+  orig: 173, 127
+  offset: 0, 0
+  index: -1

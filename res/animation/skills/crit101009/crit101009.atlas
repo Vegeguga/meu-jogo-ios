@@ -1,0 +1,173 @@
+
+crit101009.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/eff21
+  rotate: false
+  xy: 877, 406
+  size: 138, 188
+  orig: 138, 188
+  offset: 0, 0
+  index: -1
+eff/eff22_00016
+  rotate: false
+  xy: 899, 806
+  size: 118, 208
+  orig: 118, 208
+  offset: 0, 0
+  index: -1
+eff/eff22_00018
+  rotate: false
+  xy: 899, 596
+  size: 118, 208
+  orig: 118, 208
+  offset: 0, 0
+  index: -1
+eff/eff22_00020
+  rotate: false
+  xy: 877, 196
+  size: 118, 208
+  orig: 118, 208
+  offset: 0, 0
+  index: -1
+eff/eff23_00016
+  rotate: true
+  xy: 587, 249
+  size: 148, 245
+  orig: 148, 245
+  offset: 0, 0
+  index: -1
+eff/eff23_00018
+  rotate: false
+  xy: 418, 2
+  size: 148, 245
+  orig: 148, 245
+  offset: 0, 0
+  index: -1
+eff/eff23_00020
+  rotate: false
+  xy: 568, 2
+  size: 148, 245
+  orig: 148, 245
+  offset: 0, 0
+  index: -1
+eff/eff23_00022
+  rotate: false
+  xy: 718, 2
+  size: 148, 245
+  orig: 148, 245
+  offset: 0, 0
+  index: -1
+eff/eff24_00001
+  rotate: true
+  xy: 614, 568
+  size: 167, 261
+  orig: 167, 261
+  offset: 0, 0
+  index: -1
+eff/eff24_00003
+  rotate: true
+  xy: 614, 399
+  size: 167, 261
+  orig: 167, 261
+  offset: 0, 0
+  index: -1
+eff/eff24_00005
+  rotate: true
+  xy: 155, 27
+  size: 167, 261
+  orig: 167, 261
+  offset: 0, 0
+  index: -1
+eff/eff24_00007
+  rotate: false
+  xy: 418, 294
+  size: 167, 261
+  orig: 167, 261
+  offset: 0, 0
+  index: -1
+eff/eff24_00009
+  rotate: true
+  xy: 155, 388
+  size: 167, 261
+  orig: 167, 261
+  offset: 0, 0
+  index: -1
+eff/eff24_00011
+  rotate: true
+  xy: 155, 219
+  size: 167, 261
+  orig: 167, 261
+  offset: 0, 0
+  index: -1
+eff/eff2_00003
+  rotate: true
+  xy: 614, 737
+  size: 277, 283
+  orig: 277, 283
+  offset: 0, 0
+  index: -1
+eff/eff7_00000
+  rotate: false
+  xy: 2, 557
+  size: 151, 457
+  orig: 151, 457
+  offset: 0, 0
+  index: -1
+eff/eff7_00001
+  rotate: false
+  xy: 2, 98
+  size: 151, 457
+  orig: 151, 457
+  offset: 0, 0
+  index: -1
+eff/eff7_00002
+  rotate: true
+  xy: 155, 863
+  size: 151, 457
+  orig: 151, 457
+  offset: 0, 0
+  index: -1
+eff/eff7_00003
+  rotate: true
+  xy: 155, 710
+  size: 151, 457
+  orig: 151, 457
+  offset: 0, 0
+  index: -1
+eff/eff7_00004
+  rotate: true
+  xy: 155, 557
+  size: 151, 457
+  orig: 151, 457
+  offset: 0, 0
+  index: -1
+
+crit1010092.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/eff22_00022
+  rotate: false
+  xy: 2, 2
+  size: 118, 208
+  orig: 118, 208
+  offset: 0, 0
+  index: -1
+eff/eff22_00024
+  rotate: false
+  xy: 122, 2
+  size: 118, 208
+  orig: 118, 208
+  offset: 0, 0
+  index: -1
+eff/eff22_00026
+  rotate: false
+  xy: 242, 2
+  size: 118, 208
+  orig: 118, 208
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,174 @@
+
+pvp120009.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ghc_00005
+  rotate: false
+  xy: 2, 13
+  size: 91, 23
+  orig: 192, 192
+  offset: 56, 52
+  index: -1
+ghc_00006
+  rotate: true
+  xy: 449, 370
+  size: 132, 53
+  orig: 192, 192
+  offset: 32, 42
+  index: -1
+ghc_00007
+  rotate: false
+  xy: 153, 247
+  size: 133, 72
+  orig: 192, 192
+  offset: 33, 42
+  index: -1
+ghc_00008
+  rotate: false
+  xy: 148, 172
+  size: 133, 73
+  orig: 192, 192
+  offset: 33, 42
+  index: -1
+ghc_00009
+  rotate: false
+  xy: 162, 321
+  size: 135, 77
+  orig: 192, 192
+  offset: 33, 41
+  index: -1
+ghc_00010
+  rotate: false
+  xy: 299, 263
+  size: 134, 77
+  orig: 192, 192
+  offset: 34, 41
+  index: -1
+ghc_00011
+  rotate: false
+  xy: 2, 120
+  size: 134, 81
+  orig: 192, 192
+  offset: 34, 41
+  index: -1
+ghc_00012
+  rotate: false
+  xy: 2, 38
+  size: 135, 80
+  orig: 192, 192
+  offset: 33, 42
+  index: -1
+ghc_00013
+  rotate: false
+  xy: 139, 47
+  size: 127, 76
+  orig: 192, 192
+  offset: 36, 42
+  index: -1
+ghc_00014
+  rotate: false
+  xy: 288, 188
+  size: 122, 73
+  orig: 192, 192
+  offset: 37, 42
+  index: -1
+ghc_00015
+  rotate: false
+  xy: 283, 117
+  size: 109, 69
+  orig: 192, 192
+  offset: 50, 46
+  index: -1
+ghc_00016
+  rotate: false
+  xy: 268, 46
+  size: 109, 69
+  orig: 192, 192
+  offset: 49, 45
+  index: -1
+ghc_00017
+  rotate: true
+  xy: 412, 159
+  size: 102, 80
+  orig: 192, 192
+  offset: 38, 36
+  index: -1
+ghc_00018
+  rotate: false
+  xy: 162, 400
+  size: 141, 102
+  orig: 192, 192
+  offset: 25, 36
+  index: -1
+ghc_00019
+  rotate: false
+  xy: 2, 398
+  size: 158, 104
+  orig: 192, 192
+  offset: 20, 42
+  index: -1
+ghc_00020
+  rotate: false
+  xy: 2, 299
+  size: 149, 97
+  orig: 192, 192
+  offset: 23, 44
+  index: -1
+ghc_00021
+  rotate: false
+  xy: 2, 203
+  size: 144, 94
+  orig: 192, 192
+  offset: 24, 49
+  index: -1
+ghc_00022
+  rotate: false
+  xy: 305, 420
+  size: 142, 82
+  orig: 192, 192
+  offset: 25, 53
+  index: -1
+ghc_00023
+  rotate: false
+  xy: 305, 342
+  size: 139, 76
+  orig: 192, 192
+  offset: 26, 59
+  index: -1
+ghc_00024
+  rotate: false
+  xy: 138, 125
+  size: 120, 45
+  orig: 192, 192
+  offset: 32, 73
+  index: -1
+ghc_00025
+  rotate: false
+  xy: 394, 112
+  size: 82, 45
+  orig: 192, 192
+  offset: 56, 73
+  index: -1
+ghc_00026
+  rotate: false
+  xy: 394, 112
+  size: 82, 45
+  orig: 192, 192
+  offset: 56, 73
+  index: -1
+ghc_00027
+  rotate: false
+  xy: 394, 112
+  size: 82, 45
+  orig: 192, 192
+  offset: 56, 73
+  index: -1
+ghc_00028
+  rotate: false
+  xy: 394, 112
+  size: 82, 45
+  orig: 192, 192
+  offset: 56, 73
+  index: -1

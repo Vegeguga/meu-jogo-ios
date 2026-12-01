@@ -1,0 +1,230 @@
+
+hit110010.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/05/gregh0001
+  rotate: false
+  xy: 578, 274
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0002
+  rotate: false
+  xy: 770, 466
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0003
+  rotate: false
+  xy: 578, 158
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0004
+  rotate: false
+  xy: 578, 42
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0005
+  rotate: false
+  xy: 694, 274
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0006
+  rotate: false
+  xy: 694, 158
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0007
+  rotate: false
+  xy: 694, 42
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0008
+  rotate: false
+  xy: 886, 466
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0009
+  rotate: false
+  xy: 810, 350
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0010
+  rotate: false
+  xy: 810, 234
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0011
+  rotate: false
+  xy: 810, 118
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/05/gregh0012
+  rotate: false
+  xy: 810, 2
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0001
+  rotate: false
+  xy: 2, 774
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0002
+  rotate: false
+  xy: 2, 582
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0003
+  rotate: false
+  xy: 194, 774
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0004
+  rotate: false
+  xy: 2, 390
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0005
+  rotate: false
+  xy: 194, 582
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0006
+  rotate: false
+  xy: 386, 774
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0007
+  rotate: false
+  xy: 2, 198
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0008
+  rotate: false
+  xy: 194, 390
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0009
+  rotate: false
+  xy: 386, 582
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0010
+  rotate: false
+  xy: 578, 774
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0011
+  rotate: false
+  xy: 2, 6
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0012
+  rotate: false
+  xy: 194, 198
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0013
+  rotate: false
+  xy: 386, 390
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0014
+  rotate: false
+  xy: 578, 582
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0015
+  rotate: false
+  xy: 770, 774
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0016
+  rotate: false
+  xy: 194, 6
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0017
+  rotate: false
+  xy: 386, 198
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0018
+  rotate: false
+  xy: 578, 390
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0019
+  rotate: false
+  xy: 770, 582
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+images/effect/06/gegg0020
+  rotate: false
+  xy: 386, 6
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1

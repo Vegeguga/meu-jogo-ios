@@ -1,0 +1,97 @@
+
+be140099.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/daobao/11/jtyj0001
+  rotate: false
+  xy: 608, 760
+  size: 223, 257
+  orig: 350, 350
+  offset: 3, 17
+  index: -1
+effect/daobao/11/jtyj0002
+  rotate: false
+  xy: 2, 66
+  size: 237, 272
+  orig: 350, 350
+  offset: 15, 30
+  index: -1
+effect/daobao/11/jtyj0003
+  rotate: false
+  xy: 309, 755
+  size: 297, 262
+  orig: 350, 350
+  offset: 21, 15
+  index: -1
+effect/daobao/11/jtyj0004
+  rotate: true
+  xy: 2, 340
+  size: 340, 271
+  orig: 350, 350
+  offset: 10, 22
+  index: -1
+effect/daobao/11/jtyj0005
+  rotate: false
+  xy: 309, 539
+  size: 253, 214
+  orig: 350, 350
+  offset: 80, 80
+  index: -1
+effect/daobao/11/jtyj0006
+  rotate: false
+  xy: 309, 539
+  size: 253, 214
+  orig: 350, 350
+  offset: 80, 80
+  index: -1
+effect/daobao/11/jtyj0007
+  rotate: false
+  xy: 275, 312
+  size: 243, 225
+  orig: 350, 350
+  offset: 80, 77
+  index: -1
+effect/daobao/11/jtyj0008
+  rotate: true
+  xy: 833, 780
+  size: 237, 162
+  orig: 350, 350
+  offset: 82, 139
+  index: -1
+effect/daobao/11/jtyj0009
+  rotate: true
+  xy: 446, 123
+  size: 187, 132
+  orig: 350, 350
+  offset: 133, 147
+  index: -1
+effect/daobao/11/jtyj0010
+  rotate: true
+  xy: 446, 123
+  size: 187, 132
+  orig: 350, 350
+  offset: 133, 147
+  index: -1
+effect/daobao/11/jtyj0011
+  rotate: false
+  xy: 446, 2
+  size: 129, 119
+  orig: 350, 350
+  offset: 140, 159
+  index: -1
+effect/daobao/12/htyj0001
+  rotate: false
+  xy: 241, 67
+  size: 203, 243
+  orig: 350, 350
+  offset: 127, 68
+  index: -1
+effect/daobao/12/htyj0002
+  rotate: false
+  xy: 2, 682
+  size: 305, 335
+  orig: 350, 350
+  offset: 7, 10
+  index: -1

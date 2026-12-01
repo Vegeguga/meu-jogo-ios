@@ -1,0 +1,90 @@
+
+crew101006.png
+size: 923,193
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cb1
+  rotate: false
+  xy: 2, 7
+  size: 221, 184
+  orig: 221, 184
+  offset: 0, 0
+  index: -1
+cb2
+  rotate: false
+  xy: 225, 6
+  size: 168, 185
+  orig: 168, 185
+  offset: 0, 0
+  index: -1
+dg
+  rotate: false
+  xy: 531, 47
+  size: 134, 144
+  orig: 160, 160
+  offset: 14, 9
+  index: -1
+qg1
+  rotate: true
+  xy: 395, 37
+  size: 154, 134
+  orig: 154, 134
+  offset: 0, 0
+  index: -1
+t1
+  rotate: false
+  xy: 751, 9
+  size: 97, 98
+  orig: 97, 98
+  offset: 0, 0
+  index: -1
+t4
+  rotate: false
+  xy: 613, 2
+  size: 51, 43
+  orig: 51, 43
+  offset: 0, 0
+  index: -1
+t5
+  rotate: true
+  xy: 545, 3
+  size: 42, 66
+  orig: 42, 66
+  offset: 0, 0
+  index: -1
+wb1
+  rotate: false
+  xy: 667, 45
+  size: 82, 146
+  orig: 82, 146
+  offset: 0, 0
+  index: -1
+xb1
+  rotate: true
+  xy: 850, 14
+  size: 93, 71
+  orig: 93, 71
+  offset: 0, 0
+  index: -1
+xl
+  rotate: true
+  xy: 395, 6
+  size: 29, 99
+  orig: 29, 99
+  offset: 0, 0
+  index: -1
+xl1
+  rotate: true
+  xy: 496, 27
+  size: 8, 47
+  orig: 8, 47
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 751, 109
+  size: 126, 82
+  orig: 126, 82
+  offset: 0, 0
+  index: -1

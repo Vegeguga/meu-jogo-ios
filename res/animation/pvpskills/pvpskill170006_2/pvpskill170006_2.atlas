@@ -1,0 +1,90 @@
+
+pvpskill170006_2.png
+size: 474,545
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xia_00005
+  rotate: true
+  xy: 355, 10
+  size: 126, 67
+  orig: 768, 512
+  offset: 440, 79
+  index: -1
+xia_00007
+  rotate: false
+  xy: 2, 181
+  size: 171, 95
+  orig: 768, 512
+  offset: 414, 63
+  index: -1
+xia_00009
+  rotate: false
+  xy: 245, 407
+  size: 224, 136
+  orig: 768, 512
+  offset: 386, 38
+  index: -1
+xia_00011
+  rotate: false
+  xy: 2, 414
+  size: 241, 129
+  orig: 768, 512
+  offset: 380, 45
+  index: -1
+xia_00013
+  rotate: false
+  xy: 192, 301
+  size: 229, 104
+  orig: 768, 512
+  offset: 390, 59
+  index: -1
+xia_00015
+  rotate: false
+  xy: 2, 278
+  size: 188, 134
+  orig: 768, 512
+  offset: 412, 38
+  index: -1
+xia_00017
+  rotate: false
+  xy: 192, 186
+  size: 195, 113
+  orig: 768, 512
+  offset: 405, 52
+  index: -1
+xia_00019
+  rotate: true
+  xy: 175, 17
+  size: 167, 88
+  orig: 768, 512
+  offset: 418, 66
+  index: -1
+xia_00021
+  rotate: true
+  xy: 265, 17
+  size: 167, 88
+  orig: 768, 512
+  offset: 418, 66
+  index: -1
+xia_00023
+  rotate: false
+  xy: 2, 91
+  size: 167, 88
+  orig: 768, 512
+  offset: 418, 66
+  index: -1
+xia_00025
+  rotate: false
+  xy: 2, 2
+  size: 166, 87
+  orig: 768, 512
+  offset: 419, 67
+  index: -1
+xia_00027
+  rotate: true
+  xy: 389, 138
+  size: 161, 83
+  orig: 768, 512
+  offset: 422, 69
+  index: -1

@@ -1,0 +1,41 @@
+
+be_zbeatk2.png
+size: 855,259
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baokai_0000_niutouren-crit_00025.png
+  rotate: true
+  xy: 2, 7
+  size: 250, 180
+  orig: 255, 181
+  offset: 1, 1
+  index: -1
+baokai_0001_niutouren-crit_00026.png
+  rotate: true
+  xy: 184, 2
+  size: 255, 174
+  orig: 255, 181
+  offset: 0, 5
+  index: -1
+baokai_0002_niutouren-crit_00027.png
+  rotate: true
+  xy: 360, 21
+  size: 236, 164
+  orig: 255, 181
+  offset: 9, 11
+  index: -1
+baokai_0003_niutouren-crit_00028.png
+  rotate: true
+  xy: 526, 24
+  size: 233, 165
+  orig: 255, 181
+  offset: 12, 13
+  index: -1
+baokai_0004_niutouren-crit_00029.png
+  rotate: true
+  xy: 693, 29
+  size: 228, 160
+  orig: 255, 181
+  offset: 6, 15
+  index: -1

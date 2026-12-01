@@ -1,0 +1,258 @@
+
+crew140003face.png
+size: 993,240
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/fullskill-b (9)
+  rotate: false
+  xy: 206, 140
+  size: 247, 98
+  orig: 250, 98
+  offset: 0, 0
+  index: -1
+1414
+  rotate: false
+  xy: 848, 42
+  size: 33, 32
+  orig: 50, 50
+  offset: 10, 10
+  index: -1
+22654646
+  rotate: false
+  xy: 848, 8
+  size: 33, 32
+  orig: 50, 50
+  offset: 10, 10
+  index: -1
+bozi
+  rotate: true
+  xy: 479, 38
+  size: 100, 57
+  orig: 100, 57
+  offset: 0, 0
+  index: -1
+c/huo2/01_00035
+  rotate: true
+  xy: 2, 2
+  size: 24, 26
+  orig: 240, 160
+  offset: 92, 43
+  index: -1
+c/huo2/01_00036
+  rotate: false
+  xy: 966, 135
+  size: 25, 28
+  orig: 240, 160
+  offset: 91, 42
+  index: -1
+c/huo2/01_00037
+  rotate: false
+  xy: 913, 19
+  size: 27, 26
+  orig: 240, 160
+  offset: 90, 42
+  index: -1
+c/huo2/01_00038
+  rotate: false
+  xy: 883, 18
+  size: 28, 27
+  orig: 240, 160
+  offset: 89, 41
+  index: -1
+c/huo2/01_00039
+  rotate: false
+  xy: 883, 47
+  size: 30, 27
+  orig: 240, 160
+  offset: 88, 41
+  index: -1
+c/huo2/01_00040
+  rotate: false
+  xy: 942, 19
+  size: 26, 26
+  orig: 240, 160
+  offset: 88, 41
+  index: -1
+c/huo2/01_00041
+  rotate: true
+  xy: 945, 47
+  size: 27, 26
+  orig: 240, 160
+  offset: 87, 40
+  index: -1
+c/huo2/01_00042
+  rotate: false
+  xy: 915, 47
+  size: 28, 27
+  orig: 240, 160
+  offset: 86, 39
+  index: -1
+c/huo2/01_00043
+  rotate: true
+  xy: 819, 61
+  size: 16, 20
+  orig: 240, 160
+  offset: 87, 39
+  index: -1
+datui1
+  rotate: true
+  xy: 688, 60
+  size: 65, 83
+  orig: 65, 83
+  offset: 0, 0
+  index: -1
+er1
+  rotate: false
+  xy: 819, 79
+  size: 47, 57
+  orig: 47, 57
+  offset: 0, 0
+  index: -1
+er2
+  rotate: true
+  xy: 479, 2
+  size: 34, 53
+  orig: 34, 53
+  offset: 0, 0
+  index: -1
+gaoguang
+  rotate: false
+  xy: 676, 127
+  size: 120, 111
+  orig: 120, 111
+  offset: 0, 0
+  index: -1
+houzhua1
+  rotate: false
+  xy: 868, 76
+  size: 48, 27
+  orig: 48, 27
+  offset: 0, 0
+  index: -1
+houzhua2
+  rotate: false
+  xy: 918, 76
+  size: 48, 27
+  orig: 48, 27
+  offset: 0, 0
+  index: -1
+jianjia1
+  rotate: false
+  xy: 538, 43
+  size: 90, 72
+  orig: 90, 72
+  offset: 0, 0
+  index: -1
+jianjia2
+  rotate: false
+  xy: 883, 165
+  size: 96, 73
+  orig: 96, 73
+  offset: 0, 0
+  index: -1
+jianjiadi
+  rotate: true
+  xy: 966, 107
+  size: 26, 25
+  orig: 26, 25
+  offset: 0, 0
+  index: -1
+mao1
+  rotate: true
+  xy: 455, 140
+  size: 98, 88
+  orig: 98, 88
+  offset: 0, 0
+  index: -1
+mao2
+  rotate: true
+  xy: 612, 2
+  size: 39, 68
+  orig: 39, 68
+  offset: 0, 0
+  index: -1
+qianbi1
+  rotate: true
+  xy: 630, 45
+  size: 70, 56
+  orig: 70, 56
+  offset: 0, 0
+  index: -1
+qianzhua1
+  rotate: true
+  xy: 773, 61
+  size: 64, 44
+  orig: 64, 44
+  offset: 0, 0
+  index: -1
+quan
+  rotate: true
+  xy: 352, 10
+  size: 128, 125
+  orig: 128, 125
+  offset: 0, 0
+  index: -1
+qugan
+  rotate: false
+  xy: 2, 28
+  size: 202, 210
+  orig: 202, 210
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 545, 117
+  size: 129, 121
+  orig: 129, 121
+  offset: 0, 0
+  index: -1
+tou2
+  rotate: false
+  xy: 206, 10
+  size: 144, 128
+  orig: 144, 128
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 538, 2
+  size: 72, 39
+  orig: 72, 39
+  offset: 0, 0
+  index: -1
+xiaba
+  rotate: false
+  xy: 883, 105
+  size: 81, 58
+  orig: 81, 58
+  offset: 0, 0
+  index: -1
+xiaba2
+  rotate: false
+  xy: 798, 138
+  size: 83, 100
+  orig: 83, 100
+  offset: 0, 0
+  index: -1
+xiaobi1
+  rotate: false
+  xy: 688, 2
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
+xiaotui1
+  rotate: false
+  xy: 754, 4
+  size: 45, 54
+  orig: 45, 54
+  offset: 0, 0
+  index: -1
+xiaotui2
+  rotate: false
+  xy: 801, 5
+  size: 45, 54
+  orig: 45, 54
+  offset: 0, 0
+  index: -1

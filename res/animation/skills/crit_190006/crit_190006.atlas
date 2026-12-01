@@ -1,0 +1,258 @@
+
+crit_190006.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/fa/11/jd0001
+  rotate: true
+  xy: 759, 168
+  size: 25, 66
+  orig: 223, 272
+  offset: 96, 22
+  index: -1
+effect/fa/11/jd0002
+  rotate: true
+  xy: 324, 24
+  size: 46, 124
+  orig: 223, 272
+  offset: 85, 14
+  index: -1
+effect/fa/11/jd0003
+  rotate: true
+  xy: 328, 353
+  size: 100, 200
+  orig: 223, 272
+  offset: 59, 6
+  index: -1
+effect/fa/11/jd0004
+  rotate: true
+  xy: 575, 575
+  size: 134, 196
+  orig: 223, 272
+  offset: 43, 15
+  index: -1
+effect/fa/11/jd0005
+  rotate: false
+  xy: 871, 788
+  size: 137, 234
+  orig: 223, 272
+  offset: 42, 9
+  index: -1
+effect/fa/11/jd0006
+  rotate: true
+  xy: 346, 883
+  size: 139, 267
+  orig: 223, 272
+  offset: 41, 5
+  index: -1
+effect/fa/13/juyk0001
+  rotate: true
+  xy: 852, 843
+  size: 25, 17
+  orig: 223, 272
+  offset: 96, 40
+  index: -1
+effect/fa/13/juyk0002
+  rotate: true
+  xy: 722, 98
+  size: 63, 38
+  orig: 223, 272
+  offset: 77, 30
+  index: -1
+effect/fa/13/juyk0003
+  rotate: true
+  xy: 331, 578
+  size: 152, 242
+  orig: 223, 272
+  offset: 32, 17
+  index: -1
+effect/fa/13/juyk0004
+  rotate: false
+  xy: 174, 522
+  size: 155, 243
+  orig: 223, 272
+  offset: 32, 16
+  index: -1
+effect/fa/13/juyk0005
+  rotate: false
+  xy: 170, 263
+  size: 156, 246
+  orig: 223, 272
+  offset: 32, 13
+  index: -1
+effect/fa/13/juyk0006
+  rotate: false
+  xy: 165, 6
+  size: 157, 248
+  orig: 223, 272
+  offset: 32, 11
+  index: -1
+effect/fa/13/juyk0007
+  rotate: true
+  xy: 601, 711
+  size: 157, 249
+  orig: 223, 272
+  offset: 32, 10
+  index: -1
+effect/fa/13/juyk0008
+  rotate: false
+  xy: 2, 2
+  size: 161, 252
+  orig: 223, 272
+  offset: 32, 7
+  index: -1
+effect/fa/13/juyk0009
+  rotate: false
+  xy: 2, 256
+  size: 166, 253
+  orig: 223, 272
+  offset: 31, 6
+  index: -1
+effect/fa/13/juyk0010
+  rotate: false
+  xy: 176, 768
+  size: 168, 254
+  orig: 223, 272
+  offset: 31, 5
+  index: -1
+effect/fa/13/juyk0011
+  rotate: false
+  xy: 2, 511
+  size: 170, 254
+  orig: 223, 272
+  offset: 30, 5
+  index: -1
+effect/fa/13/juyk0012
+  rotate: false
+  xy: 2, 767
+  size: 172, 255
+  orig: 223, 272
+  offset: 28, 4
+  index: -1
+effect/fa/13/juyk0013
+  rotate: true
+  xy: 615, 870
+  size: 152, 254
+  orig: 223, 272
+  offset: 35, 5
+  index: -1
+effect/fa/13/juyk0014
+  rotate: true
+  xy: 346, 732
+  size: 149, 253
+  orig: 223, 272
+  offset: 37, 6
+  index: -1
+effect/fa/13/juyk0015
+  rotate: true
+  xy: 331, 455
+  size: 121, 205
+  orig: 223, 272
+  offset: 51, 24
+  index: -1
+effect/pug/11/kre0001
+  rotate: false
+  xy: 864, 211
+  size: 87, 86
+  orig: 170, 170
+  offset: 40, 43
+  index: -1
+effect/pug/11/kre0002
+  rotate: false
+  xy: 759, 195
+  size: 103, 102
+  orig: 170, 170
+  offset: 32, 35
+  index: -1
+effect/pug/11/kre0003
+  rotate: false
+  xy: 596, 41
+  size: 124, 120
+  orig: 170, 170
+  offset: 22, 22
+  index: -1
+effect/pug/11/kre0004
+  rotate: false
+  xy: 683, 437
+  size: 139, 136
+  orig: 170, 170
+  offset: 12, 18
+  index: -1
+effect/pug/11/kre0005
+  rotate: false
+  xy: 824, 437
+  size: 140, 138
+  orig: 170, 170
+  offset: 12, 17
+  index: -1
+effect/pug/11/kre0006
+  rotate: true
+  xy: 473, 169
+  size: 129, 141
+  orig: 170, 170
+  offset: 18, 16
+  index: -1
+effect/pug/11/kre0007
+  rotate: true
+  xy: 773, 577
+  size: 132, 141
+  orig: 170, 170
+  offset: 16, 16
+  index: -1
+effect/pug/11/kre0008
+  rotate: true
+  xy: 674, 300
+  size: 135, 141
+  orig: 170, 170
+  offset: 14, 16
+  index: -1
+effect/pug/11/kre0009
+  rotate: false
+  xy: 324, 72
+  size: 139, 140
+  orig: 170, 170
+  offset: 11, 15
+  index: -1
+effect/pug/11/kre0010
+  rotate: false
+  xy: 817, 299
+  size: 141, 136
+  orig: 170, 170
+  offset: 11, 18
+  index: -1
+effect/pug/11/kre0011
+  rotate: false
+  xy: 530, 300
+  size: 142, 135
+  orig: 170, 170
+  offset: 11, 19
+  index: -1
+effect/pug/11/kre0012
+  rotate: false
+  xy: 616, 163
+  size: 141, 135
+  orig: 170, 170
+  offset: 13, 19
+  index: -1
+effect/pug/11/kre0013
+  rotate: false
+  xy: 328, 214
+  size: 143, 137
+  orig: 170, 170
+  offset: 12, 18
+  index: -1
+effect/pug/11/kre0014
+  rotate: false
+  xy: 538, 437
+  size: 143, 136
+  orig: 170, 170
+  offset: 12, 18
+  index: -1
+effect/pug/11/kre0015
+  rotate: true
+  xy: 465, 44
+  size: 123, 129
+  orig: 170, 170
+  offset: 22, 22
+  index: -1

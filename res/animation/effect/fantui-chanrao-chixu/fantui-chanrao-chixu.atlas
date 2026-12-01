@@ -1,0 +1,118 @@
+
+fantui-chanrao-chixu.png
+size: 963,234
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fan-chanrao0001
+  rotate: true
+  xy: 333, 95
+  size: 137, 99
+  orig: 200, 150
+  offset: 34, 33
+  index: -1
+fan-chanrao0003
+  rotate: true
+  xy: 719, 97
+  size: 135, 96
+  orig: 200, 150
+  offset: 35, 33
+  index: -1
+fan-chanrao0005
+  rotate: false
+  xy: 691, 2
+  size: 134, 93
+  orig: 200, 150
+  offset: 34, 33
+  index: -1
+fan-chanrao0007
+  rotate: false
+  xy: 2, 2
+  size: 135, 90
+  orig: 200, 150
+  offset: 33, 33
+  index: -1
+fan-chanrao0009
+  rotate: false
+  xy: 553, 7
+  size: 136, 87
+  orig: 200, 150
+  offset: 32, 34
+  index: -1
+fan-chanrao0011
+  rotate: false
+  xy: 139, 3
+  size: 137, 89
+  orig: 200, 150
+  offset: 32, 35
+  index: -1
+fan-chanrao0013
+  rotate: true
+  xy: 105, 94
+  size: 138, 96
+  orig: 200, 150
+  offset: 31, 34
+  index: -1
+fan-chanrao0015
+  rotate: true
+  xy: 2, 94
+  size: 138, 101
+  orig: 200, 150
+  offset: 31, 34
+  index: -1
+fan-chanrao0017
+  rotate: true
+  xy: 434, 95
+  size: 137, 93
+  orig: 200, 150
+  offset: 32, 34
+  index: -1
+fan-chanrao0019
+  rotate: false
+  xy: 278, 2
+  size: 137, 91
+  orig: 200, 150
+  offset: 32, 34
+  index: -1
+fan-chanrao0021
+  rotate: true
+  xy: 529, 96
+  size: 136, 88
+  orig: 200, 150
+  offset: 32, 34
+  index: -1
+fan-chanrao0023
+  rotate: false
+  xy: 417, 2
+  size: 134, 91
+  orig: 200, 150
+  offset: 33, 33
+  index: -1
+fan-chanrao0025
+  rotate: false
+  xy: 827, 2
+  size: 134, 94
+  orig: 200, 150
+  offset: 34, 33
+  index: -1
+fan-chanrao0027
+  rotate: true
+  xy: 817, 98
+  size: 134, 96
+  orig: 200, 150
+  offset: 35, 33
+  index: -1
+fan-chanrao0029
+  rotate: true
+  xy: 619, 97
+  size: 135, 98
+  orig: 200, 150
+  offset: 35, 33
+  index: -1
+pskill110005_1
+  rotate: true
+  xy: 203, 95
+  size: 137, 128
+  orig: 150, 150
+  offset: 4, 16
+  index: -1

@@ -1,0 +1,153 @@
+
+skill170004.png
+size: 842,235
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill_00000
+  rotate: false
+  xy: 670, 1
+  size: 51, 54
+  orig: 1000, 700
+  offset: 618, 257
+  index: -1
+skill_00001
+  rotate: true
+  xy: 670, 57
+  size: 70, 74
+  orig: 1000, 700
+  offset: 609, 254
+  index: -1
+skill_00002
+  rotate: true
+  xy: 749, 56
+  size: 84, 86
+  orig: 1000, 700
+  offset: 602, 255
+  index: -1
+skill_00003
+  rotate: false
+  xy: 749, 141
+  size: 92, 93
+  orig: 1000, 700
+  offset: 598, 258
+  index: -1
+skill_00004
+  rotate: false
+  xy: 1, 2
+  size: 100, 100
+  orig: 1000, 700
+  offset: 594, 261
+  index: -1
+skill_00005
+  rotate: false
+  xy: 301, 8
+  size: 107, 96
+  orig: 1000, 700
+  offset: 590, 263
+  index: -1
+skill_00006
+  rotate: true
+  xy: 396, 112
+  size: 122, 85
+  orig: 1000, 700
+  offset: 581, 269
+  index: -1
+skill_00007
+  rotate: true
+  xy: 315, 107
+  size: 127, 80
+  orig: 1000, 700
+  offset: 578, 272
+  index: -1
+skill_00008
+  rotate: true
+  xy: 155, 105
+  size: 129, 79
+  orig: 1000, 700
+  offset: 577, 272
+  index: -1
+skill_00009
+  rotate: true
+  xy: 235, 105
+  size: 129, 79
+  orig: 1000, 700
+  offset: 577, 272
+  index: -1
+skill_00010
+  rotate: true
+  xy: 1, 103
+  size: 131, 76
+  orig: 1000, 700
+  offset: 576, 273
+  index: -1
+skill_00011
+  rotate: true
+  xy: 78, 103
+  size: 131, 76
+  orig: 1000, 700
+  offset: 576, 273
+  index: -1
+skill_00012
+  rotate: true
+  xy: 482, 112
+  size: 122, 82
+  orig: 1000, 700
+  offset: 581, 270
+  index: -1
+skill_00013
+  rotate: true
+  xy: 565, 122
+  size: 112, 91
+  orig: 1000, 700
+  offset: 587, 265
+  index: -1
+skill_00014
+  rotate: false
+  xy: 102, 5
+  size: 102, 97
+  orig: 1000, 700
+  offset: 593, 263
+  index: -1
+skill_00015
+  rotate: true
+  xy: 205, 2
+  size: 102, 95
+  orig: 1000, 700
+  offset: 593, 264
+  index: -1
+skill_00016
+  rotate: true
+  xy: 657, 128
+  size: 106, 91
+  orig: 1000, 700
+  offset: 591, 266
+  index: -1
+skill_00017
+  rotate: true
+  xy: 495, 3
+  size: 108, 90
+  orig: 1000, 700
+  offset: 590, 267
+  index: -1
+skill_00018
+  rotate: true
+  xy: 409, 1
+  size: 110, 85
+  orig: 1000, 700
+  offset: 589, 270
+  index: -1
+skill_00019
+  rotate: true
+  xy: 586, 9
+  size: 112, 83
+  orig: 1000, 700
+  offset: 588, 271
+  index: -1
+skill_00020_26
+  rotate: true
+  xy: 586, 9
+  size: 112, 83
+  orig: 1000, 700
+  offset: 588, 271
+  index: -1

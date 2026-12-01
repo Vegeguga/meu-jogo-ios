@@ -1,0 +1,76 @@
+
+b180007.png
+size: 163,290
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+heilong-zd (1)
+  rotate: false
+  xy: 1, 174
+  size: 83, 54
+  orig: 111, 61
+  offset: 26, 3
+  index: -1
+heilong-zd (10)
+  rotate: false
+  xy: 86, 195
+  size: 75, 46
+  orig: 111, 61
+  offset: 33, 7
+  index: -1
+heilong-zd (13)
+  rotate: false
+  xy: 86, 242
+  size: 76, 47
+  orig: 111, 61
+  offset: 32, 8
+  index: -1
+heilong-zd (16)
+  rotate: true
+  xy: 102, 110
+  size: 84, 46
+  orig: 111, 61
+  offset: 24, 5
+  index: -1
+heilong-zd (19)
+  rotate: true
+  xy: 106, 34
+  size: 75, 48
+  orig: 111, 61
+  offset: 33, 4
+  index: -1
+heilong-zd (22)
+  rotate: true
+  xy: 51, 3
+  size: 79, 54
+  orig: 111, 61
+  offset: 29, 1
+  index: -1
+heilong-zd (25)
+  rotate: true
+  xy: 1, 88
+  size: 85, 52
+  orig: 111, 61
+  offset: 25, 2
+  index: -1
+heilong-zd (28)
+  rotate: true
+  xy: 1, 1
+  size: 86, 49
+  orig: 111, 61
+  offset: 22, 8
+  index: -1
+heilong-zd (4)
+  rotate: false
+  xy: 1, 229
+  size: 84, 60
+  orig: 111, 61
+  offset: 24, 0
+  index: -1
+heilong-zd (7)
+  rotate: true
+  xy: 54, 83
+  size: 90, 47
+  orig: 111, 61
+  offset: 18, 8
+  index: -1

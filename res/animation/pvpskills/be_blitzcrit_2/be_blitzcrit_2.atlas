@@ -1,0 +1,20 @@
+
+be_blitzcrit_2.png
+size: 121,50
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+critdi/01
+  rotate: false
+  xy: 2, 2
+  size: 85, 46
+  orig: 180, 180
+  offset: 45, 56
+  index: -1
+critguangyun/01
+  rotate: false
+  xy: 89, 18
+  size: 30, 30
+  orig: 45, 45
+  offset: 9, 8
+  index: -1

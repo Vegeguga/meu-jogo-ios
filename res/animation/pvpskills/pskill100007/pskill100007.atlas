@@ -1,0 +1,111 @@
+
+pskill100007.png
+size: 792,93
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1903fsk21111
+  rotate: true
+  xy: 326, 28
+  size: 63, 61
+  orig: 64, 64
+  offset: 1, 2
+  index: -1
+_0000_dao_00024
+  rotate: true
+  xy: 172, 2
+  size: 89, 76
+  orig: 130, 142
+  offset: 41, 7
+  index: -1
+_0001_dao_00022
+  rotate: false
+  xy: 2, 2
+  size: 85, 89
+  orig: 130, 142
+  offset: 41, 5
+  index: -1
+_0002_dao_00020
+  rotate: true
+  xy: 89, 6
+  size: 85, 81
+  orig: 130, 142
+  offset: 41, 9
+  index: -1
+_0003_dao_00018
+  rotate: false
+  xy: 500, 17
+  size: 47, 74
+  orig: 130, 142
+  offset: 0, 51
+  index: -1
+_0004_dao_00016
+  rotate: false
+  xy: 549, 16
+  size: 44, 75
+  orig: 130, 142
+  offset: 3, 52
+  index: -1
+_0005_dao_00014
+  rotate: false
+  xy: 595, 15
+  size: 41, 76
+  orig: 130, 142
+  offset: 8, 52
+  index: -1
+_0006_dao_00012
+  rotate: false
+  xy: 679, 15
+  size: 38, 76
+  orig: 130, 142
+  offset: 13, 52
+  index: -1
+_0007_dao_00010
+  rotate: false
+  xy: 756, 14
+  size: 34, 77
+  orig: 130, 142
+  offset: 18, 50
+  index: -1
+_0008_dao_00008
+  rotate: false
+  xy: 451, 15
+  size: 47, 76
+  orig: 130, 142
+  offset: 30, 45
+  index: -1
+_0009_dao_00006
+  rotate: true
+  xy: 389, 28
+  size: 63, 60
+  orig: 130, 142
+  offset: 36, 43
+  index: -1
+_0010_dao_00004
+  rotate: true
+  xy: 638, 16
+  size: 75, 39
+  orig: 130, 142
+  offset: 35, 36
+  index: -1
+_0011_dao_00002
+  rotate: true
+  xy: 719, 13
+  size: 78, 35
+  orig: 130, 142
+  offset: 36, 28
+  index: -1
+_0012_dao_00026
+  rotate: true
+  xy: 250, 7
+  size: 84, 74
+  orig: 130, 142
+  offset: 41, 0
+  index: -1
+r1tx6
+  rotate: false
+  xy: 326, 12
+  size: 68, 14
+  orig: 71, 15
+  offset: 1, 0
+  index: -1

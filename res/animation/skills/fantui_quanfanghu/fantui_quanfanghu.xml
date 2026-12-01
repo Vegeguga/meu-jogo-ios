@@ -1,0 +1,63 @@
+<skeleton name="fantui_quanfanghu" frameRate="24" version="2.1">
+  <armatures>
+    <armature name="fantui_quanfanghu">
+      <b name="t1" x="7" y="-21.55" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0">
+        <d name="fantui_quanfanghu_62873" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_10491" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_51977" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_41942" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_26077" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_57779" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_62013" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_41252" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_60795" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_70770" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_39449" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_26476" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_91804" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_49883" pX="0" pY="0"/>
+        <d name="fantui_quanfanghu_83186" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="fantui_quanfanghu">
+      <mov name="mv" dr="15" to="6" drTW="15" lp="0" twE="NaN">
+        <b name="t1" sc="1" dl="0">
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="0" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="1" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="2" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="3" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="4" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="5" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="6" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="7" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="8" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="9" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="10" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="11" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="12" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="13" dr="1"/>
+          <f x="7" y="-21.55" cocos2d_x="-56" cocos2d_y="-104.05" kX="0" kY="0" cX="1" cY="1" pX="63" pY="82.5" z="0" dI="14" dr="1"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="fantui_quanfanghu" width="1024" height="512">
+    <SubTexture name="fantui_quanfanghu_83186" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="0" y="167"/>
+    <SubTexture name="fantui_quanfanghu_49883" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="256" y="0"/>
+    <SubTexture name="fantui_quanfanghu_91804" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="640" y="167"/>
+    <SubTexture name="fantui_quanfanghu_26476" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="512" y="0"/>
+    <SubTexture name="fantui_quanfanghu_39449" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="256" y="167"/>
+    <SubTexture name="fantui_quanfanghu_70770" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="768" y="0"/>
+    <SubTexture name="fantui_quanfanghu_60795" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="768" y="167"/>
+    <SubTexture name="fantui_quanfanghu_41252" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+    <SubTexture name="fantui_quanfanghu_62013" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="128" y="0"/>
+    <SubTexture name="fantui_quanfanghu_57779" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="384" y="0"/>
+    <SubTexture name="fantui_quanfanghu_26077" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="640" y="0"/>
+    <SubTexture name="fantui_quanfanghu_41942" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="896" y="0"/>
+    <SubTexture name="fantui_quanfanghu_51977" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="128" y="167"/>
+    <SubTexture name="fantui_quanfanghu_10491" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="384" y="167"/>
+    <SubTexture name="fantui_quanfanghu_62873" width="126" height="165" cocos2d_pX="0" cocos2d_pY="0" x="512" y="167"/>
+  </TextureAtlas>
+</skeleton>

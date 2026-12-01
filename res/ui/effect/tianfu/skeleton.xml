@@ -1,0 +1,64 @@
+<dragonBones name="tianfu" frameRate="24" version="2.3">
+ <armature name="tianfu">
+  <bone name="tianfu (1).png">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="tianfu (1).png" parent="tianfu (1).png" z="0" blendMode="add">
+    <display name="tianfu1" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="53.5" pY="56.5"/>
+    </display>
+    <display name="tianfu2" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="53.5" pY="56.5"/>
+    </display>
+    <display name="tianfu3" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="53.5" pY="56.5"/>
+    </display>
+    <display name="tianfu4" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="53.5" pY="56.5"/>
+    </display>
+    <display name="tianfu5" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="53.5" pY="56.5"/>
+    </display>
+    <display name="tianfu6" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="53.5" pY="56.5"/>
+    </display>
+    <display name="tianfu7" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="53.5" pY="56.5"/>
+    </display>
+    <display name="tianfu8" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="53.5" pY="56.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="16" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="tianfu (1).png" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

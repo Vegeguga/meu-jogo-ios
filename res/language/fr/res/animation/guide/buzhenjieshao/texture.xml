@@ -1,0 +1,6 @@
+<TextureAtlas name="buzhenjieshao" imagePath="texture.png">
+ <SubTexture name="buzhenjieshao_86482" x="0" y="0" width="702" height="432"/>
+ <SubTexture name="buzhenjieshao_30707" x="704" y="0" width="55" height="321"/>
+ <SubTexture name="buzhenjieshao_74972" x="0" y="434" width="355" height="61"/>
+ <SubTexture name="buzhenjieshao_9874" x="704" y="323" width="312" height="60"/>
+</TextureAtlas>

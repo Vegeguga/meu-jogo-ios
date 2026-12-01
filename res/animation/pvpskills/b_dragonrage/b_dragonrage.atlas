@@ -1,0 +1,104 @@
+
+b_dragonrage.png
+size: 808,275
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01-tou
+  rotate: false
+  xy: 2, 92
+  size: 177, 181
+  orig: 177, 184
+  offset: 0, 0
+  index: -1
+01-xiahegu
+  rotate: false
+  xy: 673, 13
+  size: 133, 109
+  orig: 133, 109
+  offset: 0, 0
+  index: -1
+1903fsk21111
+  rotate: true
+  xy: 124, 27
+  size: 63, 61
+  orig: 64, 64
+  offset: 1, 2
+  index: -1
+d1
+  rotate: true
+  xy: 679, 131
+  size: 142, 25
+  orig: 160, 40
+  offset: 14, 4
+  index: -1
+gulong0001
+  rotate: false
+  xy: 706, 215
+  size: 59, 58
+  orig: 200, 200
+  offset: 109, 113
+  index: -1
+gulong0002
+  rotate: true
+  xy: 481, 2
+  size: 111, 97
+  orig: 200, 200
+  offset: 69, 82
+  index: -1
+gulong0003
+  rotate: true
+  xy: 580, 3
+  size: 119, 91
+  orig: 200, 200
+  offset: 57, 80
+  index: -1
+gulong0004
+  rotate: false
+  xy: 2, 3
+  size: 120, 87
+  orig: 200, 200
+  offset: 43, 72
+  index: -1
+gulong0005
+  rotate: false
+  xy: 337, 4
+  size: 142, 106
+  orig: 200, 200
+  offset: 32, 59
+  index: -1
+gulong0006
+  rotate: true
+  xy: 556, 124
+  size: 149, 121
+  orig: 200, 200
+  offset: 33, 51
+  index: -1
+gulong0007
+  rotate: true
+  xy: 426, 115
+  size: 158, 128
+  orig: 200, 200
+  offset: 28, 47
+  index: -1
+gulong0008
+  rotate: true
+  xy: 181, 111
+  size: 162, 132
+  orig: 200, 200
+  offset: 26, 45
+  index: -1
+gulong0009
+  rotate: true
+  xy: 315, 112
+  size: 161, 109
+  orig: 200, 200
+  offset: 25, 57
+  index: -1
+gulong0010
+  rotate: false
+  xy: 187, 3
+  size: 148, 106
+  orig: 200, 200
+  offset: 26, 61
+  index: -1

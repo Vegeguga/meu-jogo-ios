@@ -1,0 +1,104 @@
+{
+"skeleton": { "hash": "CrToF6hv7QtaK//9douyl7a9jQE", "spine": "2.1.27", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "d", "parent": "root", "scaleX": 1.02, "scaleY": 1.02 }
+],
+"slots": [
+	{ "name": "f", "bone": "d", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"f": {
+			"gewg0001": { "width": 300, "height": 234 },
+			"gewg0002": { "width": 300, "height": 234 },
+			"gewg0003": { "width": 300, "height": 234 },
+			"gewg0004": { "width": 300, "height": 234 },
+			"gewg0005": { "width": 300, "height": 234 },
+			"gewg0006": { "width": 300, "height": 234 },
+			"gewg0007": { "width": 300, "height": 234 },
+			"gewg0008": { "width": 300, "height": 234 },
+			"gewg0009": { "width": 300, "height": 234 },
+			"gewg0010": { "width": 300, "height": 234 },
+			"gewg0011": { "width": 300, "height": 234 },
+			"gewg0012": { "width": 300, "height": 234 },
+			"gewg0013": { "width": 300, "height": 234 },
+			"gewg0014": { "width": 300, "height": 234 },
+			"gewg0015": { "width": 300, "height": 234 },
+			"gewg0016": { "width": 300, "height": 234 },
+			"gewg0017": { "width": 300, "height": 234 },
+			"gewg0018": { "width": 300, "height": 234 },
+			"gewg0019": { "width": 300, "height": 234 },
+			"gewg0020": { "width": 300, "height": 234 },
+			"gewg0021": { "width": 300, "height": 234 },
+			"gewg0022": { "width": 300, "height": 234 },
+			"gewg0023": { "width": 300, "height": 234 },
+			"gewg0024": { "width": 300, "height": 234 },
+			"gewg0025": { "width": 300, "height": 234 },
+			"gewg0026": { "width": 300, "height": 234 },
+			"gewg0027": { "width": 300, "height": 234 },
+			"gewg0028": { "width": 300, "height": 234 },
+			"gewg0029": { "width": 300, "height": 234 },
+			"gewg0030": { "width": 300, "height": 234 },
+			"gewg0031": { "width": 300, "height": 234 },
+			"gewg0032": { "width": 300, "height": 234 },
+			"gewg0033": { "width": 300, "height": 234 },
+			"gewg0034": { "width": 300, "height": 234 },
+			"gewg0035": { "width": 300, "height": 234 }
+		}
+	}
+},
+"events": {
+	"atk": {}
+},
+"animations": {
+	"mv": {
+		"slots": {
+			"f": {
+				"attachment": [
+					{ "time": 0, "name": "gewg0001" },
+					{ "time": 0.0333, "name": "gewg0002" },
+					{ "time": 0.0666, "name": "gewg0003" },
+					{ "time": 0.1, "name": "gewg0004" },
+					{ "time": 0.1333, "name": "gewg0005" },
+					{ "time": 0.1666, "name": "gewg0006" },
+					{ "time": 0.2, "name": "gewg0007" },
+					{ "time": 0.2333, "name": "gewg0008" },
+					{ "time": 0.2666, "name": "gewg0009" },
+					{ "time": 0.3, "name": "gewg0010" },
+					{ "time": 0.3333, "name": "gewg0011" },
+					{ "time": 0.3666, "name": "gewg0012" },
+					{ "time": 0.4, "name": "gewg0013" },
+					{ "time": 0.4333, "name": "gewg0014" },
+					{ "time": 0.4666, "name": "gewg0015" },
+					{ "time": 0.5, "name": "gewg0016" },
+					{ "time": 0.5333, "name": "gewg0017" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.4333, "color": "ffffffff" },
+					{ "time": 0.5333, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"d": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -8.23, "y": 4.7 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.783, "y": 0.783, "curve": "stepped" },
+					{ "time": 0.4333, "x": 0.783, "y": 0.783 },
+					{ "time": 0.5333, "x": 0.979, "y": 0.979 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0, "name": "atk" }
+		]
+	}
+}
+}

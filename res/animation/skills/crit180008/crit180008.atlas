@@ -1,0 +1,251 @@
+
+crit180008.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gewg0001
+  rotate: false
+  xy: 812, 736
+  size: 196, 144
+  orig: 210, 164
+  offset: 14, 8
+  index: -1
+gewg0003
+  rotate: false
+  xy: 812, 736
+  size: 196, 144
+  orig: 210, 164
+  offset: 14, 8
+  index: -1
+gewg0002
+  rotate: false
+  xy: 812, 736
+  size: 196, 144
+  orig: 210, 164
+  offset: 14, 8
+  index: -1
+gewg0004
+  rotate: false
+  xy: 2, 2
+  size: 196, 144
+  orig: 210, 164
+  offset: 14, 8
+  index: -1
+gewg0005
+  rotate: false
+  xy: 405, 297
+  size: 194, 143
+  orig: 210, 164
+  offset: 12, 9
+  index: -1
+gewg0006
+  rotate: false
+  xy: 611, 444
+  size: 194, 143
+  orig: 210, 164
+  offset: 12, 9
+  index: -1
+gewg0007
+  rotate: false
+  xy: 611, 444
+  size: 194, 143
+  orig: 210, 164
+  offset: 12, 9
+  index: -1
+gewg0008
+  rotate: false
+  xy: 2, 148
+  size: 199, 144
+  orig: 210, 164
+  offset: 11, 8
+  index: -1
+gewg0009
+  rotate: false
+  xy: 203, 295
+  size: 199, 144
+  orig: 210, 164
+  offset: 11, 8
+  index: -1
+gewg0010
+  rotate: false
+  xy: 203, 295
+  size: 199, 144
+  orig: 210, 164
+  offset: 11, 8
+  index: -1
+gewg0011
+  rotate: false
+  xy: 404, 151
+  size: 191, 144
+  orig: 210, 164
+  offset: 17, 8
+  index: -1
+gewg0012
+  rotate: false
+  xy: 404, 151
+  size: 191, 144
+  orig: 210, 164
+  offset: 17, 8
+  index: -1
+gewg0013
+  rotate: false
+  xy: 401, 5
+  size: 191, 144
+  orig: 210, 164
+  offset: 17, 8
+  index: -1
+gewg0014
+  rotate: false
+  xy: 410, 735
+  size: 199, 145
+  orig: 210, 164
+  offset: 5, 7
+  index: -1
+gewg0015
+  rotate: false
+  xy: 410, 735
+  size: 199, 145
+  orig: 210, 164
+  offset: 5, 7
+  index: -1
+gewg0016
+  rotate: false
+  xy: 2, 294
+  size: 199, 145
+  orig: 210, 164
+  offset: 5, 7
+  index: -1
+gewg0017
+  rotate: false
+  xy: 208, 735
+  size: 200, 145
+  orig: 210, 164
+  offset: 6, 7
+  index: -1
+gewg0018
+  rotate: false
+  xy: 2, 441
+  size: 200, 145
+  orig: 210, 164
+  offset: 6, 7
+  index: -1
+gewg0019
+  rotate: false
+  xy: 2, 735
+  size: 204, 145
+  orig: 210, 164
+  offset: 6, 7
+  index: -1
+gewg0020
+  rotate: false
+  xy: 2, 588
+  size: 204, 145
+  orig: 210, 164
+  offset: 6, 7
+  index: -1
+gewg0021
+  rotate: false
+  xy: 203, 149
+  size: 196, 144
+  orig: 210, 164
+  offset: 14, 8
+  index: -1
+gewg0022
+  rotate: false
+  xy: 812, 590
+  size: 196, 144
+  orig: 210, 164
+  offset: 14, 8
+  index: -1
+gewg0023
+  rotate: false
+  xy: 203, 4
+  size: 194, 143
+  orig: 210, 164
+  offset: 12, 9
+  index: -1
+gewg0024
+  rotate: false
+  xy: 812, 445
+  size: 194, 143
+  orig: 210, 164
+  offset: 12, 9
+  index: -1
+gewg0025
+  rotate: false
+  xy: 812, 445
+  size: 194, 143
+  orig: 210, 164
+  offset: 12, 9
+  index: -1
+gewg0026
+  rotate: false
+  xy: 405, 442
+  size: 199, 144
+  orig: 210, 164
+  offset: 11, 8
+  index: -1
+gewg0027
+  rotate: false
+  xy: 611, 589
+  size: 199, 144
+  orig: 210, 164
+  offset: 11, 8
+  index: -1
+gewg0028
+  rotate: false
+  xy: 611, 589
+  size: 199, 144
+  orig: 210, 164
+  offset: 11, 8
+  index: -1
+gewg0029
+  rotate: false
+  xy: 606, 298
+  size: 191, 144
+  orig: 210, 164
+  offset: 17, 8
+  index: -1
+gewg0030
+  rotate: false
+  xy: 807, 299
+  size: 191, 144
+  orig: 210, 164
+  offset: 17, 8
+  index: -1
+gewg0031
+  rotate: false
+  xy: 601, 152
+  size: 191, 144
+  orig: 210, 164
+  offset: 17, 8
+  index: -1
+gewg0032
+  rotate: false
+  xy: 204, 441
+  size: 199, 145
+  orig: 210, 164
+  offset: 5, 7
+  index: -1
+gewg0033
+  rotate: false
+  xy: 410, 588
+  size: 199, 145
+  orig: 210, 164
+  offset: 5, 7
+  index: -1
+gewg0034
+  rotate: false
+  xy: 611, 735
+  size: 199, 145
+  orig: 210, 164
+  offset: 5, 7
+  index: -1
+gewg0035
+  rotate: false
+  xy: 208, 588
+  size: 200, 145
+  orig: 210, 164
+  offset: 6, 7
+  index: -1

@@ -1,0 +1,10 @@
+<TextureAtlas name="dazhaotishi" imagePath="texture.png">
+ <SubTexture name="元件 1" x="0" y="0" width="202" height="184"/>
+ <SubTexture name="元件 2" x="203" y="0" width="202" height="184"/>
+ <SubTexture name="元件 3" x="0" y="185" width="202" height="184"/>
+ <SubTexture name="元件 4" x="203" y="185" width="202" height="184"/>
+ <SubTexture name="元件 5" x="406" y="0" width="202" height="184"/>
+ <SubTexture name="元件 6" x="812" y="0" width="202" height="184"/>
+ <SubTexture name="元件 7" x="406" y="185" width="202" height="184"/>
+ <SubTexture name="元件 7 副本" x="609" y="0" width="202" height="184"/>
+</TextureAtlas>

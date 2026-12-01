@@ -1,0 +1,249 @@
+
+fullskill140010.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/da1/1/gtr0001
+  rotate: false
+  xy: 2, 669
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0002
+  rotate: false
+  xy: 2, 457
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0003
+  rotate: false
+  xy: 342, 669
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0004
+  rotate: false
+  xy: 2, 245
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0005
+  rotate: false
+  xy: 342, 457
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0006
+  rotate: false
+  xy: 682, 669
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0007
+  rotate: false
+  xy: 2, 33
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0008
+  rotate: false
+  xy: 342, 245
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0009
+  rotate: false
+  xy: 682, 457
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0010
+  rotate: false
+  xy: 342, 33
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0011
+  rotate: false
+  xy: 682, 245
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0012
+  rotate: false
+  xy: 682, 33
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/rehyrth
+  rotate: true
+  xy: 2, 2
+  size: 29, 416
+  orig: 53, 440
+  offset: 12, 21
+  index: -1
+
+fullskill1400102.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/da1/1/gtr0013
+  rotate: false
+  xy: 2, 638
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0014
+  rotate: false
+  xy: 2, 426
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0015
+  rotate: false
+  xy: 342, 638
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0016
+  rotate: false
+  xy: 2, 214
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0017
+  rotate: false
+  xy: 342, 426
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0018
+  rotate: false
+  xy: 682, 638
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0019
+  rotate: false
+  xy: 2, 2
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0020
+  rotate: false
+  xy: 342, 214
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0021
+  rotate: false
+  xy: 682, 426
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0022
+  rotate: false
+  xy: 342, 2
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0023
+  rotate: false
+  xy: 682, 214
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0024
+  rotate: false
+  xy: 682, 2
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+
+fullskill1400103.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/da1/1/gtr0025
+  rotate: false
+  xy: 2, 638
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0026
+  rotate: false
+  xy: 2, 426
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0027
+  rotate: false
+  xy: 342, 638
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0028
+  rotate: false
+  xy: 2, 214
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0029
+  rotate: false
+  xy: 342, 426
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0030
+  rotate: false
+  xy: 682, 638
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0031
+  rotate: false
+  xy: 2, 2
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1
+effect/da1/1/gtr0032
+  rotate: false
+  xy: 342, 214
+  size: 338, 210
+  orig: 338, 211
+  offset: 0, 1
+  index: -1

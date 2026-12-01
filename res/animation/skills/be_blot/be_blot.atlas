@@ -1,0 +1,48 @@
+
+be_blot.png
+size: 839,162
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+be_blot_0000_crit-b-(1).png
+  rotate: false
+  xy: 2, 2
+  size: 179, 158
+  orig: 179, 158
+  offset: 0, 0
+  index: -1
+be_blot_0001_crit-b-(2).png
+  rotate: false
+  xy: 183, 15
+  size: 137, 145
+  orig: 179, 158
+  offset: 10, 13
+  index: -1
+be_blot_0002_crit-b-(3).png
+  rotate: false
+  xy: 322, 18
+  size: 128, 142
+  orig: 179, 158
+  offset: 12, 16
+  index: -1
+be_blot_0003_crit-b-(4).png
+  rotate: false
+  xy: 452, 29
+  size: 130, 131
+  orig: 179, 158
+  offset: 2, 21
+  index: -1
+be_blot_0004_crit-b-(5).png
+  rotate: false
+  xy: 584, 34
+  size: 127, 126
+  orig: 179, 158
+  offset: 0, 17
+  index: -1
+be_blot_0005_crit-b-(6).png
+  rotate: false
+  xy: 713, 35
+  size: 124, 125
+  orig: 179, 158
+  offset: 1, 21
+  index: -1

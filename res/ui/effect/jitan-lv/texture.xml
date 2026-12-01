@@ -1,0 +1,15 @@
+<TextureAtlas name="jitan-lv" imagePath="texture.png">
+ <SubTexture name="jitan-lv_1394" x="320" y="0" width="318" height="237"/>
+ <SubTexture name="jitan-lv_62103" x="640" y="0" width="318" height="237"/>
+ <SubTexture name="jitan-lv_75615" x="0" y="956" width="318" height="237"/>
+ <SubTexture name="jitan-lv_98053" x="0" y="239" width="318" height="237"/>
+ <SubTexture name="jitan-lv_56075" x="640" y="717" width="318" height="237"/>
+ <SubTexture name="jitan-lv_29216" x="320" y="239" width="318" height="237"/>
+ <SubTexture name="jitan-lv_1193" x="0" y="478" width="318" height="237"/>
+ <SubTexture name="jitan-lv_31085" x="320" y="717" width="318" height="237"/>
+ <SubTexture name="jitan-lv_87335" x="0" y="717" width="318" height="237"/>
+ <SubTexture name="jitan-lv_67793" x="640" y="239" width="318" height="237"/>
+ <SubTexture name="jitan-lv_67577" x="320" y="478" width="318" height="237"/>
+ <SubTexture name="jitan-lv_13341" x="640" y="478" width="318" height="237"/>
+ <SubTexture name="jitan-lv_58786" x="0" y="0" width="318" height="237"/>
+</TextureAtlas>

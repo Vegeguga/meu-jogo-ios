@@ -1,0 +1,27 @@
+
+duanzao-effect1.png
+size: 316,251
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dz-g2
+  rotate: false
+  xy: 1, 1
+  size: 249, 249
+  orig: 285, 285
+  offset: 18, 18
+  index: -1
+dz-g8
+  rotate: false
+  xy: 251, 59
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+dz_1
+  rotate: false
+  xy: 251, 108
+  size: 64, 142
+  orig: 64, 144
+  offset: 0, 2
+  index: -1

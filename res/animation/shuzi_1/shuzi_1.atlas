@@ -1,0 +1,27 @@
+
+shuzi_1.png
+size: 51,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hd_1.png
+  rotate: true
+  xy: 2, 73
+  size: 29, 46
+  orig: 29, 46
+  offset: 0, 0
+  index: -1
+hd_2.png
+  rotate: true
+  xy: 2, 38
+  size: 33, 46
+  orig: 33, 46
+  offset: 0, 0
+  index: -1
+hd_3.png
+  rotate: true
+  xy: 2, 2
+  size: 34, 47
+  orig: 34, 47
+  offset: 0, 0
+  index: -1

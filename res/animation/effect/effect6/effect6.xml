@@ -1,0 +1,33 @@
+<skeleton name="effect6" frameRate="30" version="2.1">
+ <armatures>
+  <armature name="effect6">
+   <b name="Layer 1" x="1.15" y="-12.1" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="3.45" z="0">
+    <d name="effect6_85922" pX="0" pY="0"/>
+    <d name="effect6_33408" pX="0" pY="0"/>
+    <d name="effect6_30002" pX="0" pY="0"/>
+    <d name="effect6_11958" pX="0" pY="0"/>
+    <d name="effect6_44513" pX="0" pY="0"/>
+   </b>
+  </armature>
+ </armatures>
+ <animations>
+  <animation name="effect6">
+   <mov name="mv" dr="10" to="6" drTW="10" lp="1" twE="NaN">
+    <b name="Layer 1" sc="1" dl="0">
+     <f x="1.15" y="-12.1" cocos2d_x="-3.65" cocos2d_y="-15.55" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="3.45" z="0" dI="0" dr="2"/>
+     <f x="5.3" y="-16.1" cocos2d_x="-2.1" cocos2d_y="-21.1" kX="0" kY="0" cX="1" cY="1" pX="7.4" pY="5" z="0" dI="1" dr="2"/>
+     <f x="11.5" y="-14.7" cocos2d_x="2.25" cocos2d_y="-21.5" kX="0" kY="0" cX="1" cY="1" pX="9.25" pY="6.8" z="0" dI="2" dr="2"/>
+     <f x="13.9" y="-15.1" cocos2d_x="7.35" cocos2d_y="-22.95" kX="0" kY="0" cX="1" cY="1" pX="6.55" pY="7.85" z="0" dI="3" dr="2"/>
+     <f x="12.05" y="-9.55" cocos2d_x="6.15" cocos2d_y="-16" kX="0" kY="0" cX="1" cY="1" pX="5.9" pY="6.45" z="0" dI="4" dr="2"/>
+    </b>
+   </mov>
+  </animation>
+ </animations>
+ <TextureAtlas name="effect6" width="32" height="64">
+  <SubTexture name="effect6_44513" width="12" height="13" cocos2d_pX="0" cocos2d_pY="0" x="16" y="16"/>
+  <SubTexture name="effect6_11958" width="14" height="16" cocos2d_pX="0" cocos2d_pY="0" x="0" y="16"/>
+  <SubTexture name="effect6_30002" width="19" height="14" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  <SubTexture name="effect6_33408" width="15" height="10" cocos2d_pX="0" cocos2d_pY="0" x="0" y="40"/>
+  <SubTexture name="effect6_85922" width="10" height="7" cocos2d_pX="0" cocos2d_pY="0" x="16" y="31"/>
+ </TextureAtlas>
+</skeleton>

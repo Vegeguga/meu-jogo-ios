@@ -1,0 +1,467 @@
+
+crit110009.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/ewew
+  rotate: true
+  xy: 675, 417
+  size: 90, 190
+  orig: 99, 190
+  offset: 6, 0
+  index: -1
+effect/zha/11/kyu0001
+  rotate: true
+  xy: 472, 410
+  size: 97, 71
+  orig: 264, 192
+  offset: 97, 83
+  index: -1
+effect/zha/11/kyu0002
+  rotate: false
+  xy: 545, 411
+  size: 128, 96
+  orig: 264, 192
+  offset: 80, 66
+  index: -1
+effect/zha/11/kyu0003
+  rotate: false
+  xy: 716, 77
+  size: 149, 113
+  orig: 264, 192
+  offset: 68, 54
+  index: -1
+effect/zha/11/kyu0006
+  rotate: true
+  xy: 239, 649
+  size: 190, 146
+  orig: 264, 192
+  offset: 46, 32
+  index: -1
+effect/zha/11/kyu0007
+  rotate: true
+  xy: 867, 154
+  size: 200, 153
+  orig: 264, 192
+  offset: 41, 27
+  index: -1
+effect/zha/11/kyu0008
+  rotate: false
+  xy: 289, 6
+  size: 207, 160
+  orig: 264, 192
+  offset: 36, 22
+  index: -1
+effect/zha/11/kyu0011
+  rotate: false
+  xy: 498, 2
+  size: 216, 173
+  orig: 264, 192
+  offset: 27, 12
+  index: -1
+effect/zha/11/kyu0013
+  rotate: true
+  xy: 687, 192
+  size: 223, 178
+  orig: 264, 192
+  offset: 23, 7
+  index: -1
+effect/zha/11/kyu0016
+  rotate: true
+  xy: 355, 177
+  size: 231, 178
+  orig: 264, 192
+  offset: 18, 4
+  index: -1
+effect/zha/11/kyu0017
+  rotate: true
+  xy: 2, 168
+  size: 232, 176
+  orig: 264, 192
+  offset: 18, 3
+  index: -1
+effect/zha/11/kyu0018
+  rotate: true
+  xy: 180, 168
+  size: 232, 173
+  orig: 264, 192
+  offset: 18, 6
+  index: -1
+effect/zha/11/kyu0019
+  rotate: true
+  xy: 200, 410
+  size: 232, 170
+  orig: 264, 192
+  offset: 18, 8
+  index: -1
+effect/zha/11/kyu0020
+  rotate: true
+  xy: 535, 177
+  size: 231, 150
+  orig: 264, 192
+  offset: 18, 27
+  index: -1
+effect/zha/11/kyu0021
+  rotate: false
+  xy: 535, 692
+  size: 228, 147
+  orig: 264, 192
+  offset: 21, 29
+  index: -1
+effect/zha/11/kyu0023
+  rotate: true
+  xy: 387, 617
+  size: 222, 146
+  orig: 264, 192
+  offset: 26, 28
+  index: -1
+effect/zha/13/liu0001
+  rotate: false
+  xy: 716, 8
+  size: 52, 67
+  orig: 280, 230
+  offset: 90, 49
+  index: -1
+effect/zha/13/liu0002
+  rotate: false
+  xy: 458, 530
+  size: 73, 85
+  orig: 280, 230
+  offset: 84, 54
+  index: -1
+effect/zha/13/liu0003
+  rotate: true
+  xy: 372, 410
+  size: 97, 98
+  orig: 280, 230
+  offset: 76, 59
+  index: -1
+effect/zha/13/liu0008
+  rotate: false
+  xy: 2, 4
+  size: 187, 162
+  orig: 280, 230
+  offset: 42, 48
+  index: -1
+effect/zha/13/liu0013
+  rotate: false
+  xy: 2, 646
+  size: 235, 193
+  orig: 280, 230
+  offset: 23, 26
+  index: -1
+effect/zha/13/liu0014
+  rotate: true
+  xy: 2, 402
+  size: 240, 196
+  orig: 280, 230
+  offset: 21, 21
+  index: -1
+effect/zha/13/liu0015
+  rotate: false
+  xy: 765, 644
+  size: 245, 196
+  orig: 280, 230
+  offset: 18, 18
+  index: -1
+effect/zha/13/liu0016
+  rotate: false
+  xy: 765, 842
+  size: 249, 180
+  orig: 280, 230
+  offset: 17, 30
+  index: -1
+effect/zha/13/liu0017
+  rotate: false
+  xy: 257, 841
+  size: 252, 181
+  orig: 280, 230
+  offset: 16, 25
+  index: -1
+effect/zha/13/liu0018
+  rotate: false
+  xy: 511, 841
+  size: 252, 181
+  orig: 280, 230
+  offset: 16, 20
+  index: -1
+effect/zha/13/liu0019
+  rotate: false
+  xy: 2, 841
+  size: 253, 181
+  orig: 280, 230
+  offset: 15, 15
+  index: -1
+effect/zha/13/liu0020
+  rotate: false
+  xy: 535, 509
+  size: 227, 181
+  orig: 280, 230
+  offset: 15, 9
+  index: -1
+effect/zha/15/kuty0001
+  rotate: true
+  xy: 764, 556
+  size: 86, 88
+  orig: 216, 192
+  offset: 15, 47
+  index: -1
+effect/zha/15/kuty0006
+  rotate: false
+  xy: 191, 5
+  size: 96, 161
+  orig: 216, 192
+  offset: 90, 19
+  index: -1
+effect/zha/16/ktr0001
+  rotate: true
+  xy: 372, 510
+  size: 105, 84
+  orig: 180, 190
+  offset: 36, 51
+  index: -1
+effect/zha/16/ktr0004
+  rotate: true
+  xy: 867, 7
+  size: 145, 144
+  orig: 180, 190
+  offset: 16, 27
+  index: -1
+effect/zha/16/ktr0005
+  rotate: true
+  xy: 867, 495
+  size: 147, 155
+  orig: 180, 190
+  offset: 15, 25
+  index: -1
+effect/zha/16/ktr0007
+  rotate: false
+  xy: 867, 356
+  size: 155, 137
+  orig: 180, 190
+  offset: 11, 20
+  index: -1
+
+crit1100092.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/zha/11/kyu0004
+  rotate: false
+  xy: 684, 719
+  size: 165, 127
+  orig: 264, 192
+  offset: 60, 45
+  index: -1
+effect/zha/11/kyu0005
+  rotate: false
+  xy: 216, 199
+  size: 178, 137
+  orig: 264, 192
+  offset: 53, 38
+  index: -1
+effect/zha/11/kyu0009
+  rotate: false
+  xy: 2, 116
+  size: 208, 165
+  orig: 264, 192
+  offset: 33, 18
+  index: -1
+effect/zha/11/kyu0010
+  rotate: false
+  xy: 684, 848
+  size: 211, 169
+  orig: 264, 192
+  offset: 30, 15
+  index: -1
+effect/zha/11/kyu0012
+  rotate: false
+  xy: 461, 841
+  size: 221, 176
+  orig: 264, 192
+  offset: 24, 9
+  index: -1
+effect/zha/11/kyu0014
+  rotate: false
+  xy: 233, 837
+  size: 226, 180
+  orig: 264, 192
+  offset: 21, 5
+  index: -1
+effect/zha/11/kyu0015
+  rotate: false
+  xy: 2, 647
+  size: 229, 179
+  orig: 264, 192
+  offset: 19, 4
+  index: -1
+effect/zha/11/kyu0022
+  rotate: false
+  xy: 233, 510
+  size: 222, 145
+  orig: 264, 192
+  offset: 27, 29
+  index: -1
+effect/zha/123
+  rotate: false
+  xy: 807, 96
+  size: 85, 85
+  orig: 123, 123
+  offset: 19, 19
+  index: -1
+effect/zha/13/liu0004
+  rotate: false
+  xy: 687, 68
+  size: 118, 113
+  orig: 280, 230
+  offset: 69, 60
+  index: -1
+effect/zha/13/liu0005
+  rotate: true
+  xy: 705, 313
+  size: 138, 127
+  orig: 280, 230
+  offset: 62, 58
+  index: -1
+effect/zha/13/liu0006
+  rotate: false
+  xy: 396, 192
+  size: 157, 141
+  orig: 280, 230
+  offset: 54, 55
+  index: -1
+effect/zha/13/liu0007
+  rotate: false
+  xy: 212, 46
+  size: 174, 151
+  orig: 280, 230
+  offset: 47, 52
+  index: -1
+effect/zha/13/liu0009
+  rotate: false
+  xy: 226, 338
+  size: 201, 170
+  orig: 280, 230
+  offset: 36, 44
+  index: -1
+effect/zha/13/liu0010
+  rotate: false
+  xy: 2, 283
+  size: 212, 177
+  orig: 280, 230
+  offset: 32, 40
+  index: -1
+effect/zha/13/liu0011
+  rotate: false
+  xy: 2, 462
+  size: 222, 183
+  orig: 280, 230
+  offset: 28, 35
+  index: -1
+effect/zha/13/liu0012
+  rotate: false
+  xy: 2, 828
+  size: 229, 189
+  orig: 280, 230
+  offset: 25, 30
+  index: -1
+effect/zha/13/liu0021
+  rotate: false
+  xy: 233, 657
+  size: 220, 178
+  orig: 280, 230
+  offset: 15, 5
+  index: -1
+effect/zha/15/kuty0002
+  rotate: true
+  xy: 705, 453
+  size: 140, 128
+  orig: 216, 192
+  offset: 17, 22
+  index: -1
+effect/zha/15/kuty0003
+  rotate: false
+  xy: 555, 202
+  size: 148, 157
+  orig: 216, 192
+  offset: 25, 14
+  index: -1
+effect/zha/15/kuty0004
+  rotate: true
+  xy: 388, 47
+  size: 143, 167
+  orig: 216, 192
+  offset: 38, 8
+  index: -1
+effect/zha/15/kuty0005
+  rotate: false
+  xy: 429, 335
+  size: 121, 173
+  orig: 216, 192
+  offset: 68, 7
+  index: -1
+effect/zha/16/ktr0002
+  rotate: true
+  xy: 851, 723
+  size: 123, 107
+  orig: 180, 190
+  offset: 26, 41
+  index: -1
+effect/zha/16/ktr0003
+  rotate: false
+  xy: 705, 183
+  size: 135, 128
+  orig: 180, 190
+  offset: 21, 35
+  index: -1
+effect/zha/16/ktr0006
+  rotate: false
+  xy: 552, 361
+  size: 151, 159
+  orig: 180, 190
+  offset: 13, 22
+  index: -1
+effect/zha/16/ktr0008
+  rotate: true
+  xy: 552, 682
+  size: 157, 130
+  orig: 180, 190
+  offset: 10, 21
+  index: -1
+effect/zha/16/ktr0009
+  rotate: true
+  xy: 552, 522
+  size: 158, 130
+  orig: 180, 190
+  offset: 9, 21
+  index: -1
+effect/zha/16/ktr0010
+  rotate: true
+  xy: 557, 42
+  size: 158, 128
+  orig: 180, 190
+  offset: 9, 21
+  index: -1
+effect/zha/16/ktr0011
+  rotate: true
+  xy: 897, 857
+  size: 160, 125
+  orig: 180, 190
+  offset: 8, 21
+  index: -1
+effect/zha/16/ktr0012
+  rotate: false
+  xy: 684, 595
+  size: 160, 122
+  orig: 180, 190
+  offset: 8, 21
+  index: -1
+effect/zha/16/ktr0013
+  rotate: false
+  xy: 2, 2
+  size: 160, 112
+  orig: 180, 190
+  offset: 8, 21
+  index: -1

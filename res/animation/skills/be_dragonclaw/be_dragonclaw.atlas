@@ -1,0 +1,69 @@
+
+be_dragonclaw.png
+size: 188,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/0
+  rotate: false
+  xy: 42, 2
+  size: 53, 26
+  orig: 53, 28
+  offset: 0, 1
+  index: -1
+images/1
+  rotate: false
+  xy: 2, 2
+  size: 38, 15
+  orig: 38, 15
+  offset: 0, 0
+  index: -1
+images/12
+  rotate: true
+  xy: 145, 4
+  size: 44, 24
+  orig: 54, 30
+  offset: 6, 3
+  index: -1
+images/13
+  rotate: false
+  xy: 138, 50
+  size: 45, 24
+  orig: 54, 30
+  offset: 5, 3
+  index: -1
+images/14
+  rotate: false
+  xy: 97, 15
+  size: 46, 24
+  orig: 54, 30
+  offset: 4, 3
+  index: -1
+images/5
+  rotate: false
+  xy: 2, 19
+  size: 35, 55
+  orig: 38, 59
+  offset: 3, 1
+  index: -1
+images/7
+  rotate: true
+  xy: 39, 30
+  size: 44, 41
+  orig: 44, 41
+  offset: 0, 0
+  index: -1
+images/9
+  rotate: false
+  xy: 82, 41
+  size: 54, 33
+  orig: 56, 33
+  offset: 0, 0
+  index: -1
+images/zuoshouzhua5
+  rotate: false
+  xy: 171, 12
+  size: 15, 36
+  orig: 15, 37
+  offset: 0, 0
+  index: -1

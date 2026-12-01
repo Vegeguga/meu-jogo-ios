@@ -1,0 +1,34 @@
+
+befullskill.png
+size: 226,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+be/atk (1)
+  rotate: true
+  xy: 176, 59
+  size: 47, 48
+  orig: 104, 100
+  offset: 32, 25
+  index: -1
+be/atk (2)
+  rotate: false
+  xy: 176, 10
+  size: 48, 47
+  orig: 104, 100
+  offset: 31, 25
+  index: -1
+be/atk (3)
+  rotate: true
+  xy: 104, 29
+  size: 77, 70
+  orig: 104, 100
+  offset: 17, 14
+  index: -1
+be/atk (4)
+  rotate: true
+  xy: 2, 2
+  size: 104, 100
+  orig: 104, 100
+  offset: 0, 0
+  index: -1

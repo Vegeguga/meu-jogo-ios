@@ -1,0 +1,55 @@
+
+be150008.png
+size: 669,137
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a/atk333
+  rotate: false
+  xy: 597, 65
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+a/batk0001
+  rotate: true
+  xy: 505, 9
+  size: 31, 32
+  orig: 140, 140
+  offset: 46, 48
+  index: -1
+a/batk0002
+  rotate: false
+  xy: 505, 42
+  size: 90, 93
+  orig: 140, 140
+  offset: 24, 23
+  index: -1
+a/batk0003
+  rotate: false
+  xy: 384, 11
+  size: 119, 124
+  orig: 140, 140
+  offset: 13, 11
+  index: -1
+a/batk0004
+  rotate: false
+  xy: 2, 2
+  size: 127, 133
+  orig: 140, 140
+  offset: 9, 6
+  index: -1
+a/batk0005
+  rotate: false
+  xy: 131, 4
+  size: 126, 131
+  orig: 140, 140
+  offset: 9, 7
+  index: -1
+a/batk0006
+  rotate: false
+  xy: 259, 8
+  size: 123, 127
+  orig: 140, 140
+  offset: 10, 9
+  index: -1

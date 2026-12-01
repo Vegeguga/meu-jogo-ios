@@ -1,0 +1,90 @@
+
+vs.png
+size: 801,202
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+VS
+  rotate: false
+  xy: 1, 110
+  size: 98, 91
+  orig: 100, 100
+  offset: 1, 5
+  index: -1
+f0001
+  rotate: true
+  xy: 1, 10
+  size: 99, 131
+  orig: 110, 140
+  offset: 6, 2
+  index: -1
+f0002
+  rotate: true
+  xy: 133, 9
+  size: 99, 127
+  orig: 110, 140
+  offset: 6, 3
+  index: -1
+f0003
+  rotate: true
+  xy: 614, 103
+  size: 98, 129
+  orig: 110, 140
+  offset: 7, 2
+  index: -1
+f0004
+  rotate: true
+  xy: 261, 9
+  size: 99, 134
+  orig: 110, 140
+  offset: 6, 1
+  index: -1
+f0005
+  rotate: true
+  xy: 396, 6
+  size: 99, 133
+  orig: 110, 140
+  offset: 7, 0
+  index: -1
+f0006
+  rotate: true
+  xy: 665, 1
+  size: 101, 135
+  orig: 110, 140
+  offset: 5, 0
+  index: -1
+f0007
+  rotate: true
+  xy: 530, 3
+  size: 99, 134
+  orig: 110, 140
+  offset: 7, 0
+  index: -1
+f0008
+  rotate: true
+  xy: 225, 109
+  size: 92, 135
+  orig: 110, 140
+  offset: 10, 1
+  index: -1
+f0009
+  rotate: true
+  xy: 100, 110
+  size: 91, 124
+  orig: 110, 140
+  offset: 11, 3
+  index: -1
+f0010
+  rotate: true
+  xy: 361, 109
+  size: 92, 125
+  orig: 110, 140
+  offset: 10, 2
+  index: -1
+f0011
+  rotate: true
+  xy: 487, 106
+  size: 95, 126
+  orig: 110, 140
+  offset: 9, 6
+  index: -1

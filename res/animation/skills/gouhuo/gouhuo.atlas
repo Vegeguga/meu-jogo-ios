@@ -1,0 +1,194 @@
+
+gouhuo.png
+size: 1019,1018
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yan/_0003_qi_00007
+  rotate: false
+  xy: 707, 169
+  size: 233, 135
+  orig: 233, 136
+  offset: 0, 0
+  index: -1
+yan/_0004_qi_00006
+  rotate: false
+  xy: 707, 34
+  size: 233, 133
+  orig: 233, 136
+  offset: 0, 2
+  index: -1
+yan/_0010_qi_00000
+  rotate: false
+  xy: 942, 971
+  size: 75, 45
+  orig: 233, 136
+  offset: 77, 56
+  index: -1
+zhuoshao1
+  rotate: false
+  xy: 707, 538
+  size: 233, 236
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao10
+  rotate: false
+  xy: 2, 249
+  size: 233, 250
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao11
+  rotate: false
+  xy: 237, 763
+  size: 233, 253
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao12
+  rotate: false
+  xy: 2, 501
+  size: 233, 255
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao13
+  rotate: false
+  xy: 2, 758
+  size: 233, 258
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao14
+  rotate: false
+  xy: 707, 306
+  size: 233, 230
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao15
+  rotate: false
+  xy: 472, 51
+  size: 233, 233
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao2
+  rotate: false
+  xy: 237, 28
+  size: 233, 239
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao3
+  rotate: false
+  xy: 472, 286
+  size: 233, 238
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao4
+  rotate: false
+  xy: 707, 776
+  size: 233, 240
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao5
+  rotate: false
+  xy: 237, 269
+  size: 233, 243
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao6
+  rotate: false
+  xy: 472, 770
+  size: 233, 246
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao7
+  rotate: false
+  xy: 472, 526
+  size: 233, 242
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao8
+  rotate: false
+  xy: 2, 2
+  size: 233, 245
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+zhuoshao9
+  rotate: false
+  xy: 237, 514
+  size: 233, 247
+  orig: 233, 258
+  offset: 0, 0
+  index: -1
+
+gouhuo2.png
+size: 954,232
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yan/_0000_qi_00010
+  rotate: false
+  xy: 743, 128
+  size: 209, 102
+  orig: 233, 136
+  offset: 12, 28
+  index: -1
+yan/_0001_qi_00009
+  rotate: true
+  xy: 372, 7
+  size: 223, 130
+  orig: 233, 136
+  offset: 5, 2
+  index: -1
+yan/_0002_qi_00008
+  rotate: true
+  xy: 2, 2
+  size: 228, 134
+  orig: 233, 136
+  offset: 1, 0
+  index: -1
+yan/_0005_qi_00005
+  rotate: false
+  xy: 138, 99
+  size: 232, 131
+  orig: 233, 136
+  offset: 0, 5
+  index: -1
+yan/_0006_qi_00004
+  rotate: true
+  xy: 504, 3
+  size: 227, 124
+  orig: 233, 136
+  offset: 2, 12
+  index: -1
+yan/_0007_qi_00003
+  rotate: true
+  xy: 630, 22
+  size: 208, 111
+  orig: 233, 136
+  offset: 14, 23
+  index: -1
+yan/_0008_qi_00002
+  rotate: false
+  xy: 743, 20
+  size: 177, 106
+  orig: 233, 136
+  offset: 29, 26
+  index: -1
+yan/_0009_qi_00001
+  rotate: false
+  xy: 138, 11
+  size: 132, 86
+  orig: 233, 136
+  offset: 48, 38
+  index: -1

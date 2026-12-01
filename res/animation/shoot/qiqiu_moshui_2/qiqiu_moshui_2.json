@@ -1,0 +1,95 @@
+{
+"skeleton": { "hash": "TLU0PDRvm4XKmVQhq+UprYSRSxU", "spine": "2.1.27", "width": 280.22, "height": 280.47, "images": "./images/m/" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "m1", "parent": "root" },
+	{ "name": "m3", "parent": "root", "x": 4.38, "y": 4.72, "rotation": 99.57 }
+],
+"slots": [
+	{ "name": "m1", "bone": "m1", "attachment": "m2" },
+	{ "name": "m3", "bone": "m3", "attachment": "m4" },
+	{ "name": "m4", "bone": "root" }
+],
+"skins": {
+	"default": {
+		"m1": {
+			"m2": { "x": -1.12, "y": -1.35, "rotation": 39.98, "width": 198, "height": 200 }
+		},
+		"m3": {
+			"m4": { "x": 9.17, "y": 6.63, "scaleX": 0.667, "scaleY": 0.667, "rotation": -9.78, "width": 144, "height": 129 }
+		}
+	}
+},
+"animations": {
+	"mv": {
+		"slots": {
+			"m1": {
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 5.1, "color": "ffffffff" },
+					{ "time": 5.6, "color": "ffffff00" }
+				]
+			},
+			"m3": {
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.4333, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 5.6, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"m1": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 5.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 5.6, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 0.373,
+						"y": 0.373,
+						"curve": [ 0, 1, 0.75, 1 ]
+					},
+					{
+						"time": 0.2333,
+						"x": 2.343,
+						"y": 2.523,
+						"curve": [ 0, 0.39, 0.75, 1 ]
+					},
+					{ "time": 0.6666, "x": 2.234, "y": 2.614, "curve": "stepped" },
+					{ "time": 5.1333, "x": 2.234, "y": 2.614, "curve": "stepped" },
+					{ "time": 5.6, "x": 2.234, "y": 2.614 }
+				]
+			},
+			"m3": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 5.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 5.6, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.35, "y": 0.35 },
+					{
+						"time": 0.0666,
+						"x": 2.03,
+						"y": 2.03,
+						"curve": [ 0, 0.83, 0.75, 1 ]
+					},
+					{ "time": 0.2333, "x": 5.504, "y": 5.504, "curve": "stepped" },
+					{ "time": 0.4333, "x": 5.504, "y": 5.504, "curve": "stepped" },
+					{ "time": 5.6, "x": 5.504, "y": 5.504 }
+				]
+			}
+		}
+	}
+}
+}

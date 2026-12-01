@@ -1,0 +1,97 @@
+
+jitan-hong.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+png/geee_00000
+  rotate: false
+  xy: 561, 722
+  size: 277, 223
+  orig: 440, 320
+  offset: 94, 8
+  index: -1
+png/geee_00001
+  rotate: false
+  xy: 2, 497
+  size: 276, 222
+  orig: 440, 320
+  offset: 95, 8
+  index: -1
+png/geee_00002
+  rotate: false
+  xy: 280, 498
+  size: 274, 221
+  orig: 440, 320
+  offset: 95, 8
+  index: -1
+png/geee_00003
+  rotate: false
+  xy: 280, 274
+  size: 272, 222
+  orig: 440, 320
+  offset: 96, 8
+  index: -1
+png/geee_00004
+  rotate: false
+  xy: 2, 67
+  size: 271, 213
+  orig: 440, 320
+  offset: 96, 18
+  index: -1
+png/geee_00005
+  rotate: false
+  xy: 554, 285
+  size: 271, 209
+  orig: 440, 320
+  offset: 96, 22
+  index: -1
+png/geee_00006
+  rotate: true
+  xy: 490, 3
+  size: 269, 211
+  orig: 440, 320
+  offset: 95, 21
+  index: -1
+png/geee_00007
+  rotate: false
+  xy: 703, 74
+  size: 269, 209
+  orig: 440, 320
+  offset: 94, 22
+  index: -1
+png/geee_00008
+  rotate: true
+  xy: 275, 2
+  size: 270, 213
+  orig: 440, 320
+  offset: 93, 18
+  index: -1
+png/geee_00009
+  rotate: false
+  xy: 2, 282
+  size: 272, 213
+  orig: 440, 320
+  offset: 93, 18
+  index: -1
+png/geee_00010
+  rotate: false
+  xy: 561, 496
+  size: 274, 224
+  orig: 440, 320
+  offset: 93, 8
+  index: -1
+png/geee_00011
+  rotate: false
+  xy: 2, 721
+  size: 278, 224
+  orig: 440, 320
+  offset: 93, 8
+  index: -1
+png/geee_00012
+  rotate: false
+  xy: 282, 721
+  size: 277, 224
+  orig: 440, 320
+  offset: 94, 8
+  index: -1

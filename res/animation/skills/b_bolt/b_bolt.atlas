@@ -1,0 +1,27 @@
+
+b_bolt.png
+size: 124,87
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_bolt (1)
+  rotate: false
+  xy: 2, 25
+  size: 90, 28
+  orig: 91, 30
+  offset: 0, 1
+  index: -1
+b_bolt (2)
+  rotate: true
+  xy: 94, 2
+  size: 83, 28
+  orig: 91, 30
+  offset: 8, 1
+  index: -1
+b_bolt (3)
+  rotate: false
+  xy: 2, 55
+  size: 90, 30
+  orig: 91, 30
+  offset: 1, 0
+  index: -1

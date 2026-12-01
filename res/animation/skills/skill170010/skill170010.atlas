@@ -1,0 +1,125 @@
+
+skill170010.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/13/jyt0001
+  rotate: true
+  xy: 535, 687
+  size: 124, 94
+  orig: 360, 210
+  offset: 24, 57
+  index: -1
+effect/13/jyt0002
+  rotate: false
+  xy: 2, 6
+  size: 175, 119
+  orig: 360, 210
+  offset: 23, 44
+  index: -1
+effect/13/jyt0003
+  rotate: false
+  xy: 2, 127
+  size: 223, 142
+  orig: 360, 210
+  offset: 23, 32
+  index: -1
+effect/13/jyt0004
+  rotate: false
+  xy: 2, 271
+  size: 271, 165
+  orig: 360, 210
+  offset: 21, 20
+  index: -1
+effect/13/jyt0005
+  rotate: false
+  xy: 2, 810
+  size: 321, 189
+  orig: 360, 210
+  offset: 18, 9
+  index: -1
+effect/13/jyt0006
+  rotate: false
+  xy: 2, 620
+  size: 320, 188
+  orig: 360, 210
+  offset: 26, 10
+  index: -1
+effect/13/jyt0007
+  rotate: false
+  xy: 325, 813
+  size: 316, 186
+  orig: 360, 210
+  offset: 35, 12
+  index: -1
+effect/13/jyt0008
+  rotate: false
+  xy: 2, 438
+  size: 312, 180
+  orig: 360, 210
+  offset: 45, 18
+  index: -1
+effect/13/jyt0009
+  rotate: false
+  xy: 643, 817
+  size: 298, 182
+  orig: 360, 210
+  offset: 58, 15
+  index: -1
+effect/13/jyt0010
+  rotate: true
+  xy: 857, 613
+  size: 202, 159
+  orig: 360, 210
+  offset: 95, 16
+  index: -1
+effect/13/jyt0011
+  rotate: false
+  xy: 324, 500
+  size: 203, 157
+  orig: 360, 210
+  offset: 95, 18
+  index: -1
+effect/13/jyt0012
+  rotate: false
+  xy: 325, 659
+  size: 208, 152
+  orig: 360, 210
+  offset: 93, 23
+  index: -1
+effect/13/jyt0013
+  rotate: false
+  xy: 643, 666
+  size: 212, 149
+  orig: 360, 210
+  offset: 92, 25
+  index: -1
+effect/13/jyt0014
+  rotate: false
+  xy: 316, 371
+  size: 154, 127
+  orig: 360, 210
+  offset: 96, 33
+  index: -1
+effect/13/jyt0015
+  rotate: false
+  xy: 275, 244
+  size: 147, 125
+  orig: 360, 210
+  offset: 103, 35
+  index: -1
+effect/13/jyt0016
+  rotate: false
+  xy: 227, 121
+  size: 143, 121
+  orig: 360, 210
+  offset: 108, 39
+  index: -1
+effect/13/jyt0017
+  rotate: false
+  xy: 179, 2
+  size: 141, 117
+  orig: 360, 210
+  offset: 114, 41
+  index: -1

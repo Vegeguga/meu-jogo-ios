@@ -1,0 +1,13 @@
+
+fantui-chaofeng-chixu.png
+size: 60,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chaofeng1
+  rotate: false
+  xy: 2, 2
+  size: 56, 58
+  orig: 100, 100
+  offset: 19, 27
+  index: -1

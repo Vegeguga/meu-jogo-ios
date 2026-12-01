@@ -1,0 +1,24 @@
+<TextureAtlas name="act_fushixiangqian" imagePath="texture.png">
+ <SubTexture name="act_fushixiangqian_62759" x="712" y="0" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_50416" x="0" y="0" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_65543" x="178" y="510" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_56620" x="0" y="510" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_57489" x="534" y="510" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_10222" x="356" y="510" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_46356" x="712" y="510" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_36395" x="0" y="680" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_25962" x="534" y="170" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_14304" x="712" y="340" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_23132" x="178" y="0" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_63052" x="356" y="340" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_12486" x="0" y="170" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_14731" x="712" y="170" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_1518" x="178" y="340" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_41896" x="534" y="0" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_52138" x="356" y="0" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_32933" x="178" y="170" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_68833" x="534" y="340" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_72089" x="356" y="170" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_20885" x="178" y="680" width="178" height="170"/>
+ <SubTexture name="act_fushixiangqian_11746" x="0" y="340" width="178" height="170"/>
+</TextureAtlas>

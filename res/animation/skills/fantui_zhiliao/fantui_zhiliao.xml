@@ -1,0 +1,111 @@
+<skeleton name="fantui_zhiliao" frameRate="24" version="2.1">
+  <armatures>
+    <armature name="fantui_zhiliao">
+      <b name="t2" x="3" y="1.45" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0">
+        <d name="fantui_zhiliao_30326" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_83325" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_86114" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_9869" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_63277" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_84407" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_20320" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_92039" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_13153" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_80738" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_3416" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_72353" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_46045" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_23947" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_69825" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_78294" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_16789" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_34704" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_47417" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_60292" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_30104" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_22596" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_36362" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_80483" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_89933" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_18634" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_36431" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_46933" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_39317" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_28644" pX="0" pY="0"/>
+        <d name="fantui_zhiliao_82892" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="fantui_zhiliao">
+      <mov name="mv" dr="31" to="6" drTW="31" lp="0" twE="NaN">
+        <b name="t2" sc="1" dl="0">
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="0" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="1" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="2" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="3" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="4" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="5" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="6" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="7" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="8" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="9" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="10" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="11" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="12" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="13" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="14" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="15" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="16" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="17" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="18" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="19" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="20" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="21" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="22" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="23" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="24" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="25" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="26" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="27" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="28" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="29" dr="1"/>
+          <f x="3" y="1.45" cocos2d_x="-39" cocos2d_y="-61.05" kX="0" kY="0" cX="1" cY="1" pX="42" pY="62.5" z="0" dI="30" dr="1"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="fantui_zhiliao" width="1024" height="512">
+    <SubTexture name="fantui_zhiliao_82892" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="430" y="127"/>
+    <SubTexture name="fantui_zhiliao_28644" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="172" y="0"/>
+    <SubTexture name="fantui_zhiliao_39317" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="172" y="254"/>
+    <SubTexture name="fantui_zhiliao_46933" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="344" y="0"/>
+    <SubTexture name="fantui_zhiliao_36431" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="602" y="127"/>
+    <SubTexture name="fantui_zhiliao_18634" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="516" y="0"/>
+    <SubTexture name="fantui_zhiliao_89933" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="602" y="254"/>
+    <SubTexture name="fantui_zhiliao_80483" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="688" y="0"/>
+    <SubTexture name="fantui_zhiliao_36362" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="774" y="127"/>
+    <SubTexture name="fantui_zhiliao_22596" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="860" y="0"/>
+    <SubTexture name="fantui_zhiliao_30104" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="344" y="254"/>
+    <SubTexture name="fantui_zhiliao_60292" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="86" y="127"/>
+    <SubTexture name="fantui_zhiliao_47417" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="0" y="254"/>
+    <SubTexture name="fantui_zhiliao_34704" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="258" y="127"/>
+    <SubTexture name="fantui_zhiliao_16789" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="688" y="254"/>
+    <SubTexture name="fantui_zhiliao_78294" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+    <SubTexture name="fantui_zhiliao_69825" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="86" y="0"/>
+    <SubTexture name="fantui_zhiliao_23947" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="258" y="0"/>
+    <SubTexture name="fantui_zhiliao_46045" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="430" y="0"/>
+    <SubTexture name="fantui_zhiliao_72353" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="602" y="0"/>
+    <SubTexture name="fantui_zhiliao_3416" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="774" y="0"/>
+    <SubTexture name="fantui_zhiliao_80738" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="0" y="127"/>
+    <SubTexture name="fantui_zhiliao_13153" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="172" y="127"/>
+    <SubTexture name="fantui_zhiliao_92039" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="344" y="127"/>
+    <SubTexture name="fantui_zhiliao_20320" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="516" y="127"/>
+    <SubTexture name="fantui_zhiliao_84407" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="688" y="127"/>
+    <SubTexture name="fantui_zhiliao_63277" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="860" y="127"/>
+    <SubTexture name="fantui_zhiliao_9869" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="86" y="254"/>
+    <SubTexture name="fantui_zhiliao_86114" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="258" y="254"/>
+    <SubTexture name="fantui_zhiliao_83325" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="430" y="254"/>
+    <SubTexture name="fantui_zhiliao_30326" width="84" height="125" cocos2d_pX="0" cocos2d_pY="0" x="516" y="254"/>
+  </TextureAtlas>
+</skeleton>

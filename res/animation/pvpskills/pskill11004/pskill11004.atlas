@@ -1,0 +1,118 @@
+
+pskill11004.png
+size: 1007,632
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_pskill11004_00029
+  rotate: true
+  xy: 859, 385
+  size: 245, 143
+  orig: 351, 226
+  offset: 91, 57
+  index: -1
+_0015_pskill11004_00031
+  rotate: true
+  xy: 859, 385
+  size: 245, 143
+  orig: 351, 226
+  offset: 91, 57
+  index: -1
+_0001_pskill11004_00027
+  rotate: true
+  xy: 517, 39
+  size: 201, 154
+  orig: 351, 226
+  offset: 101, 49
+  index: -1
+_0002_pskill11004_00025
+  rotate: true
+  xy: 843, 180
+  size: 203, 162
+  orig: 351, 226
+  offset: 100, 30
+  index: -1
+_0003_pskill11004_00023
+  rotate: true
+  xy: 843, 2
+  size: 176, 136
+  orig: 351, 226
+  offset: 124, 51
+  index: -1
+_0004_pskill11004_00021
+  rotate: false
+  xy: 2, 447
+  size: 332, 183
+  orig: 351, 226
+  offset: 0, 39
+  index: -1
+_0005_pskill11004_00019
+  rotate: false
+  xy: 336, 431
+  size: 271, 199
+  orig: 351, 226
+  offset: 13, 27
+  index: -1
+_0006_pskill11004_00017
+  rotate: false
+  xy: 336, 431
+  size: 271, 199
+  orig: 351, 226
+  offset: 13, 27
+  index: -1
+_0007_pskill11004_00015
+  rotate: false
+  xy: 2, 42
+  size: 272, 214
+  orig: 351, 226
+  offset: 12, 0
+  index: -1
+_0008_pskill11004_00013
+  rotate: false
+  xy: 276, 62
+  size: 239, 178
+  orig: 351, 226
+  offset: 45, 29
+  index: -1
+_0009_pskill11004_00011
+  rotate: false
+  xy: 2, 258
+  size: 323, 187
+  orig: 351, 226
+  offset: 28, 25
+  index: -1
+_0010_pskill11004_00009
+  rotate: false
+  xy: 327, 242
+  size: 246, 187
+  orig: 351, 226
+  offset: 91, 16
+  index: -1
+_0011_pskill11004_00007
+  rotate: false
+  xy: 609, 438
+  size: 248, 192
+  orig: 351, 226
+  offset: 90, 0
+  index: -1
+_0012_pskill11004_00005
+  rotate: false
+  xy: 609, 438
+  size: 248, 192
+  orig: 351, 226
+  offset: 90, 0
+  index: -1
+_0013_pskill11004_00003
+  rotate: true
+  xy: 673, 49
+  size: 217, 168
+  orig: 351, 226
+  offset: 92, 18
+  index: -1
+_0014_pskill11004_00001
+  rotate: false
+  xy: 609, 268
+  size: 229, 168
+  orig: 351, 226
+  offset: 96, 22
+  index: -1

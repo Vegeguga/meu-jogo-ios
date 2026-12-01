@@ -1,0 +1,125 @@
+
+skill101008.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/8/ywh0001
+  rotate: false
+  xy: 2, 266
+  size: 79, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0002
+  rotate: false
+  xy: 2, 83
+  size: 79, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0003
+  rotate: false
+  xy: 83, 266
+  size: 79, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0004
+  rotate: true
+  xy: 487, 288
+  size: 79, 179
+  orig: 120, 200
+  offset: 20, 11
+  index: -1
+effect/8/ywh0005
+  rotate: false
+  xy: 407, 87
+  size: 79, 178
+  orig: 120, 200
+  offset: 20, 12
+  index: -1
+effect/8/ywh0006
+  rotate: false
+  xy: 245, 84
+  size: 79, 180
+  orig: 120, 200
+  offset: 20, 10
+  index: -1
+effect/8/ywh0007
+  rotate: false
+  xy: 83, 83
+  size: 79, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0008
+  rotate: false
+  xy: 326, 266
+  size: 78, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0009
+  rotate: false
+  xy: 164, 266
+  size: 79, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0010
+  rotate: false
+  xy: 164, 83
+  size: 79, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0011
+  rotate: true
+  xy: 2, 2
+  size: 79, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0012
+  rotate: false
+  xy: 326, 85
+  size: 79, 179
+  orig: 120, 200
+  offset: 20, 11
+  index: -1
+effect/8/ywh0013
+  rotate: true
+  xy: 668, 287
+  size: 79, 178
+  orig: 120, 200
+  offset: 20, 12
+  index: -1
+effect/8/ywh0014
+  rotate: true
+  xy: 670, 368
+  size: 79, 179
+  orig: 120, 200
+  offset: 20, 11
+  index: -1
+effect/8/ywh0015
+  rotate: false
+  xy: 406, 267
+  size: 79, 180
+  orig: 120, 200
+  offset: 20, 10
+  index: -1
+effect/8/ywh0016
+  rotate: true
+  xy: 487, 369
+  size: 78, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1
+effect/8/ywh0017
+  rotate: false
+  xy: 245, 266
+  size: 79, 181
+  orig: 120, 200
+  offset: 20, 9
+  index: -1

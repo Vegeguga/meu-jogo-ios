@@ -1,0 +1,135 @@
+<dragonBones name="effect_shengxinganniu" frameRate="24" version="2.3">
+ <armature name="effect_shengxinganniu">
+  <bone name="shengxing-anniu (1).png">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="shengxing-anniu (1).png" parent="shengxing-anniu (1).png" z="0" blendMode="add">
+    <display name="shengxing-anniu-01" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-02" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-03" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-04" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-05" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-06" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-07" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-08" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-09" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-10" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-11" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-12" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-13" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-14" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-15" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-16" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-17" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-18" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-19" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+    <display name="shengxing-anniu-20" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="118.5" pY="56"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="60" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="shengxing-anniu (1).png" scale="1" offset="0">
+    <frame z="0" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="13" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="14" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="15" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="16" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="17" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="18" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="19" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

@@ -1,0 +1,31 @@
+<skeleton name="DangerTipMv" frameRate="24" version="2.1">
+ <armatures>
+  <armature name="weixian">
+   <b name="危险框" x="67.75" y="41" kX="0" kY="0" cX="0.84" cY="0.84" pX="67.75" pY="40.95" z="0">
+    <d name="abc_65149" pX="0" pY="0"/>
+   </b>
+  </armature>
+ </armatures>
+ <animations>
+  <animation name="weixian">
+   <mov name="mv" dr="31" to="6" drTW="31" lp="0" twE="NaN">
+    <b name="危险框" sc="1" dl="0">
+     <f x="67.75" y="41" cocos2d_x="10.55" cocos2d_y="6.4" kX="0" kY="0" cX="0.84" cY="0.84" pX="67.75" pY="40.95" z="0" dI="0" dr="2"/>
+     <f x="67.75" y="41" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="67.75" pY="41" z="0" dI="0" dr="2"/>
+     <f x="67.75" y="41" cocos2d_x="10.55" cocos2d_y="6.4" kX="0" kY="0" cX="0.84" cY="0.84" pX="67.75" pY="40.95" z="0" dI="0" dr="2"/>
+     <f x="67.75" y="41" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="67.75" pY="41" z="0" dI="0" dr="2"/>
+     <f x="67.75" y="41" cocos2d_x="10.55" cocos2d_y="6.4" kX="0" kY="0" cX="0.84" cY="0.84" pX="67.75" pY="40.95" z="0" dI="0" dr="2"/>
+     <f x="67.75" y="41" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="67.75" pY="41" z="0" dI="0" dr="2"/>
+     <f x="67.75" y="41" cocos2d_x="10.55" cocos2d_y="6.4" kX="0" kY="0" cX="0.84" cY="0.84" pX="67.75" pY="40.95" z="0" dI="0" twE="0" dr="12"/>
+     <f x="67.75" y="41" cocos2d_x="10.55" cocos2d_y="6.4" kX="0" kY="0" cX="0.84" cY="0.84" pX="67.75" pY="40.95" z="0" dI="0" dr="1">
+      <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+     </f>
+     <f dr="6" dI="-1"/>
+    </b>
+   </mov>
+  </animation>
+ </animations>
+ <TextureAtlas name="DangerTipMv" width="128" height="128">
+  <SubTexture name="abc_65149" width="126" height="76" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+ </TextureAtlas>
+</skeleton>

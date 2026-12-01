@@ -1,0 +1,17 @@
+<TextureAtlas name="effect_xuanzebuff" imagePath="texture.png">
+ <SubTexture name="effect_xuanzebuff_34706" x="209" y="227" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_38012" x="0" y="0" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_36965" x="627" y="0" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_80474" x="0" y="454" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_34608" x="627" y="454" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_92326" x="0" y="681" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_65754" x="0" y="227" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_75832" x="209" y="681" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_93225" x="209" y="454" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_12458" x="418" y="454" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_90530" x="418" y="227" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_42608" x="209" y="0" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_33445" x="627" y="227" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_87844" x="418" y="681" width="209" height="227"/>
+ <SubTexture name="effect_xuanzebuff_53571" x="418" y="0" width="209" height="227"/>
+</TextureAtlas>

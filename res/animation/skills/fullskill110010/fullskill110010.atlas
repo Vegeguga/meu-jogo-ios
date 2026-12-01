@@ -1,0 +1,209 @@
+
+fullskill110010.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/effect/01/soarI_00126
+  rotate: false
+  xy: 218, 139
+  size: 77, 77
+  orig: 77, 77
+  offset: 0, 0
+  index: -1
+images/effect/03/0003
+  rotate: false
+  xy: 2, 842
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0004
+  rotate: false
+  xy: 2, 686
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0005
+  rotate: false
+  xy: 158, 842
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0006
+  rotate: false
+  xy: 2, 530
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0007
+  rotate: false
+  xy: 158, 686
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0008
+  rotate: false
+  xy: 314, 842
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0009
+  rotate: false
+  xy: 2, 374
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0010
+  rotate: false
+  xy: 158, 530
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0011
+  rotate: false
+  xy: 314, 686
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0012
+  rotate: false
+  xy: 470, 842
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0013
+  rotate: false
+  xy: 2, 218
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0014
+  rotate: false
+  xy: 158, 374
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0015
+  rotate: false
+  xy: 314, 530
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0016
+  rotate: false
+  xy: 470, 686
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0017
+  rotate: false
+  xy: 626, 842
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/03/0018
+  rotate: false
+  xy: 2, 62
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00000
+  rotate: false
+  xy: 626, 686
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00001
+  rotate: false
+  xy: 782, 842
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00002
+  rotate: true
+  xy: 2, 2
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00003
+  rotate: false
+  xy: 158, 62
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00004
+  rotate: false
+  xy: 314, 218
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00005
+  rotate: false
+  xy: 470, 374
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00006
+  rotate: false
+  xy: 626, 530
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00007
+  rotate: false
+  xy: 686, 686
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/11/shuh_00008
+  rotate: false
+  xy: 842, 842
+  size: 58, 154
+  orig: 58, 154
+  offset: 0, 0
+  index: -1
+images/effect/13/sr_groundcrack01
+  rotate: false
+  xy: 158, 218
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/14/gui_way_4
+  rotate: false
+  xy: 314, 374
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+images/effect/18/0001
+  rotate: false
+  xy: 470, 530
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+jiesuo-juhe.png
+size: 647,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/_0000_juqi_00012
+  rotate: true
+  xy: 594, 2
+  size: 44, 41
+  orig: 89, 90
+  offset: 23, 25
+  index: -1
+images/_0001_juqi_00011
+  rotate: false
+  xy: 597, 48
+  size: 48, 46
+  orig: 89, 90
+  offset: 21, 23
+  index: -1
+images/_0002_juqi_00010
+  rotate: false
+  xy: 492, 47
+  size: 51, 47
+  orig: 89, 90
+  offset: 19, 23
+  index: -1
+images/_0003_juqi_00009
+  rotate: false
+  xy: 439, 46
+  size: 51, 48
+  orig: 89, 90
+  offset: 19, 22
+  index: -1
+images/_0004_juqi_00008
+  rotate: false
+  xy: 545, 48
+  size: 50, 46
+  orig: 89, 90
+  offset: 19, 23
+  index: -1
+images/_0005_juqi_00007
+  rotate: false
+  xy: 545, 2
+  size: 47, 44
+  orig: 89, 90
+  offset: 21, 24
+  index: -1
+images/_0006_juqi_00006
+  rotate: false
+  xy: 439, 10
+  size: 35, 34
+  orig: 89, 90
+  offset: 29, 29
+  index: -1
+images/_0007_juqi_00005
+  rotate: false
+  xy: 476, 9
+  size: 34, 35
+  orig: 89, 90
+  offset: 29, 28
+  index: -1
+images/_0008_juqi_00004
+  rotate: false
+  xy: 362, 19
+  size: 75, 75
+  orig: 89, 90
+  offset: 7, 8
+  index: -1
+images/_0009_juqi_00003
+  rotate: false
+  xy: 273, 7
+  size: 87, 87
+  orig: 89, 90
+  offset: 1, 2
+  index: -1
+images/_0010_juqi_00002
+  rotate: false
+  xy: 184, 6
+  size: 87, 88
+  orig: 89, 90
+  offset: 1, 1
+  index: -1
+images/_0011_juqi_00001
+  rotate: false
+  xy: 2, 4
+  size: 89, 90
+  orig: 89, 90
+  offset: 0, 0
+  index: -1
+images/_0012_juqi_00000
+  rotate: false
+  xy: 93, 5
+  size: 89, 89
+  orig: 89, 90
+  offset: 0, 1
+  index: -1

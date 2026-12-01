@@ -1,0 +1,117 @@
+
+pvpskill170006_1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shang_00000
+  rotate: false
+  xy: 800, 653
+  size: 111, 53
+  orig: 672, 448
+  offset: 381, 395
+  index: -1
+shang_00002
+  rotate: false
+  xy: 2, 2
+  size: 165, 182
+  orig: 672, 448
+  offset: 358, 266
+  index: -1
+shang_00003
+  rotate: true
+  xy: 275, 16
+  size: 194, 258
+  orig: 672, 448
+  offset: 344, 190
+  index: -1
+shang_00004
+  rotate: false
+  xy: 800, 708
+  size: 222, 314
+  orig: 672, 448
+  offset: 330, 134
+  index: -1
+shang_00005
+  rotate: false
+  xy: 544, 211
+  size: 243, 402
+  orig: 672, 448
+  offset: 321, 46
+  index: -1
+shang_00007
+  rotate: false
+  xy: 275, 611
+  size: 259, 411
+  orig: 672, 448
+  offset: 318, 37
+  index: -1
+shang_00009
+  rotate: false
+  xy: 2, 186
+  size: 271, 410
+  orig: 672, 448
+  offset: 318, 38
+  index: -1
+shang_00011
+  rotate: false
+  xy: 2, 598
+  size: 271, 424
+  orig: 672, 448
+  offset: 321, 24
+  index: -1
+shang_00013
+  rotate: false
+  xy: 275, 212
+  size: 267, 397
+  orig: 672, 448
+  offset: 322, 51
+  index: -1
+shang_00015
+  rotate: false
+  xy: 536, 615
+  size: 262, 407
+  orig: 672, 448
+  offset: 327, 41
+  index: -1
+shang_00017
+  rotate: false
+  xy: 789, 212
+  size: 233, 401
+  orig: 672, 448
+  offset: 348, 47
+  index: -1
+shang_00021
+  rotate: true
+  xy: 535, 9
+  size: 200, 408
+  orig: 672, 448
+  offset: 352, 40
+  index: -1
+
+pvpskill170006_12.png
+size: 917,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shang_00001
+  rotate: true
+  xy: 798, 91
+  size: 131, 117
+  orig: 672, 448
+  offset: 380, 331
+  index: -1
+shang_00019
+  rotate: true
+  xy: 2, 2
+  size: 220, 397
+  orig: 672, 448
+  offset: 348, 51
+  index: -1
+shang_00023
+  rotate: true
+  xy: 401, 36
+  size: 186, 395
+  orig: 672, 448
+  offset: 352, 39
+  index: -1

@@ -1,0 +1,62 @@
+
+touzi.png
+size: 288,318
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s1
+  rotate: true
+  xy: 91, 235
+  size: 81, 84
+  orig: 81, 84
+  offset: 0, 0
+  index: -1
+s2
+  rotate: true
+  xy: 2, 13
+  size: 137, 145
+  orig: 137, 145
+  offset: 0, 0
+  index: -1
+s3
+  rotate: true
+  xy: 177, 235
+  size: 81, 84
+  orig: 81, 84
+  offset: 0, 0
+  index: -1
+s4
+  rotate: true
+  xy: 174, 149
+  size: 84, 85
+  orig: 84, 85
+  offset: 0, 0
+  index: -1
+s5
+  rotate: true
+  xy: 2, 248
+  size: 68, 87
+  orig: 68, 87
+  offset: 0, 0
+  index: -1
+s6
+  rotate: true
+  xy: 2, 165
+  size: 81, 85
+  orig: 81, 85
+  offset: 0, 0
+  index: -1
+s7
+  rotate: false
+  xy: 149, 2
+  size: 137, 145
+  orig: 137, 145
+  offset: 0, 0
+  index: -1
+s8
+  rotate: true
+  xy: 89, 152
+  size: 81, 83
+  orig: 81, 83
+  offset: 0, 0
+  index: -1

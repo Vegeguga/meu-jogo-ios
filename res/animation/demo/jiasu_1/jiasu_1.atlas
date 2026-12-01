@@ -1,0 +1,76 @@
+
+jiasu_1.png
+size: 928,640
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+010001
+  rotate: false
+  xy: 2, 213
+  size: 265, 212
+  orig: 440, 320
+  offset: 96, 52
+  index: -1
+010002
+  rotate: false
+  xy: 540, 430
+  size: 245, 208
+  orig: 440, 320
+  offset: 107, 53
+  index: -1
+010003
+  rotate: false
+  xy: 2, 7
+  size: 245, 204
+  orig: 440, 320
+  offset: 102, 54
+  index: -1
+010004
+  rotate: false
+  xy: 249, 4
+  size: 227, 205
+  orig: 440, 320
+  offset: 119, 53
+  index: -1
+010005
+  rotate: false
+  xy: 706, 2
+  size: 220, 211
+  orig: 440, 320
+  offset: 122, 51
+  index: -1
+010006
+  rotate: false
+  xy: 478, 4
+  size: 226, 205
+  orig: 440, 320
+  offset: 121, 59
+  index: -1
+010007
+  rotate: false
+  xy: 540, 215
+  size: 232, 213
+  orig: 440, 320
+  offset: 121, 54
+  index: -1
+010008
+  rotate: false
+  xy: 269, 211
+  size: 252, 214
+  orig: 440, 320
+  offset: 108, 48
+  index: -1
+010009
+  rotate: false
+  xy: 275, 427
+  size: 263, 211
+  orig: 440, 320
+  offset: 99, 51
+  index: -1
+010010
+  rotate: false
+  xy: 2, 427
+  size: 271, 211
+  orig: 440, 320
+  offset: 93, 52
+  index: -1

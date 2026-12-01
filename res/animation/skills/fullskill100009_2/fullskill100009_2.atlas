@@ -1,0 +1,55 @@
+
+fullskill100009_2.png
+size: 1008,712
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dddd_0000_x_0000_x_00027.png.png
+  rotate: true
+  xy: 404, 44
+  size: 96, 45
+  orig: 468, 283
+  offset: 174, 49
+  index: -1
+dddd_0001_x_0001_x_00042.png.png
+  rotate: false
+  xy: 472, 46
+  size: 430, 194
+  orig: 468, 283
+  offset: 19, 0
+  index: -1
+dddd_0003_x_0003_x_00044.png.png
+  rotate: true
+  xy: 757, 242
+  size: 468, 249
+  orig: 468, 283
+  offset: 0, 0
+  index: -1
+dddd_0005_x_0005_x_00046.png.png
+  rotate: false
+  xy: 2, 427
+  size: 468, 283
+  orig: 468, 283
+  offset: 0, 0
+  index: -1
+dddd_0007_x_0007_x_00048.png.png
+  rotate: true
+  xy: 472, 242
+  size: 468, 283
+  orig: 468, 283
+  offset: 0, 0
+  index: -1
+dddd_0009_x_0009_x_00050.png.png
+  rotate: false
+  xy: 2, 142
+  size: 468, 283
+  orig: 468, 283
+  offset: 0, 0
+  index: -1
+dddd_0011_x_0011_x_00052.png.png
+  rotate: false
+  xy: 2, 2
+  size: 400, 138
+  orig: 468, 283
+  offset: 30, 0
+  index: -1

@@ -1,0 +1,34 @@
+
+shit180006.png
+size: 532,175
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3fsk21111
+  rotate: false
+  xy: 475, 120
+  size: 55, 53
+  orig: 56, 56
+  offset: 1, 2
+  index: -1
+js0001
+  rotate: false
+  xy: 330, 31
+  size: 143, 142
+  orig: 175, 175
+  offset: 11, 19
+  index: -1
+js0002
+  rotate: false
+  xy: 171, 18
+  size: 157, 155
+  orig: 175, 175
+  offset: 4, 13
+  index: -1
+js0003
+  rotate: false
+  xy: 2, 2
+  size: 167, 171
+  orig: 175, 175
+  offset: 5, 2
+  index: -1

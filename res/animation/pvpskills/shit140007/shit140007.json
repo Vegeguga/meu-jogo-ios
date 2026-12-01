@@ -1,0 +1,118 @@
+{
+"skeleton": { "hash": "UnXL/MfsV0MXhuTw7o/WesmQvCE", "spine": "2.1.27", "width": 323.99, "height": 347.99, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "1/skill (1)", "parent": "root", "length": 24.15, "x": -1.13, "y": 47.76, "rotation": 88.64 }
+],
+"slots": [
+	{ "name": "1/skill (1)", "bone": "1/skill (1)", "attachment": "1/skill (1)" }
+],
+"skins": {
+	"default": {
+		"1/skill (1)": {
+			"1/skill (1)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (10)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (11)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (12)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (13)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (14)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (15)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (16)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (17)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (18)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (19)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (2)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (20)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (21)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (22)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (23)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (24)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (25)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (3)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (4)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (5)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (6)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (7)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (8)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 },
+			"1/skill (9)": { "x": 51.52, "y": 0.08, "rotation": -88.64, "width": 324, "height": 348 }
+		}
+	}
+},
+"events": {
+	"atk": {}
+},
+"animations": {
+	"mv": {
+		"slots": {
+			"1/skill (1)": {
+				"attachment": [
+					{ "time": 0, "name": "1/skill (1)" },
+					{ "time": 0.0333, "name": "1/skill (2)" },
+					{ "time": 0.0666, "name": "1/skill (3)" },
+					{ "time": 0.1, "name": "1/skill (4)" },
+					{ "time": 0.1333, "name": "1/skill (5)" },
+					{ "time": 0.1666, "name": "1/skill (6)" },
+					{ "time": 0.2, "name": "1/skill (7)" },
+					{ "time": 0.2333, "name": "1/skill (8)" },
+					{ "time": 0.2666, "name": "1/skill (9)" },
+					{ "time": 0.3, "name": "1/skill (10)" },
+					{ "time": 0.3333, "name": "1/skill (11)" },
+					{ "time": 0.3666, "name": "1/skill (12)" },
+					{ "time": 0.4, "name": "1/skill (13)" },
+					{ "time": 0.4333, "name": "1/skill (14)" },
+					{ "time": 0.4666, "name": "1/skill (15)" },
+					{ "time": 0.5, "name": "1/skill (16)" },
+					{ "time": 0.5333, "name": "1/skill (17)" },
+					{ "time": 0.5666, "name": "1/skill (18)" },
+					{ "time": 0.6, "name": "1/skill (19)" },
+					{ "time": 0.6333, "name": "1/skill (20)" },
+					{ "time": 0.7, "name": "1/skill (21)" },
+					{ "time": 0.7666, "name": "1/skill (22)" },
+					{ "time": 0.8333, "name": "1/skill (23)" },
+					{ "time": 0.9, "name": "1/skill (24)" },
+					{ "time": 0.9666, "name": "1/skill (25)" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6, "x": 1, "y": 1 }
+				]
+			},
+			"1/skill (1)": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.9666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.9666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{
+						"time": 0.3666,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0, 1, 0.75, 1 ]
+					},
+					{ "time": 0.9666, "x": 1.369, "y": 1.369 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "atk" }
+		]
+	}
+}
+}

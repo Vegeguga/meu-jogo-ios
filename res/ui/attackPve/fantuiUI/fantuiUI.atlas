@@ -1,0 +1,83 @@
+
+fantuiUI.png
+size: 869,110
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f0001
+  rotate: false
+  xy: 325, 4
+  size: 80, 105
+  orig: 88, 112
+  offset: 4, 1
+  index: -1
+f0002
+  rotate: false
+  xy: 486, 7
+  size: 79, 102
+  orig: 88, 112
+  offset: 5, 2
+  index: -1
+f0003
+  rotate: false
+  xy: 406, 5
+  size: 79, 104
+  orig: 88, 112
+  offset: 5, 1
+  index: -1
+f0004
+  rotate: false
+  xy: 83, 1
+  size: 80, 108
+  orig: 88, 112
+  offset: 4, 0
+  index: -1
+f0005
+  rotate: false
+  xy: 245, 2
+  size: 79, 107
+  orig: 88, 112
+  offset: 6, 0
+  index: -1
+f0006
+  rotate: false
+  xy: 1, 1
+  size: 81, 108
+  orig: 88, 112
+  offset: 4, 0
+  index: -1
+f0007
+  rotate: false
+  xy: 164, 1
+  size: 80, 108
+  orig: 88, 112
+  offset: 5, 0
+  index: -1
+f0008
+  rotate: false
+  xy: 566, 1
+  size: 74, 108
+  orig: 88, 112
+  offset: 8, 1
+  index: -1
+f0009
+  rotate: false
+  xy: 794, 9
+  size: 74, 100
+  orig: 88, 112
+  offset: 8, 2
+  index: -1
+f0010
+  rotate: false
+  xy: 719, 8
+  size: 74, 101
+  orig: 88, 112
+  offset: 8, 1
+  index: -1
+f0011
+  rotate: false
+  xy: 641, 7
+  size: 77, 102
+  orig: 88, 112
+  offset: 7, 4
+  index: -1

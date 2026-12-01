@@ -1,0 +1,517 @@
+
+crew119068.png
+size: 993,866
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoshi
+  rotate: false
+  xy: 692, 202
+  size: 17, 11
+  orig: 17, 11
+  offset: 0, 0
+  index: -1
+bianfuchibang
+  rotate: false
+  xy: 284, 315
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+bianfuchibang1
+  rotate: false
+  xy: 142, 3
+  size: 20, 18
+  orig: 21, 18
+  offset: 1, 0
+  index: -1
+bianfuchibang2
+  rotate: false
+  xy: 747, 51
+  size: 32, 30
+  orig: 34, 30
+  offset: 0, 0
+  index: -1
+bianfuchibang3
+  rotate: false
+  xy: 545, 27
+  size: 42, 29
+  orig: 42, 30
+  offset: 0, 1
+  index: -1
+bianfuchibang4
+  rotate: true
+  xy: 507, 2
+  size: 22, 20
+  orig: 24, 24
+  offset: 0, 4
+  index: -1
+bianfuchibang5
+  rotate: false
+  xy: 369, 3
+  size: 26, 20
+  orig: 28, 24
+  offset: 2, 0
+  index: -1
+bianfutou
+  rotate: false
+  xy: 483, 2
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+bianfutou1
+  rotate: true
+  xy: 711, 50
+  size: 31, 34
+  orig: 31, 35
+  offset: 0, 1
+  index: -1
+bianfutou2
+  rotate: false
+  xy: 397, 3
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+bu
+  rotate: false
+  xy: 549, 462
+  size: 30, 20
+  orig: 30, 20
+  offset: 0, 0
+  index: -1
+cb (1)
+  rotate: true
+  xy: 808, 335
+  size: 122, 73
+  orig: 239, 148
+  offset: 117, 13
+  index: -1
+cb (2)
+  rotate: true
+  xy: 467, 195
+  size: 148, 78
+  orig: 239, 148
+  offset: 91, 14
+  index: -1
+cb (3)
+  rotate: true
+  xy: 190, 134
+  size: 178, 124
+  orig: 239, 148
+  offset: 61, 3
+  index: -1
+cb (4)
+  rotate: false
+  xy: 489, 585
+  size: 197, 132
+  orig: 239, 148
+  offset: 42, 3
+  index: -1
+cb (5)
+  rotate: false
+  xy: 724, 726
+  size: 216, 138
+  orig: 239, 148
+  offset: 23, 0
+  index: -1
+cb (6)
+  rotate: false
+  xy: 489, 719
+  size: 233, 145
+  orig: 239, 148
+  offset: 0, 3
+  index: -1
+deadyan0001
+  rotate: false
+  xy: 792, 2
+  size: 94, 83
+  orig: 132, 178
+  offset: 11, 0
+  index: -1
+deadyan0002
+  rotate: false
+  xy: 883, 348
+  size: 99, 92
+  orig: 132, 178
+  offset: 10, 0
+  index: -1
+deadyan0003
+  rotate: false
+  xy: 581, 456
+  size: 105, 127
+  orig: 132, 178
+  offset: 9, 0
+  index: -1
+deadyan0004
+  rotate: false
+  xy: 811, 603
+  size: 113, 121
+  orig: 132, 178
+  offset: 6, 0
+  index: -1
+deadyan0005
+  rotate: true
+  xy: 549, 329
+  size: 125, 140
+  orig: 132, 178
+  offset: 2, 4
+  index: -1
+deadyan0006
+  rotate: false
+  xy: 349, 25
+  size: 132, 153
+  orig: 132, 178
+  offset: 0, 10
+  index: -1
+deadyan0007
+  rotate: true
+  xy: 267, 496
+  size: 132, 164
+  orig: 132, 178
+  offset: 0, 14
+  index: -1
+deadyan0008
+  rotate: true
+  xy: 190, 2
+  size: 130, 157
+  orig: 132, 178
+  offset: 0, 21
+  index: -1
+deadyan0009
+  rotate: true
+  xy: 433, 484
+  size: 99, 146
+  orig: 132, 178
+  offset: 14, 25
+  index: -1
+erduo
+  rotate: true
+  xy: 433, 592
+  size: 36, 47
+  orig: 36, 47
+  offset: 0, 0
+  index: -1
+fullskill_0000_cd-(1).png
+  rotate: false
+  xy: 691, 336
+  size: 115, 121
+  orig: 155, 149
+  offset: 20, 12
+  index: -1
+fullskill_0002_cd-(3).png
+  rotate: true
+  xy: 688, 459
+  size: 125, 121
+  orig: 155, 149
+  offset: 13, 12
+  index: -1
+fullskill_0004_cd-(5).png
+  rotate: true
+  xy: 688, 586
+  size: 131, 121
+  orig: 155, 149
+  offset: 9, 12
+  index: -1
+fullskill_0006_cd-(7).png
+  rotate: true
+  xy: 811, 471
+  size: 130, 104
+  orig: 155, 149
+  offset: 9, 21
+  index: -1
+fullskill_0008_cd-(9).png
+  rotate: false
+  xy: 888, 74
+  size: 85, 81
+  orig: 155, 149
+  offset: 35, 36
+  index: -1
+fullskill_0010_cd-(11).png
+  rotate: true
+  xy: 692, 215
+  size: 119, 114
+  orig: 155, 149
+  offset: 18, 19
+  index: -1
+fullskill_0011_cd-(12).png
+  rotate: true
+  xy: 483, 58
+  size: 135, 124
+  orig: 155, 149
+  offset: 10, 13
+  index: -1
+fullskill_0012_cd-(13).png
+  rotate: false
+  xy: 547, 196
+  size: 143, 131
+  orig: 155, 149
+  offset: 6, 9
+  index: -1
+fullskill_0013_cd-(14).png
+  rotate: false
+  xy: 404, 345
+  size: 143, 137
+  orig: 155, 149
+  offset: 6, 6
+  index: -1
+fullskill_0014_cd-(15).png
+  rotate: true
+  xy: 316, 180
+  size: 155, 149
+  orig: 155, 149
+  offset: 0, 0
+  index: -1
+jiao
+  rotate: true
+  xy: 781, 63
+  size: 18, 9
+  orig: 18, 9
+  offset: 0, 0
+  index: -1
+kuabu
+  rotate: false
+  xy: 930, 48
+  size: 42, 24
+  orig: 43, 25
+  offset: 1, 0
+  index: -1
+kulu1
+  rotate: false
+  xy: 888, 37
+  size: 40, 35
+  orig: 50, 39
+  offset: 4, 2
+  index: -1
+kulu2
+  rotate: false
+  xy: 975, 83
+  size: 16, 34
+  orig: 19, 34
+  offset: 2, 0
+  index: -1
+kulu3
+  rotate: false
+  xy: 975, 119
+  size: 16, 36
+  orig: 16, 46
+  offset: 0, 4
+  index: -1
+kulu4
+  rotate: true
+  xy: 316, 134
+  size: 44, 30
+  orig: 47, 32
+  offset: 0, 1
+  index: -1
+kulu5
+  rotate: false
+  xy: 142, 23
+  size: 46, 40
+  orig: 46, 46
+  offset: 0, 1
+  index: -1
+kulu6
+  rotate: false
+  xy: 917, 521
+  size: 74, 80
+  orig: 80, 80
+  offset: 4, 0
+  index: -1
+pifeng
+  rotate: false
+  xy: 808, 223
+  size: 77, 110
+  orig: 77, 110
+  offset: 0, 0
+  index: -1
+pifeng2
+  rotate: false
+  xy: 2, 2
+  size: 138, 112
+  orig: 138, 112
+  offset: 0, 0
+  index: -1
+qunbai1
+  rotate: true
+  xy: 483, 26
+  size: 30, 60
+  orig: 30, 60
+  offset: 0, 0
+  index: -1
+qunbai2
+  rotate: false
+  xy: 917, 442
+  size: 73, 77
+  orig: 73, 77
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 142, 65
+  size: 46, 49
+  orig: 46, 49
+  offset: 0, 0
+  index: -1
+shoubi
+  rotate: true
+  xy: 253, 314
+  size: 21, 29
+  orig: 21, 30
+  offset: 0, 0
+  index: -1
+skill_0000_q-(1).png
+  rotate: false
+  xy: 887, 157
+  size: 93, 92
+  orig: 263, 282
+  offset: 79, 99
+  index: -1
+skill_0003_q-(4).png
+  rotate: false
+  xy: 253, 337
+  size: 149, 157
+  orig: 263, 282
+  offset: 52, 59
+  index: -1
+skill_0005_q-(6).png
+  rotate: false
+  xy: 2, 116
+  size: 186, 196
+  orig: 263, 282
+  offset: 40, 46
+  index: -1
+skill_0007_q-(8).png
+  rotate: false
+  xy: 267, 630
+  size: 220, 234
+  orig: 263, 282
+  offset: 21, 24
+  index: -1
+skill_0009_q-(10).png
+  rotate: false
+  xy: 2, 314
+  size: 249, 266
+  orig: 263, 282
+  offset: 7, 8
+  index: -1
+skill_0011_q-(12).png
+  rotate: false
+  xy: 2, 582
+  size: 263, 282
+  orig: 263, 282
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 887, 251
+  size: 91, 95
+  orig: 91, 100
+  offset: 0, 3
+  index: -1
+toufa
+  rotate: false
+  xy: 711, 83
+  size: 79, 130
+  orig: 80, 130
+  offset: 0, 0
+  index: -1
+toufa1
+  rotate: true
+  xy: 609, 62
+  size: 132, 100
+  orig: 134, 121
+  offset: 1, 21
+  index: -1
+tui
+  rotate: true
+  xy: 545, 2
+  size: 23, 28
+  orig: 23, 28
+  offset: 0, 0
+  index: -1
+yaodai
+  rotate: true
+  xy: 926, 642
+  size: 38, 28
+  orig: 40, 28
+  offset: 2, 0
+  index: -1
+yiling
+  rotate: true
+  xy: 942, 775
+  size: 89, 34
+  orig: 89, 34
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: true
+  xy: 792, 87
+  size: 126, 82
+  orig: 126, 82
+  offset: 0, 0
+  index: -1
+youbi
+  rotate: false
+  xy: 956, 653
+  size: 35, 27
+  orig: 35, 27
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: true
+  xy: 529, 4
+  size: 20, 14
+  orig: 20, 14
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: false
+  xy: 942, 726
+  size: 26, 47
+  orig: 26, 47
+  offset: 0, 0
+  index: -1
+zuobi
+  rotate: true
+  xy: 589, 28
+  size: 28, 25
+  orig: 28, 25
+  offset: 0, 0
+  index: -1
+zuojiao1
+  rotate: false
+  xy: 888, 2
+  size: 22, 33
+  orig: 22, 33
+  offset: 0, 0
+  index: -1
+zuojiao2
+  rotate: false
+  xy: 404, 484
+  size: 17, 10
+  orig: 17, 10
+  offset: 0, 0
+  index: -1
+zuoshangbi
+  rotate: false
+  xy: 926, 603
+  size: 15, 37
+  orig: 15, 37
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 349, 2
+  size: 21, 18
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: false
+  xy: 926, 682
+  size: 30, 42
+  orig: 30, 42
+  offset: 0, 0
+  index: -1

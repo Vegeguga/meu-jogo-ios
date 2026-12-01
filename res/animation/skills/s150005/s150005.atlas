@@ -1,0 +1,76 @@
+
+s150005.png
+size: 291,519
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+crit-b (1)
+  rotate: false
+  xy: 146, 421
+  size: 143, 96
+  orig: 144, 121
+  offset: 0, 13
+  index: -1
+crit-b (10)
+  rotate: false
+  xy: 2, 225
+  size: 132, 100
+  orig: 144, 121
+  offset: 3, 5
+  index: -1
+crit-b (13)
+  rotate: false
+  xy: 136, 219
+  size: 144, 100
+  orig: 144, 121
+  offset: 0, 3
+  index: -1
+crit-b (16)
+  rotate: false
+  xy: 2, 425
+  size: 142, 92
+  orig: 144, 121
+  offset: 1, 14
+  index: -1
+crit-b (19)
+  rotate: false
+  xy: 142, 321
+  size: 126, 98
+  orig: 144, 121
+  offset: 2, 11
+  index: -1
+crit-b (22)
+  rotate: false
+  xy: 2, 120
+  size: 124, 103
+  orig: 144, 121
+  offset: 6, 8
+  index: -1
+crit-b (25)
+  rotate: false
+  xy: 128, 117
+  size: 136, 100
+  orig: 144, 121
+  offset: 2, 2
+  index: -1
+crit-b (28)
+  rotate: false
+  xy: 2, 327
+  size: 138, 96
+  orig: 144, 121
+  offset: 0, 11
+  index: -1
+crit-b (4)
+  rotate: false
+  xy: 2, 9
+  size: 141, 106
+  orig: 144, 121
+  offset: 2, 12
+  index: -1
+crit-b (7)
+  rotate: false
+  xy: 145, 2
+  size: 134, 113
+  orig: 144, 121
+  offset: 5, 8
+  index: -1

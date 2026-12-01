@@ -1,0 +1,181 @@
+
+monster11005face.png
+size: 960,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01-jiao
+  rotate: true
+  xy: 266, 15
+  size: 187, 151
+  orig: 187, 151
+  offset: 0, 0
+  index: -1
+01-jiao1
+  rotate: false
+  xy: 419, 47
+  size: 89, 155
+  orig: 89, 155
+  offset: 0, 0
+  index: -1
+01-jiao3
+  rotate: false
+  xy: 510, 64
+  size: 95, 138
+  orig: 95, 138
+  offset: 0, 0
+  index: -1
+01-tou
+  rotate: true
+  xy: 2, 12
+  size: 190, 262
+  orig: 193, 262
+  offset: 0, 0
+  index: -1
+01-xiahe
+  rotate: true
+  xy: 693, 87
+  size: 115, 101
+  orig: 115, 101
+  offset: 0, 0
+  index: -1
+02-youbi
+  rotate: false
+  xy: 646, 2
+  size: 52, 63
+  orig: 52, 63
+  offset: 0, 0
+  index: -1
+02-youshoudamuzhi
+  rotate: false
+  xy: 487, 4
+  size: 22, 41
+  orig: 22, 41
+  offset: 0, 0
+  index: -1
+02-youshoushizhi
+  rotate: true
+  xy: 855, 66
+  size: 23, 37
+  orig: 23, 37
+  offset: 0, 0
+  index: -1
+02-youshouxiaozhi1
+  rotate: false
+  xy: 648, 71
+  size: 27, 13
+  orig: 27, 13
+  offset: 0, 0
+  index: -1
+02-youshouxiaozhi2
+  rotate: false
+  xy: 633, 67
+  size: 13, 17
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+02-youshouyoushou
+  rotate: true
+  xy: 700, 14
+  size: 71, 96
+  orig: 77, 98
+  offset: 0, 1
+  index: -1
+02-youshouzhongzhi1
+  rotate: true
+  xy: 855, 4
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+02-youshouzhongzhi2
+  rotate: false
+  xy: 607, 65
+  size: 24, 19
+  orig: 24, 19
+  offset: 0, 0
+  index: -1
+02-zuobi
+  rotate: true
+  xy: 419, 4
+  size: 41, 66
+  orig: 41, 66
+  offset: 0, 0
+  index: -1
+02-zuoshou
+  rotate: true
+  xy: 607, 86
+  size: 116, 84
+  orig: 116, 84
+  offset: 0, 0
+  index: -1
+02-zuoshoumuzhi
+  rotate: true
+  xy: 855, 35
+  size: 29, 36
+  orig: 31, 36
+  offset: 2, 0
+  index: -1
+02-zuoshoushizhi
+  rotate: false
+  xy: 893, 36
+  size: 38, 23
+  orig: 38, 23
+  offset: 0, 0
+  index: -1
+02-zuoshouxiaozhi
+  rotate: false
+  xy: 885, 6
+  size: 32, 27
+  orig: 32, 27
+  offset: 0, 0
+  index: -1
+02-zuoshouzhongzhi
+  rotate: false
+  xy: 919, 13
+  size: 39, 21
+  orig: 39, 21
+  offset: 0, 0
+  index: -1
+03-shenti
+  rotate: true
+  xy: 796, 91
+  size: 111, 96
+  orig: 111, 96
+  offset: 0, 0
+  index: -1
+04-budou
+  rotate: false
+  xy: 894, 134
+  size: 52, 68
+  orig: 52, 68
+  offset: 0, 0
+  index: -1
+05-youjiao
+  rotate: false
+  xy: 894, 61
+  size: 50, 71
+  orig: 50, 71
+  offset: 0, 0
+  index: -1
+05-youtui
+  rotate: false
+  xy: 798, 4
+  size: 55, 85
+  orig: 55, 85
+  offset: 0, 0
+  index: -1
+05-zuojiao
+  rotate: true
+  xy: 511, 3
+  size: 59, 67
+  orig: 59, 67
+  offset: 0, 0
+  index: -1
+05-zuotui
+  rotate: false
+  xy: 580, 3
+  size: 64, 59
+  orig: 64, 59
+  offset: 0, 0
+  index: -1

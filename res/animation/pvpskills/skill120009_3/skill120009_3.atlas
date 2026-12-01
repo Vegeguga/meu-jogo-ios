@@ -1,0 +1,69 @@
+
+skill120009_3.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hh_00011
+  rotate: false
+  xy: 2, 64
+  size: 262, 250
+  orig: 325, 285
+  offset: 15, 13
+  index: -1
+hh_00012
+  rotate: false
+  xy: 324, 378
+  size: 234, 164
+  orig: 325, 285
+  offset: 38, 27
+  index: -1
+hh_00013
+  rotate: true
+  xy: 266, 40
+  size: 274, 189
+  orig: 325, 285
+  offset: 21, 22
+  index: -1
+hh_00014
+  rotate: false
+  xy: 646, 754
+  size: 311, 203
+  orig: 325, 285
+  offset: 2, 22
+  index: -1
+hh_00015
+  rotate: false
+  xy: 2, 739
+  size: 320, 218
+  orig: 325, 285
+  offset: 1, 22
+  index: -1
+hh_00016
+  rotate: false
+  xy: 2, 521
+  size: 320, 216
+  orig: 325, 285
+  offset: 1, 22
+  index: -1
+hh_00017
+  rotate: false
+  xy: 324, 746
+  size: 320, 211
+  orig: 325, 285
+  offset: 1, 24
+  index: -1
+hh_00018
+  rotate: false
+  xy: 2, 316
+  size: 318, 203
+  orig: 325, 285
+  offset: 1, 32
+  index: -1
+hh_00019
+  rotate: false
+  xy: 324, 544
+  size: 319, 200
+  orig: 325, 285
+  offset: 1, 35
+  index: -1

@@ -1,0 +1,153 @@
+
+nver.png
+size: 204,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01-hua
+  rotate: true
+  xy: 173, 112
+  size: 28, 30
+  orig: 28, 30
+  offset: 0, 0
+  index: -1
+01-lian
+  rotate: true
+  xy: 1, 8
+  size: 55, 68
+  orig: 56, 68
+  offset: 1, 0
+  index: -1
+01-liuhai
+  rotate: false
+  xy: 108, 35
+  size: 24, 37
+  orig: 24, 37
+  offset: 0, 0
+  index: -1
+01-youbian
+  rotate: true
+  xy: 63, 66
+  size: 20, 32
+  orig: 20, 32
+  offset: 0, 0
+  index: -1
+01-youlihai
+  rotate: true
+  xy: 107, 88
+  size: 23, 63
+  orig: 23, 63
+  offset: 0, 0
+  index: -1
+01-youmei
+  rotate: false
+  xy: 1, 1
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+01-youyan
+  rotate: false
+  xy: 108, 7
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+01-zui
+  rotate: true
+  xy: 191, 4
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+01-zuobian
+  rotate: true
+  xy: 133, 20
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+01-zuofa
+  rotate: true
+  xy: 107, 112
+  size: 28, 65
+  orig: 28, 65
+  offset: 0, 0
+  index: -1
+01-zuoyan
+  rotate: false
+  xy: 121, 8
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+02-doupeng
+  rotate: true
+  xy: 1, 64
+  size: 76, 61
+  orig: 76, 61
+  offset: 0, 0
+  index: -1
+02-doupeng maisui
+  rotate: true
+  xy: 133, 8
+  size: 11, 25
+  orig: 11, 25
+  offset: 0, 0
+  index: -1
+02-youdoupeng
+  rotate: false
+  xy: 170, 21
+  size: 33, 43
+  orig: 33, 43
+  offset: 0, 0
+  index: -1
+02-zuodoupeng1
+  rotate: false
+  xy: 171, 65
+  size: 32, 46
+  orig: 32, 46
+  offset: 0, 0
+  index: -1
+02-zuodoupeng2
+  rotate: false
+  xy: 63, 87
+  size: 43, 53
+  orig: 43, 53
+  offset: 0, 0
+  index: -1
+03-youshou
+  rotate: true
+  xy: 96, 73
+  size: 13, 42
+  orig: 13, 42
+  offset: 0, 0
+  index: -1
+03-zuoshou
+  rotate: false
+  xy: 139, 44
+  size: 30, 43
+  orig: 30, 43
+  offset: 0, 0
+  index: -1
+04-shenti
+  rotate: false
+  xy: 70, 9
+  size: 37, 56
+  orig: 37, 56
+  offset: 0, 0
+  index: -1
+04-youjiao
+  rotate: true
+  xy: 165, 8
+  size: 12, 25
+  orig: 12, 25
+  offset: 0, 0
+  index: -1
+04-zuojiao
+  rotate: true
+  xy: 108, 22
+  size: 12, 24
+  orig: 12, 24
+  offset: 0, 0
+  index: -1

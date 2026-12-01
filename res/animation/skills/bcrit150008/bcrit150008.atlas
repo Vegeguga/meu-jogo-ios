@@ -1,0 +1,13 @@
+
+bcrit150008.png
+size: 52,187
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ci
+  rotate: false
+  xy: 2, 2
+  size: 48, 183
+  orig: 48, 183
+  offset: 0, 0
+  index: -1

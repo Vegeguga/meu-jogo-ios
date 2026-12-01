@@ -1,0 +1,160 @@
+
+blskill160010.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/2/25555
+  rotate: false
+  xy: 132, 251
+  size: 128, 259
+  orig: 128, 260
+  offset: 0, 0
+  index: -1
+images/25
+  rotate: false
+  xy: 2, 250
+  size: 128, 260
+  orig: 128, 260
+  offset: 0, 0
+  index: -1
+images/eff/11/kuy0001
+  rotate: false
+  xy: 627, 86
+  size: 113, 65
+  orig: 200, 160
+  offset: 40, 22
+  index: -1
+images/eff/11/kuy0002
+  rotate: false
+  xy: 255, 94
+  size: 155, 135
+  orig: 200, 160
+  offset: 23, 17
+  index: -1
+images/eff/11/kuy0003
+  rotate: false
+  xy: 446, 235
+  size: 160, 135
+  orig: 200, 160
+  offset: 21, 17
+  index: -1
+images/eff/11/kuy0004
+  rotate: true
+  xy: 2, 66
+  size: 182, 139
+  orig: 200, 160
+  offset: 12, 17
+  index: -1
+images/eff/11/kuy0005
+  rotate: false
+  xy: 262, 231
+  size: 182, 139
+  orig: 200, 160
+  offset: 12, 17
+  index: -1
+images/eff/11/kuy0006
+  rotate: false
+  xy: 644, 372
+  size: 187, 138
+  orig: 200, 160
+  offset: 10, 17
+  index: -1
+images/eff/11/kuy0007
+  rotate: false
+  xy: 833, 372
+  size: 187, 138
+  orig: 200, 160
+  offset: 10, 17
+  index: -1
+images/eff/11/kuy0008
+  rotate: false
+  xy: 262, 372
+  size: 189, 138
+  orig: 200, 160
+  offset: 10, 17
+  index: -1
+images/eff/11/kuy0009
+  rotate: false
+  xy: 453, 372
+  size: 189, 138
+  orig: 200, 160
+  offset: 10, 17
+  index: -1
+images/eff/11/kuy0010
+  rotate: false
+  xy: 608, 260
+  size: 185, 110
+  orig: 200, 160
+  offset: 11, 17
+  index: -1
+images/eff/11/kuy0011
+  rotate: false
+  xy: 795, 260
+  size: 185, 110
+  orig: 200, 160
+  offset: 11, 17
+  index: -1
+images/eff/11/kuy0012
+  rotate: true
+  xy: 143, 116
+  size: 133, 110
+  orig: 200, 160
+  offset: 29, 17
+  index: -1
+images/eff/11/kuy0013
+  rotate: true
+  xy: 412, 96
+  size: 133, 106
+  orig: 200, 160
+  offset: 29, 17
+  index: -1
+images/eff/11/kuy0014
+  rotate: true
+  xy: 520, 120
+  size: 113, 105
+  orig: 200, 160
+  offset: 46, 17
+  index: -1
+images/eff/11/kuy0015
+  rotate: false
+  xy: 627, 153
+  size: 113, 105
+  orig: 200, 160
+  offset: 45, 17
+  index: -1
+images/eff/11/kuy0016
+  rotate: false
+  xy: 742, 157
+  size: 111, 101
+  orig: 200, 160
+  offset: 46, 20
+  index: -1
+images/eff/11/kuy0017
+  rotate: false
+  xy: 855, 157
+  size: 111, 101
+  orig: 200, 160
+  offset: 46, 20
+  index: -1
+images/eff/11/kuy0018
+  rotate: false
+  xy: 244, 2
+  size: 98, 90
+  orig: 200, 160
+  offset: 46, 20
+  index: -1
+images/eff/11/kuy0019
+  rotate: false
+  xy: 143, 25
+  size: 99, 89
+  orig: 200, 160
+  offset: 45, 21
+  index: -1
+images/eff/11/kuy0020
+  rotate: false
+  xy: 344, 4
+  size: 99, 88
+  orig: 200, 160
+  offset: 45, 22
+  index: -1

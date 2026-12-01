@@ -1,0 +1,62 @@
+
+b_blitzball.png
+size: 146,283
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk2tx/010001
+  rotate: false
+  xy: 80, 150
+  size: 65, 62
+  orig: 200, 200
+  offset: 63, 59
+  index: -1
+atk2tx/010002
+  rotate: true
+  xy: 80, 213
+  size: 69, 64
+  orig: 200, 200
+  offset: 60, 57
+  index: -1
+atk2tx/010003
+  rotate: false
+  xy: 1, 50
+  size: 68, 63
+  orig: 200, 200
+  offset: 60, 57
+  index: -1
+atk2tx/010004
+  rotate: false
+  xy: 1, 201
+  size: 78, 81
+  orig: 200, 200
+  offset: 59, 50
+  index: -1
+atk2tx/010005
+  rotate: true
+  xy: 74, 85
+  size: 64, 65
+  orig: 200, 200
+  offset: 65, 57
+  index: -1
+atk2tx/010006
+  rotate: true
+  xy: 1, 114
+  size: 86, 72
+  orig: 200, 200
+  offset: 55, 55
+  index: -1
+atk2tx/010007
+  rotate: false
+  xy: 70, 44
+  size: 40, 40
+  orig: 100, 100
+  offset: 30, 24
+  index: -1
+atk2tx2/01
+  rotate: false
+  xy: 1, 1
+  size: 50, 48
+  orig: 200, 200
+  offset: 73, 65
+  index: -1

@@ -1,0 +1,20 @@
+
+fazhen1.png
+size: 338,168
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dz-fz3
+  rotate: true
+  xy: 170, 1
+  size: 166, 167
+  orig: 168, 169
+  offset: 1, 2
+  index: -1
+mfdz_fz1
+  rotate: false
+  xy: 1, 1
+  size: 168, 166
+  orig: 168, 166
+  offset: 0, 0
+  index: -1

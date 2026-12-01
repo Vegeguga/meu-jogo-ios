@@ -1,0 +1,153 @@
+
+skill110004.png
+size: 697,315
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx/01_00000
+  rotate: true
+  xy: 522, 2
+  size: 107, 86
+  orig: 600, 400
+  offset: 277, 100
+  index: -1
+tx/01_00001
+  rotate: true
+  xy: 554, 204
+  size: 110, 88
+  orig: 600, 400
+  offset: 274, 100
+  index: -1
+tx/01_00002
+  rotate: false
+  xy: 281, 105
+  size: 112, 93
+  orig: 600, 400
+  offset: 271, 100
+  index: -1
+tx/01_00003
+  rotate: false
+  xy: 394, 110
+  size: 113, 90
+  orig: 600, 400
+  offset: 269, 100
+  index: -1
+tx/01_00004
+  rotate: false
+  xy: 295, 15
+  size: 115, 89
+  orig: 600, 400
+  offset: 268, 100
+  index: -1
+tx/01_00005
+  rotate: true
+  xy: 95, 198
+  size: 116, 91
+  orig: 600, 400
+  offset: 267, 100
+  index: -1
+tx/01_00006
+  rotate: true
+  xy: 1, 77
+  size: 118, 92
+  orig: 600, 400
+  offset: 266, 100
+  index: -1
+tx/01_00007
+  rotate: true
+  xy: 187, 201
+  size: 113, 93
+  orig: 600, 400
+  offset: 271, 100
+  index: -1
+tx/01_00008
+  rotate: false
+  xy: 508, 110
+  size: 107, 91
+  orig: 600, 400
+  offset: 277, 100
+  index: -1
+tx/01_00009
+  rotate: false
+  xy: 411, 20
+  size: 110, 89
+  orig: 600, 400
+  offset: 274, 100
+  index: -1
+tx/01_00010
+  rotate: true
+  xy: 465, 202
+  size: 112, 88
+  orig: 600, 400
+  offset: 271, 100
+  index: -1
+tx/01_00011
+  rotate: true
+  xy: 187, 87
+  size: 113, 93
+  orig: 600, 400
+  offset: 269, 100
+  index: -1
+tx/01_00012
+  rotate: true
+  xy: 281, 199
+  size: 115, 91
+  orig: 600, 400
+  offset: 268, 100
+  index: -1
+tx/01_00013
+  rotate: true
+  xy: 94, 79
+  size: 116, 92
+  orig: 600, 400
+  offset: 267, 100
+  index: -1
+tx/01_00014
+  rotate: true
+  xy: 1, 196
+  size: 118, 93
+  orig: 600, 400
+  offset: 266, 100
+  index: -1
+tx/01_00015
+  rotate: true
+  xy: 373, 201
+  size: 113, 91
+  orig: 600, 400
+  offset: 271, 100
+  index: -1
+tx/01_00016
+  rotate: false
+  xy: 187, 1
+  size: 107, 85
+  orig: 600, 400
+  offset: 277, 101
+  index: -1
+tx2/01_00000
+  rotate: true
+  xy: 94, 1
+  size: 77, 81
+  orig: 600, 400
+  offset: 286, 108
+  index: -1
+tx2/01_00001
+  rotate: true
+  xy: 1, 2
+  size: 74, 79
+  orig: 600, 400
+  offset: 288, 109
+  index: -1
+tx2/01_00002
+  rotate: true
+  xy: 616, 118
+  size: 85, 80
+  orig: 600, 400
+  offset: 282, 109
+  index: -1
+tx2/01_00003
+  rotate: false
+  xy: 609, 28
+  size: 81, 81
+  orig: 600, 400
+  offset: 284, 108
+  index: -1

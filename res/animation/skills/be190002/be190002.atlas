@@ -1,0 +1,27 @@
+
+be190002.png
+size: 344,169
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1902-10
+  rotate: false
+  xy: 269, 97
+  size: 74, 71
+  orig: 74, 71
+  offset: 0, 0
+  index: -1
+1902-13
+  rotate: false
+  xy: 269, 56
+  size: 38, 40
+  orig: 38, 40
+  offset: 0, 0
+  index: -1
+1902-cc0001
+  rotate: true
+  xy: 1, 1
+  size: 167, 267
+  orig: 280, 320
+  offset: 61, 0
+  index: -1

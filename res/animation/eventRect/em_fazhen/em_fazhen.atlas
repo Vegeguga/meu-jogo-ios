@@ -1,0 +1,27 @@
+
+em_fazhen.png
+size: 309,209
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L1
+  rotate: false
+  xy: 143, 2
+  size: 164, 97
+  orig: 205, 144
+  offset: 20, 17
+  index: -1
+L2
+  rotate: false
+  xy: 143, 101
+  size: 164, 106
+  orig: 177, 122
+  offset: 9, 16
+  index: -1
+zhen
+  rotate: true
+  xy: 2, 6
+  size: 201, 139
+  orig: 205, 144
+  offset: 1, 2
+  index: -1

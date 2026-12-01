@@ -1,0 +1,62 @@
+
+skill100009_2.png
+size: 483,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xia_00016
+  rotate: true
+  xy: 389, 358
+  size: 171, 73
+  orig: 576, 360
+  offset: 117, 68
+  index: -1
+xia_00017
+  rotate: true
+  xy: 303, 85
+  size: 171, 73
+  orig: 576, 360
+  offset: 117, 68
+  index: -1
+xia_00018
+  rotate: true
+  xy: 378, 77
+  size: 279, 103
+  orig: 576, 360
+  offset: 64, 49
+  index: -1
+xia_00019
+  rotate: false
+  xy: 2, 395
+  size: 385, 134
+  orig: 576, 360
+  offset: 14, 23
+  index: -1
+xia_00020
+  rotate: false
+  xy: 2, 258
+  size: 355, 135
+  orig: 576, 360
+  offset: 41, 18
+  index: -1
+xia_00021
+  rotate: false
+  xy: 2, 19
+  size: 290, 117
+  orig: 576, 360
+  offset: 62, 40
+  index: -1
+xia_00022
+  rotate: false
+  xy: 2, 138
+  size: 299, 118
+  orig: 576, 360
+  offset: 59, 40
+  index: -1
+xia_00023
+  rotate: false
+  xy: 294, 2
+  size: 171, 73
+  orig: 576, 360
+  offset: 117, 68
+  index: -1

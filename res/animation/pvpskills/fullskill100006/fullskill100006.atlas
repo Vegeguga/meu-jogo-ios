@@ -1,0 +1,250 @@
+
+fullskill100006.png
+size: 1005,973
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fullskill_d (21)
+  rotate: false
+  xy: 1, 811
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (24)
+  rotate: false
+  xy: 1, 649
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (27)
+  rotate: false
+  xy: 252, 811
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (30)
+  rotate: false
+  xy: 1, 487
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (33)
+  rotate: false
+  xy: 252, 649
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (36)
+  rotate: false
+  xy: 503, 811
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (39)
+  rotate: false
+  xy: 1, 325
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (42)
+  rotate: false
+  xy: 252, 487
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (45)
+  rotate: false
+  xy: 503, 649
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (48)
+  rotate: false
+  xy: 754, 811
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (51)
+  rotate: false
+  xy: 1, 163
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (54)
+  rotate: false
+  xy: 252, 325
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (57)
+  rotate: false
+  xy: 503, 487
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (60)
+  rotate: false
+  xy: 754, 649
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (63)
+  rotate: false
+  xy: 1, 1
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (66)
+  rotate: false
+  xy: 252, 163
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (69)
+  rotate: false
+  xy: 503, 325
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (72)
+  rotate: false
+  xy: 754, 487
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (75)
+  rotate: false
+  xy: 252, 1
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (76)
+  rotate: false
+  xy: 503, 163
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (78)
+  rotate: false
+  xy: 754, 325
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (80)
+  rotate: false
+  xy: 503, 1
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (82)
+  rotate: false
+  xy: 754, 163
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (84)
+  rotate: false
+  xy: 754, 1
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+
+fullskill1000062.png
+size: 921,390
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fullskill_d (100)
+  rotate: false
+  xy: 1, 8
+  size: 215, 127
+  orig: 259, 161
+  offset: 10, 17
+  index: -1
+fullskill_d (17)
+  rotate: false
+  xy: 217, 12
+  size: 191, 123
+  orig: 259, 161
+  offset: 31, 19
+  index: -1
+fullskill_d (18)
+  rotate: false
+  xy: 409, 1
+  size: 211, 137
+  orig: 259, 161
+  offset: 20, 12
+  index: -1
+fullskill_d (86)
+  rotate: true
+  xy: 307, 139
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (88)
+  rotate: true
+  xy: 469, 139
+  size: 250, 161
+  orig: 259, 161
+  offset: 0, 0
+  index: -1
+fullskill_d (90)
+  rotate: true
+  xy: 1, 136
+  size: 253, 152
+  orig: 259, 161
+  offset: 6, 4
+  index: -1
+fullskill_d (92)
+  rotate: true
+  xy: 154, 136
+  size: 253, 152
+  orig: 259, 161
+  offset: 6, 4
+  index: -1
+fullskill_d (94)
+  rotate: false
+  xy: 631, 237
+  size: 240, 152
+  orig: 259, 161
+  offset: 6, 4
+  index: -1
+fullskill_d (96)
+  rotate: true
+  xy: 631, 4
+  size: 232, 147
+  orig: 259, 161
+  offset: 9, 7
+  index: -1
+fullskill_d (98)
+  rotate: true
+  xy: 779, 9
+  size: 227, 141
+  orig: 259, 161
+  offset: 10, 10
+  index: -1

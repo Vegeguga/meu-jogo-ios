@@ -1,0 +1,173 @@
+
+fullskill140007.png
+size: 1023,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fullskill_00000
+  rotate: false
+  xy: 2, 2
+  size: 24, 18
+  orig: 346, 216
+  offset: 209, 198
+  index: -1
+fullskill_00001
+  rotate: false
+  xy: 810, 22
+  size: 59, 57
+  orig: 346, 216
+  offset: 209, 159
+  index: -1
+fullskill_00002
+  rotate: false
+  xy: 906, 604
+  size: 115, 83
+  orig: 346, 216
+  offset: 174, 122
+  index: -1
+fullskill_00003
+  rotate: false
+  xy: 906, 689
+  size: 111, 139
+  orig: 346, 216
+  offset: 185, 77
+  index: -1
+fullskill_00005
+  rotate: true
+  xy: 906, 830
+  size: 192, 101
+  orig: 346, 216
+  offset: 154, 115
+  index: -1
+fullskill_00007
+  rotate: true
+  xy: 694, 429
+  size: 245, 203
+  orig: 346, 216
+  offset: 45, 2
+  index: -1
+fullskill_00011
+  rotate: false
+  xy: 350, 806
+  size: 341, 216
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00014
+  rotate: false
+  xy: 2, 806
+  size: 346, 216
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00017
+  rotate: false
+  xy: 2, 370
+  size: 341, 216
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00020
+  rotate: false
+  xy: 350, 591
+  size: 341, 213
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00023
+  rotate: false
+  xy: 350, 377
+  size: 342, 212
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00026
+  rotate: true
+  xy: 2, 22
+  size: 346, 211
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00029
+  rotate: false
+  xy: 2, 588
+  size: 346, 216
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00032
+  rotate: true
+  xy: 215, 22
+  size: 346, 187
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00035
+  rotate: true
+  xy: 616, 29
+  size: 346, 192
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00038
+  rotate: true
+  xy: 810, 81
+  size: 346, 197
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00050
+  rotate: true
+  xy: 693, 676
+  size: 346, 211
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00053
+  rotate: true
+  xy: 404, 29
+  size: 346, 210
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+
+fullskill1400072.png
+size: 970,401
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fullskill_00008
+  rotate: false
+  xy: 622, 2
+  size: 298, 201
+  orig: 346, 216
+  offset: 27, 15
+  index: -1
+fullskill_00041
+  rotate: true
+  xy: 419, 53
+  size: 346, 201
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00044
+  rotate: true
+  xy: 212, 53
+  size: 346, 205
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00047
+  rotate: true
+  xy: 2, 53
+  size: 346, 208
+  orig: 346, 216
+  offset: 0, 0
+  index: -1
+fullskill_00056
+  rotate: false
+  xy: 622, 205
+  size: 346, 194
+  orig: 346, 216
+  offset: 0, 0
+  index: -1

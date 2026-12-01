@@ -1,0 +1,15 @@
+<TextureAtlas name="txt_effect_shengxingchenggong" imagePath="texture.png">
+ <SubTexture name="txt_effect_shengxingchenggong_39772" x="459" y="360" width="194" height="107"/>
+ <SubTexture name="txt_effect_shengxingchenggong_8355" x="0" y="180" width="288" height="180"/>
+ <SubTexture name="txt_effect_shengxingchenggong_7574" x="0" y="360" width="253" height="160"/>
+ <SubTexture name="txt_effect_shengxingchenggong_49966" x="0" y="0" width="288" height="180"/>
+ <SubTexture name="txt_effect_shengxingchenggong_156" x="288" y="0" width="288" height="180"/>
+ <SubTexture name="txt_effect_shengxingchenggong_2687" x="576" y="0" width="288" height="180"/>
+ <SubTexture name="txt_effect_shengxingchenggong_30877" x="288" y="180" width="288" height="180"/>
+ <SubTexture name="txt_effect_shengxingchenggong_18780" x="576" y="180" width="288" height="180"/>
+ <SubTexture name="txt_effect_shengxingchenggong_53648" x="252" y="360" width="208" height="180"/>
+ <SubTexture name="txt_effect_shengxingchenggong_48117" x="864" y="0" width="131" height="180"/>
+ <SubTexture name="txt_effect_shengxingchenggong_45241" x="864" y="180" width="43" height="77"/>
+ <SubTexture name="txt_effect_shengxingchenggong_63206" x="906" y="180" width="37" height="34"/>
+ <SubTexture name="txt_effect_shengxingchenggong_87742" x="994" y="0" width="24" height="15"/>
+</TextureAtlas>

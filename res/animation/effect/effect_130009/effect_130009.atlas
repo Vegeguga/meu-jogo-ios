@@ -1,0 +1,69 @@
+
+effect_130009.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/22/lyre0001
+  rotate: false
+  xy: 187, 28
+  size: 192, 213
+  orig: 280, 280
+  offset: 61, 24
+  index: -1
+effect/22/lyre0002
+  rotate: false
+  xy: 573, 42
+  size: 197, 206
+  orig: 280, 280
+  offset: 68, 32
+  index: -1
+effect/22/lyre0003
+  rotate: false
+  xy: 2, 243
+  size: 238, 192
+  orig: 280, 280
+  offset: 32, 38
+  index: -1
+effect/22/lyre0004
+  rotate: true
+  xy: 2, 2
+  size: 239, 183
+  orig: 280, 280
+  offset: 31, 45
+  index: -1
+effect/22/lyre0005
+  rotate: false
+  xy: 708, 261
+  size: 226, 174
+  orig: 280, 280
+  offset: 31, 52
+  index: -1
+effect/22/lyre0006
+  rotate: false
+  xy: 475, 250
+  size: 231, 185
+  orig: 280, 280
+  offset: 26, 32
+  index: -1
+effect/22/lyre0007
+  rotate: false
+  xy: 242, 245
+  size: 231, 190
+  orig: 280, 280
+  offset: 35, 36
+  index: -1
+effect/22/lyre0008
+  rotate: true
+  xy: 381, 36
+  size: 207, 190
+  orig: 280, 280
+  offset: 52, 38
+  index: -1
+effect/22/lyre0009
+  rotate: false
+  xy: 772, 53
+  size: 196, 206
+  orig: 280, 280
+  offset: 56, 38
+  index: -1

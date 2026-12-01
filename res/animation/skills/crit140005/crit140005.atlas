@@ -1,0 +1,83 @@
+
+crit140005.png
+size: 593,129
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+crit/c_00007
+  rotate: true
+  xy: 402, 11
+  size: 116, 66
+  orig: 307, 205
+  offset: 22, 65
+  index: -1
+crit/c_00009
+  rotate: false
+  xy: 470, 2
+  size: 121, 57
+  orig: 307, 205
+  offset: 18, 69
+  index: -1
+crit/c_00011
+  rotate: false
+  xy: 470, 61
+  size: 113, 66
+  orig: 307, 205
+  offset: 23, 65
+  index: -1
+crit/c_00013
+  rotate: false
+  xy: 470, 61
+  size: 113, 66
+  orig: 307, 205
+  offset: 23, 65
+  index: -1
+crit/c_00015
+  rotate: true
+  xy: 337, 5
+  size: 122, 63
+  orig: 307, 205
+  offset: 17, 66
+  index: -1
+crit/c_00017
+  rotate: true
+  xy: 270, 8
+  size: 119, 65
+  orig: 307, 205
+  offset: 19, 66
+  index: -1
+crit/c_00019
+  rotate: true
+  xy: 2, 8
+  size: 119, 66
+  orig: 307, 205
+  offset: 19, 65
+  index: -1
+crit/c_00021
+  rotate: true
+  xy: 138, 5
+  size: 122, 64
+  orig: 307, 205
+  offset: 17, 66
+  index: -1
+crit/c_00023
+  rotate: true
+  xy: 138, 5
+  size: 122, 64
+  orig: 307, 205
+  offset: 17, 66
+  index: -1
+crit/c_00025
+  rotate: true
+  xy: 70, 8
+  size: 119, 66
+  orig: 307, 205
+  offset: 19, 65
+  index: -1
+crit/c_00027
+  rotate: true
+  xy: 204, 5
+  size: 122, 64
+  orig: 307, 205
+  offset: 17, 66
+  index: -1

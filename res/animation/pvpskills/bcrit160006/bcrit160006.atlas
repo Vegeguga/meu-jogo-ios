@@ -1,0 +1,41 @@
+
+bcrit160006.png
+size: 395,105
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+c1/s_01(1)
+  rotate: false
+  xy: 251, 8
+  size: 64, 95
+  orig: 154, 154
+  offset: 46, 39
+  index: -1
+c1/s_01(2)
+  rotate: false
+  xy: 110, 2
+  size: 68, 101
+  orig: 154, 154
+  offset: 43, 39
+  index: -1
+c1/s_01(3)
+  rotate: true
+  xy: 2, 34
+  size: 69, 106
+  orig: 154, 154
+  offset: 40, 40
+  index: -1
+c1/s_01(4)
+  rotate: false
+  xy: 180, 9
+  size: 69, 94
+  orig: 154, 154
+  offset: 41, 49
+  index: -1
+c1/s_01(5)
+  rotate: true
+  xy: 317, 35
+  size: 68, 76
+  orig: 154, 154
+  offset: 42, 50
+  index: -1

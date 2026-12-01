@@ -1,0 +1,13 @@
+
+s180006.png
+size: 61,41
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eye
+  rotate: false
+  xy: 2, 2
+  size: 57, 37
+  orig: 64, 48
+  offset: 5, 7
+  index: -1

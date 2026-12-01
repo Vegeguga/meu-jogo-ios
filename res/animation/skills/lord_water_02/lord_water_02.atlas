@@ -1,0 +1,27 @@
+
+lord_water_02.png
+size: 370,206
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1903fsk21
+  rotate: true
+  xy: 193, 2
+  size: 63, 61
+  orig: 64, 64
+  offset: 1, 2
+  index: -1
+a1191
+  rotate: true
+  xy: 193, 67
+  size: 137, 175
+  orig: 137, 175
+  offset: 0, 0
+  index: -1
+a1222
+  rotate: false
+  xy: 2, 15
+  size: 189, 189
+  orig: 189, 189
+  offset: 0, 0
+  index: -1

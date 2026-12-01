@@ -1,0 +1,370 @@
+
+pvpskill140099.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/123
+  rotate: false
+  xy: 376, 118
+  size: 70, 70
+  orig: 102, 102
+  offset: 16, 16
+  index: -1
+effect/fantaishouji/11/htyj0001
+  rotate: false
+  xy: 404, 322
+  size: 137, 152
+  orig: 160, 160
+  offset: 13, 8
+  index: -1
+effect/fantaishouji/11/htyj0002
+  rotate: true
+  xy: 402, 190
+  size: 130, 151
+  orig: 160, 160
+  offset: 16, 6
+  index: -1
+effect/fantaishouji/11/htyj0003
+  rotate: true
+  xy: 542, 541
+  size: 126, 147
+  orig: 160, 160
+  offset: 15, 4
+  index: -1
+effect/fantaishouji/11/htyj0004
+  rotate: true
+  xy: 840, 518
+  size: 95, 109
+  orig: 160, 160
+  offset: 30, 21
+  index: -1
+effect/fantaishouji/11/htyj0005
+  rotate: true
+  xy: 448, 124
+  size: 64, 72
+  orig: 160, 160
+  offset: 45, 38
+  index: -1
+effect/fantaishouji/11/htyj0006
+  rotate: false
+  xy: 593, 130
+  size: 55, 60
+  orig: 160, 160
+  offset: 49, 42
+  index: -1
+effect/fantaishouji/12/ghrtj0001
+  rotate: true
+  xy: 214, 327
+  size: 127, 188
+  orig: 220, 220
+  offset: 17, 24
+  index: -1
+effect/fantaishouji/12/ghrtj0002
+  rotate: true
+  xy: 212, 198
+  size: 127, 188
+  orig: 220, 220
+  offset: 17, 24
+  index: -1
+effect/fantaishouji/12/ghrtj0003
+  rotate: false
+  xy: 413, 625
+  size: 127, 188
+  orig: 220, 220
+  offset: 17, 24
+  index: -1
+effect/fantaishouji/12/ghrtj0004
+  rotate: false
+  xy: 555, 192
+  size: 90, 128
+  orig: 220, 220
+  offset: 61, 45
+  index: -1
+effect/fantaishouji/12/ghrtj0005
+  rotate: false
+  xy: 214, 456
+  size: 167, 167
+  orig: 220, 220
+  offset: 27, 27
+  index: -1
+effect/fantaishouji/12/ghrtj0006
+  rotate: false
+  xy: 2, 587
+  size: 210, 210
+  orig: 220, 220
+  offset: 8, 5
+  index: -1
+effect/fantaishouji/12/ghrtj0007
+  rotate: false
+  xy: 2, 799
+  size: 217, 220
+  orig: 220, 220
+  offset: 3, 0
+  index: -1
+effect/fantaishouji/12/ghrtj0008
+  rotate: false
+  xy: 684, 682
+  size: 147, 147
+  orig: 220, 220
+  offset: 28, 46
+  index: -1
+effect/fantaishouji/12/ghrtj0009
+  rotate: false
+  xy: 691, 533
+  size: 147, 147
+  orig: 220, 220
+  offset: 28, 46
+  index: -1
+effect/fantaishouji/12/ghrtj0010
+  rotate: false
+  xy: 383, 476
+  size: 148, 147
+  orig: 220, 220
+  offset: 28, 46
+  index: -1
+effect/fantaishouji/12/ghrtj0011
+  rotate: true
+  xy: 686, 414
+  size: 117, 128
+  orig: 220, 220
+  offset: 37, 53
+  index: -1
+effect/fantaishouji/12/ghrtj0012
+  rotate: true
+  xy: 845, 733
+  size: 117, 128
+  orig: 220, 220
+  offset: 37, 53
+  index: -1
+effect/fantaishouji/12/ghrtj0013
+  rotate: false
+  xy: 840, 615
+  size: 98, 116
+  orig: 220, 220
+  offset: 53, 57
+  index: -1
+effect/fantaishouji/12/ghrtj0014
+  rotate: true
+  xy: 816, 418
+  size: 98, 116
+  orig: 220, 220
+  offset: 53, 57
+  index: -1
+effect/fantaishouji/12/ghrtj0015
+  rotate: false
+  xy: 280, 97
+  size: 94, 99
+  orig: 220, 220
+  offset: 55, 40
+  index: -1
+effect/fantaishouji/12/ghrtj0016
+  rotate: false
+  xy: 647, 211
+  size: 96, 101
+  orig: 220, 220
+  offset: 55, 40
+  index: -1
+effect/fantaishouji/12/ghrtj0017
+  rotate: false
+  xy: 745, 211
+  size: 96, 101
+  orig: 220, 220
+  offset: 55, 40
+  index: -1
+effect/fantaishouji/12/ghrtj0018
+  rotate: false
+  xy: 940, 635
+  size: 74, 96
+  orig: 220, 220
+  offset: 77, 45
+  index: -1
+effect/fantaishouji/12/ghrtj0019
+  rotate: false
+  xy: 951, 538
+  size: 55, 95
+  orig: 220, 220
+  offset: 89, 45
+  index: -1
+effect/fantaishouji/13/xbr0001
+  rotate: true
+  xy: 542, 669
+  size: 150, 140
+  orig: 220, 220
+  offset: 32, 39
+  index: -1
+effect/fantaishouji/13/xbr0003
+  rotate: true
+  xy: 542, 669
+  size: 150, 140
+  orig: 220, 220
+  offset: 32, 39
+  index: -1
+effect/fantaishouji/13/xbr0002
+  rotate: true
+  xy: 542, 669
+  size: 150, 140
+  orig: 220, 220
+  offset: 32, 39
+  index: -1
+effect/fantaishouji/13/xbr0004
+  rotate: false
+  xy: 2, 2
+  size: 188, 180
+  orig: 220, 220
+  offset: 13, 27
+  index: -1
+effect/fantaishouji/13/xbr0005
+  rotate: false
+  xy: 2, 2
+  size: 188, 180
+  orig: 220, 220
+  offset: 13, 27
+  index: -1
+effect/fantaishouji/13/xbr0006
+  rotate: false
+  xy: 2, 384
+  size: 210, 201
+  orig: 220, 220
+  offset: 10, 14
+  index: -1
+effect/fantaishouji/13/xbr0007
+  rotate: false
+  xy: 2, 384
+  size: 210, 201
+  orig: 220, 220
+  offset: 10, 14
+  index: -1
+effect/fantaishouji/13/xbr0008
+  rotate: false
+  xy: 645, 831
+  size: 198, 188
+  orig: 220, 220
+  offset: 9, 24
+  index: -1
+effect/fantaishouji/13/xbr0009
+  rotate: false
+  xy: 645, 831
+  size: 198, 188
+  orig: 220, 220
+  offset: 9, 24
+  index: -1
+effect/fantaishouji/13/xbr0010
+  rotate: true
+  xy: 221, 625
+  size: 188, 190
+  orig: 220, 220
+  offset: 12, 22
+  index: -1
+effect/fantaishouji/13/xbr0011
+  rotate: true
+  xy: 221, 625
+  size: 188, 190
+  orig: 220, 220
+  offset: 12, 22
+  index: -1
+effect/fantaishouji/13/xbr0012
+  rotate: false
+  xy: 2, 184
+  size: 208, 198
+  orig: 220, 220
+  offset: 10, 12
+  index: -1
+effect/fantaishouji/13/xbr0013
+  rotate: false
+  xy: 2, 184
+  size: 208, 198
+  orig: 220, 220
+  offset: 10, 12
+  index: -1
+effect/fantaishouji/13/xbr0014
+  rotate: false
+  xy: 221, 815
+  size: 210, 204
+  orig: 220, 220
+  offset: 10, 6
+  index: -1
+effect/fantaishouji/13/xbr0015
+  rotate: false
+  xy: 221, 815
+  size: 210, 204
+  orig: 220, 220
+  offset: 10, 6
+  index: -1
+effect/fantaishouji/13/xbr0016
+  rotate: false
+  xy: 433, 821
+  size: 210, 198
+  orig: 220, 220
+  offset: 10, 0
+  index: -1
+effect/fantaishouji/13/xbr0017
+  rotate: false
+  xy: 433, 821
+  size: 210, 198
+  orig: 220, 220
+  offset: 10, 0
+  index: -1
+effect/fantaishouji/13/xbr0018
+  rotate: false
+  xy: 845, 852
+  size: 176, 167
+  orig: 220, 220
+  offset: 10, 22
+  index: -1
+effect/fantaishouji/13/xbr0019
+  rotate: false
+  xy: 845, 852
+  size: 176, 167
+  orig: 220, 220
+  offset: 10, 22
+  index: -1
+effect/fantaishouji/14/jyt0001
+  rotate: false
+  xy: 543, 405
+  size: 141, 134
+  orig: 160, 160
+  offset: 10, 13
+  index: -1
+effect/fantaishouji/14/jyt0002
+  rotate: false
+  xy: 192, 80
+  size: 86, 102
+  orig: 160, 160
+  offset: 36, 25
+  index: -1
+effect/fantaishouji/14/jyt0003
+  rotate: true
+  xy: 694, 314
+  size: 98, 114
+  orig: 160, 160
+  offset: 31, 29
+  index: -1
+effect/fantaishouji/14/jyt0004
+  rotate: false
+  xy: 522, 123
+  size: 69, 65
+  orig: 160, 160
+  offset: 59, 51
+  index: -1
+effect/fantaishouji/14/jyt0005
+  rotate: true
+  xy: 623, 327
+  size: 76, 69
+  orig: 160, 160
+  offset: 45, 28
+  index: -1
+effect/fantaishouji/14/jyt0006
+  rotate: true
+  xy: 543, 322
+  size: 81, 78
+  orig: 160, 160
+  offset: 38, 30
+  index: -1
+effect/fantaishouji/14/jyt0007
+  rotate: false
+  xy: 192, 2
+  size: 74, 76
+  orig: 160, 160
+  offset: 43, 32
+  index: -1

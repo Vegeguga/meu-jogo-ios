@@ -1,0 +1,34 @@
+
+jzshengxing.png
+size: 757,757
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mfdz_fz
+  rotate: false
+  xy: 1, 277
+  size: 485, 479
+  orig: 485, 479
+  offset: 0, 0
+  index: -1
+mfdz_fz1
+  rotate: false
+  xy: 1, 1
+  size: 278, 275
+  orig: 300, 300
+  offset: 11, 15
+  index: -1
+mfdz_fz2
+  rotate: false
+  xy: 487, 560
+  size: 176, 196
+  orig: 200, 200
+  offset: 12, 1
+  index: -1
+mfdz_fz3
+  rotate: false
+  xy: 280, 246
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1

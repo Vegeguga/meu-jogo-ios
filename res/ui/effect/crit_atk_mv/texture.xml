@@ -1,0 +1,9 @@
+<TextureAtlas name="crit_atk_mv" imagePath="texture.png">
+ <SubTexture name="1" x="316" y="197" width="156" height="195"/>
+ <SubTexture name="2" x="316" y="0" width="156" height="195"/>
+ <SubTexture name="3" x="0" y="394" width="156" height="195"/>
+ <SubTexture name="4" x="0" y="0" width="156" height="195"/>
+ <SubTexture name="5" x="158" y="0" width="156" height="195"/>
+ <SubTexture name="6" x="0" y="197" width="156" height="195"/>
+ <SubTexture name="7" x="158" y="197" width="156" height="195"/>
+</TextureAtlas>

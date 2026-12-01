@@ -1,0 +1,91 @@
+<dragonBones name="act_wupin_03" frameRate="30" version="2.3">
+ <armature name="act_wupin_03">
+  <bone name="1">
+   <transform x="0.44" y="0.4" skX="0" skY="0" scX="1.6" scY="1.6"/>
+  </bone>
+  <skin name="default">
+   <slot name="1" parent="1" z="0" blendMode="add">
+    <display name="act_wupin_03_22601" type="armature">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="179" scale="1" loop="0" autoTween="1" tweenEasing="NaN">
+   <timeline name="1" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" tweenRotate="2" duration="178">
+     <transform x="0.44" y="0.4" skX="0" skY="0" scX="1.6" scY="1.6" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" tweenRotate="2" duration="1">
+     <transform x="0.44" y="0.4" skX="0" skY="0" scX="1.6" scY="1.6" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="act_wupin_03_22601">
+  <bone name="3">
+   <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="3" parent="3" z="0" blendMode="add">
+    <display name="act_wupin_03_46482" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="act_wupin_03_32893" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="act_wupin_03_38865" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="act_wupin_03_44032" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="act_wupin_03_9923" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="act_wupin_03_52823" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="act_wupin_03_64373" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="act_wupin_03_36722" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="act_wupin_03_57521" type="image">
+     <transform x="-62.4" y="-62.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="13" scale="2.31" loop="0" autoTween="1" tweenEasing="NaN">
+   <timeline name="3" scale="1" offset="0">
+    <frame z="0" duration="1">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="1">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="1">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="1">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="1">
+     <transform x="-1" y="-0.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

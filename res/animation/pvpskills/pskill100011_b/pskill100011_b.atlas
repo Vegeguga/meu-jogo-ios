@@ -1,0 +1,139 @@
+
+pskill100011_b.png
+size: 841,491
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+taiji_00000
+  rotate: false
+  xy: 193, 2
+  size: 108, 108
+  orig: 1152, 720
+  offset: 198, 179
+  index: -1
+taiji_00001
+  rotate: true
+  xy: 191, 301
+  size: 188, 186
+  orig: 1152, 720
+  offset: 156, 136
+  index: -1
+taiji_00002
+  rotate: true
+  xy: 2, 101
+  size: 192, 188
+  orig: 1152, 720
+  offset: 152, 132
+  index: -1
+taiji_00003
+  rotate: true
+  xy: 2, 295
+  size: 194, 187
+  orig: 1152, 720
+  offset: 154, 134
+  index: -1
+taiji_00004
+  rotate: true
+  xy: 192, 112
+  size: 187, 184
+  orig: 1152, 720
+  offset: 159, 138
+  index: -1
+taiji_00005
+  rotate: false
+  xy: 378, 120
+  size: 175, 179
+  orig: 1152, 720
+  offset: 164, 140
+  index: -1
+taiji_00006
+  rotate: false
+  xy: 379, 314
+  size: 159, 175
+  orig: 1152, 720
+  offset: 170, 144
+  index: -1
+taiji_00007
+  rotate: false
+  xy: 540, 325
+  size: 151, 164
+  orig: 1152, 720
+  offset: 177, 149
+  index: -1
+taiji_00008
+  rotate: false
+  xy: 555, 173
+  size: 150, 150
+  orig: 1152, 720
+  offset: 179, 155
+  index: -1
+taiji_00009
+  rotate: false
+  xy: 693, 348
+  size: 146, 141
+  orig: 1152, 720
+  offset: 180, 160
+  index: -1
+taiji_00010
+  rotate: true
+  xy: 615, 34
+  size: 137, 134
+  orig: 1152, 720
+  offset: 184, 165
+  index: -1
+taiji_00011
+  rotate: false
+  xy: 707, 221
+  size: 125, 125
+  orig: 1152, 720
+  offset: 191, 171
+  index: -1
+taiji_00012
+  rotate: false
+  xy: 407, 2
+  size: 113, 116
+  orig: 1152, 720
+  offset: 195, 175
+  index: -1
+taiji_00013
+  rotate: true
+  xy: 303, 5
+  size: 105, 102
+  orig: 1152, 720
+  offset: 198, 180
+  index: -1
+taiji_00014
+  rotate: false
+  xy: 2, 5
+  size: 94, 94
+  orig: 1152, 720
+  offset: 205, 186
+  index: -1
+taiji_00015
+  rotate: false
+  xy: 98, 6
+  size: 93, 93
+  orig: 1152, 720
+  offset: 205, 187
+  index: -1
+taiji_00016
+  rotate: false
+  xy: 522, 27
+  size: 91, 91
+  orig: 1152, 720
+  offset: 206, 188
+  index: -1
+taiji_00017
+  rotate: false
+  xy: 751, 133
+  size: 86, 86
+  orig: 1152, 720
+  offset: 209, 190
+  index: -1
+taiji_00018
+  rotate: false
+  xy: 751, 49
+  size: 82, 82
+  orig: 1152, 720
+  offset: 211, 192
+  index: -1

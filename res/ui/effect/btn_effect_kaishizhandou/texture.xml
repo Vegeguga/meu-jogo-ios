@@ -1,0 +1,12 @@
+<TextureAtlas name="btn_effect_kaishizhandou" imagePath="texture.png">
+ <SubTexture name="btn_effect_kaishizhandou_97775" x="202" y="0" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_28438" x="202" y="202" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_5265" x="404" y="202" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_10082" x="606" y="0" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_9811" x="0" y="0" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_39153" x="808" y="0" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_17541" x="404" y="0" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_47209" x="0" y="202" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_35349" x="808" y="202" width="200" height="200"/>
+ <SubTexture name="btn_effect_kaishizhandou_62634" x="606" y="202" width="200" height="200"/>
+</TextureAtlas>

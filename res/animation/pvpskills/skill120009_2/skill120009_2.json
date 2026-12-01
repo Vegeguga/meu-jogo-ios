@@ -1,0 +1,41 @@
+{
+"skeleton": { "hash": "/RgEoJnUzoIXi7D6kyahwCZOMYE", "spine": "2.1.27", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root", "x": 6.68, "y": 125.77 },
+	{ "name": "t", "parent": "root", "y": -57.34, "scaleX": 0.5, "scaleY": 0.5 }
+],
+"slots": [
+	{ "name": "hh_00011", "bone": "t", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"hh_00011": {
+			"hh_00011": { "width": 451, "height": 396 }
+		}
+	}
+},
+"animations": {
+	"mv": {
+		"slots": {
+			"hh_00011": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			}
+		},
+		"bones": {
+			"t": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

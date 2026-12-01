@@ -1,0 +1,5 @@
+<TextureAtlas name="xinshoujieshao10" imagePath="texture.png">
+ <SubTexture name="tu" x="0" y="0" width="831" height="446"/>
+ <SubTexture name="yingxiong" x="0" y="448" width="348" height="305"/>
+ <SubTexture name="biaoti" x="350" y="448" width="519" height="100"/>
+</TextureAtlas>

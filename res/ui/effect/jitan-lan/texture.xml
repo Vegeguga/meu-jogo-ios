@@ -1,0 +1,15 @@
+<TextureAtlas name="jitan-lan" imagePath="texture.png">
+ <SubTexture name="元件 2" x="696" y="142" width="175" height="142"/>
+ <SubTexture name="元件 3" x="348" y="0" width="175" height="142"/>
+ <SubTexture name="元件 4" x="0" y="284" width="175" height="142"/>
+ <SubTexture name="元件 5" x="174" y="0" width="175" height="142"/>
+ <SubTexture name="元件 6" x="696" y="0" width="175" height="142"/>
+ <SubTexture name="元件 7" x="348" y="142" width="175" height="142"/>
+ <SubTexture name="元件 8" x="0" y="142" width="175" height="142"/>
+ <SubTexture name="元件 9" x="174" y="284" width="175" height="142"/>
+ <SubTexture name="元件 10" x="522" y="142" width="175" height="142"/>
+ <SubTexture name="元件 11" x="174" y="142" width="175" height="142"/>
+ <SubTexture name="元件 12" x="0" y="0" width="175" height="142"/>
+ <SubTexture name="元件 13" x="348" y="284" width="175" height="142"/>
+ <SubTexture name="元件 14" x="522" y="0" width="175" height="142"/>
+</TextureAtlas>

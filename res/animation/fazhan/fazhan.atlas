@@ -1,0 +1,111 @@
+
+fazhan.png
+size: 479,305
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1191
+  rotate: false
+  xy: 2, 150
+  size: 126, 153
+  orig: 126, 153
+  offset: 0, 0
+  index: -1
+fullskill/fa/_0002_fazhen_00024
+  rotate: false
+  xy: 363, 234
+  size: 114, 69
+  orig: 119, 74
+  offset: 3, 3
+  index: -1
+fullskill/fa/_0006_fazhen_00020
+  rotate: false
+  xy: 2, 77
+  size: 116, 71
+  orig: 119, 74
+  offset: 2, 2
+  index: -1
+fullskill/fa/_0010_fazhen_00016
+  rotate: false
+  xy: 363, 165
+  size: 110, 67
+  orig: 119, 74
+  offset: 5, 4
+  index: -1
+fullskill/fa/_0014_fazhen_00012
+  rotate: false
+  xy: 360, 20
+  size: 107, 71
+  orig: 119, 74
+  offset: 6, 3
+  index: -1
+fullskill/fa/_0018_fazhen_00008
+  rotate: false
+  xy: 130, 159
+  size: 114, 71
+  orig: 119, 74
+  offset: 3, 3
+  index: -1
+fullskill/fa/_0022_fazhen_00004
+  rotate: false
+  xy: 361, 93
+  size: 110, 70
+  orig: 119, 74
+  offset: 5, 3
+  index: -1
+fullskill/fa/_0026_fazhen_00000
+  rotate: false
+  xy: 130, 92
+  size: 115, 65
+  orig: 119, 74
+  offset: 1, 5
+  index: -1
+fullskill/fa/_0030_fazhen_00052
+  rotate: false
+  xy: 246, 161
+  size: 113, 69
+  orig: 119, 74
+  offset: 3, 3
+  index: -1
+fullskill/fa/_0034_fazhen_00048
+  rotate: false
+  xy: 130, 232
+  size: 115, 71
+  orig: 119, 74
+  offset: 1, 2
+  index: -1
+fullskill/fa/_0038_fazhen_00044
+  rotate: false
+  xy: 247, 91
+  size: 111, 68
+  orig: 119, 74
+  offset: 4, 3
+  index: -1
+fullskill/fa/_0042_fazhen_00040
+  rotate: false
+  xy: 2, 2
+  size: 106, 73
+  orig: 119, 74
+  offset: 7, 0
+  index: -1
+fullskill/fa/_0046_fazhen_00036
+  rotate: false
+  xy: 247, 232
+  size: 114, 71
+  orig: 119, 74
+  offset: 2, 2
+  index: -1
+fullskill/fa/_0050_fazhen_00032
+  rotate: false
+  xy: 235, 18
+  size: 111, 71
+  orig: 119, 74
+  offset: 4, 1
+  index: -1
+fullskill/fa/_0054_fazhen_00028
+  rotate: false
+  xy: 120, 24
+  size: 113, 66
+  orig: 119, 74
+  offset: 4, 4
+  index: -1

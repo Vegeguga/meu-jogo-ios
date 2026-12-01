@@ -1,0 +1,69 @@
+
+hit101009.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/eff5_00011
+  rotate: false
+  xy: 2, 210
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+eff/eff5_00012
+  rotate: false
+  xy: 2, 2
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+eff/eff5_00013
+  rotate: false
+  xy: 204, 210
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+eff/eff5_00014
+  rotate: false
+  xy: 204, 2
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+eff/eff5_00015
+  rotate: false
+  xy: 406, 210
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+eff/eff5_00016
+  rotate: false
+  xy: 406, 2
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+eff/eff5_00017
+  rotate: false
+  xy: 608, 210
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+eff/eff5_00018
+  rotate: false
+  xy: 608, 2
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1
+eff/eff5_00019
+  rotate: false
+  xy: 810, 210
+  size: 200, 206
+  orig: 200, 206
+  offset: 0, 0
+  index: -1

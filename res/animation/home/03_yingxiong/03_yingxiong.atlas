@@ -1,0 +1,48 @@
+
+03_yingxiong.png
+size: 729,463
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dl_juese01
+  rotate: true
+  xy: 530, 245
+  size: 216, 197
+  orig: 216, 197
+  offset: 0, 0
+  index: -1
+dl_juese02
+  rotate: true
+  xy: 2, 195
+  size: 266, 290
+  orig: 266, 290
+  offset: 0, 0
+  index: -1
+dl_juese03
+  rotate: false
+  xy: 294, 9
+  size: 266, 209
+  orig: 266, 209
+  offset: 0, 0
+  index: -1
+dl_juese04
+  rotate: true
+  xy: 562, 40
+  size: 203, 161
+  orig: 203, 171
+  offset: 0, 0
+  index: -1
+dl_juese05
+  rotate: true
+  xy: 294, 220
+  size: 241, 234
+  orig: 241, 234
+  offset: 0, 0
+  index: -1
+dl_juese06
+  rotate: false
+  xy: 2, 2
+  size: 268, 191
+  orig: 268, 191
+  offset: 0, 0
+  index: -1

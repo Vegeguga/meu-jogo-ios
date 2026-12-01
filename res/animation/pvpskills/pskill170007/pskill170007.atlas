@@ -1,0 +1,83 @@
+
+pskill170007.png
+size: 644,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 10
+  size: 62, 81
+  orig: 179, 175
+  offset: 110, 73
+  index: -1
+10
+  rotate: true
+  xy: 393, 9
+  size: 105, 97
+  orig: 179, 175
+  offset: 31, 17
+  index: -1
+11
+  rotate: false
+  xy: 66, 21
+  size: 56, 70
+  orig: 179, 175
+  offset: 80, 24
+  index: -1
+2
+  rotate: true
+  xy: 512, 9
+  size: 121, 117
+  orig: 179, 175
+  offset: 31, 17
+  index: -1
+3
+  rotate: false
+  xy: 2, 93
+  size: 138, 153
+  orig: 179, 175
+  offset: 15, 17
+  index: -1
+4
+  rotate: false
+  xy: 142, 115
+  size: 122, 131
+  orig: 179, 175
+  offset: 31, 16
+  index: -1
+5
+  rotate: false
+  xy: 266, 116
+  size: 122, 130
+  orig: 179, 175
+  offset: 31, 17
+  index: -1
+6
+  rotate: false
+  xy: 390, 116
+  size: 120, 130
+  orig: 179, 175
+  offset: 31, 17
+  index: -1
+7
+  rotate: true
+  xy: 512, 132
+  size: 114, 130
+  orig: 179, 175
+  offset: 31, 17
+  index: -1
+8
+  rotate: true
+  xy: 142, 2
+  size: 111, 128
+  orig: 179, 175
+  offset: 31, 17
+  index: -1
+9
+  rotate: true
+  xy: 272, 7
+  size: 107, 119
+  orig: 179, 175
+  offset: 31, 17
+  index: -1

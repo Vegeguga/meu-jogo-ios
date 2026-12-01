@@ -1,0 +1,242 @@
+
+fullskill130006.png
+size: 1022,1010
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 985, 986
+  size: 24, 22
+  orig: 24, 22
+  offset: 0, 0
+  index: -1
+bao/shouji 00015
+  rotate: true
+  xy: 450, 32
+  size: 496, 405
+  orig: 768, 512
+  offset: 138, 46
+  index: -1
+bao/shouji 00016
+  rotate: true
+  xy: 2, 2
+  size: 526, 446
+  orig: 768, 512
+  offset: 125, 32
+  index: -1
+bao/shouji 00017
+  rotate: false
+  xy: 2, 530
+  size: 553, 478
+  orig: 768, 512
+  offset: 102, 21
+  index: -1
+bao/shouji 00018
+  rotate: false
+  xy: 557, 601
+  size: 426, 407
+  orig: 768, 512
+  offset: 157, 48
+  index: -1
+beijing/hecheng 00021
+  rotate: true
+  xy: 857, 126
+  size: 230, 154
+  orig: 230, 154
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00004
+  rotate: true
+  xy: 857, 358
+  size: 241, 163
+  orig: 307, 205
+  offset: 0, 42
+  index: -1
+
+fullskill1300062.png
+size: 1024,982
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao/shouji 00014
+  rotate: false
+  xy: 2, 595
+  size: 478, 385
+  orig: 768, 512
+  offset: 146, 48
+  index: -1
+bao/shouji 00019
+  rotate: false
+  xy: 482, 626
+  size: 384, 354
+  orig: 768, 512
+  offset: 155, 45
+  index: -1
+beijing/hecheng 00025
+  rotate: true
+  xy: 868, 750
+  size: 230, 154
+  orig: 230, 154
+  offset: 0, 0
+  index: -1
+beijing/hecheng 00027
+  rotate: true
+  xy: 868, 518
+  size: 230, 154
+  orig: 230, 154
+  offset: 0, 0
+  index: -1
+beijing/hecheng 00029
+  rotate: true
+  xy: 311, 363
+  size: 230, 154
+  orig: 230, 154
+  offset: 0, 0
+  index: -1
+beijing/hecheng 00031
+  rotate: false
+  xy: 2, 232
+  size: 230, 154
+  orig: 230, 154
+  offset: 0, 0
+  index: -1
+beijing/hecheng 00035
+  rotate: true
+  xy: 311, 131
+  size: 230, 154
+  orig: 230, 154
+  offset: 0, 0
+  index: -1
+beijing/hecheng 00037
+  rotate: false
+  xy: 776, 53
+  size: 230, 154
+  orig: 230, 154
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00005
+  rotate: false
+  xy: 482, 419
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00006
+  rotate: true
+  xy: 791, 209
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00007
+  rotate: false
+  xy: 2, 2
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00008
+  rotate: false
+  xy: 2, 388
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00009
+  rotate: false
+  xy: 467, 212
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00010
+  rotate: false
+  xy: 467, 5
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+
+fullskill1300063.png
+size: 852,830
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijing/hecheng 00039
+  rotate: false
+  xy: 620, 56
+  size: 230, 154
+  orig: 230, 154
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00011
+  rotate: false
+  xy: 2, 623
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00012
+  rotate: false
+  xy: 2, 416
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00013
+  rotate: false
+  xy: 311, 623
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00014
+  rotate: false
+  xy: 2, 209
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00015
+  rotate: false
+  xy: 311, 416
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00016
+  rotate: true
+  xy: 620, 521
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00017
+  rotate: false
+  xy: 2, 2
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00018
+  rotate: false
+  xy: 311, 209
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00019
+  rotate: true
+  xy: 620, 212
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1
+daoguang/daoguang 00020
+  rotate: false
+  xy: 311, 2
+  size: 307, 205
+  orig: 307, 205
+  offset: 0, 0
+  index: -1

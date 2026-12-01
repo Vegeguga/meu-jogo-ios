@@ -1,0 +1,22 @@
+<skeleton name="debuff" frameRate="24" version="2.1">
+  <armatures>
+    <armature name="debuff">
+      <b name="图层 1" x="0" y="-70" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0">
+        <d name="debuff_78911" pX="17.2" pY="17.4"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="debuff">
+      <mov name="mv" dr="25" to="0" drTW="25" lp="1" twE="NaN">
+        <b name="图层 1" sc="1" dl="0">
+          <f x="0" y="-70" cocos2d_x="0" cocos2d_y="-70" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="0" twE="0" dr="24"/>
+          <f x="-0.5" y="-70" cocos2d_x="-1" cocos2d_y="-71" kX="0" kY="0" cX="1" cY="1" pX="0.5" pY="1" z="0" dI="0" dr="1" twR="1"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="debuff" width="64" height="64">
+    <SubTexture name="debuff_78911" width="36" height="37" cocos2d_pX="17.2" cocos2d_pY="17.4" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

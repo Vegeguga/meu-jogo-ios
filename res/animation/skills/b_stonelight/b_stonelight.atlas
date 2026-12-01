@@ -1,0 +1,41 @@
+
+b_stonelight.png
+size: 876,127
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skil_00025
+  rotate: false
+  xy: 285, 65
+  size: 232, 60
+  orig: 400, 80
+  offset: 166, 10
+  index: -1
+skil_00026
+  rotate: false
+  xy: 519, 65
+  size: 355, 60
+  orig: 400, 80
+  offset: 29, 10
+  index: -1
+skil_00027
+  rotate: false
+  xy: 363, 2
+  size: 368, 61
+  orig: 400, 80
+  offset: 11, 9
+  index: -1
+skil_00028
+  rotate: false
+  xy: 2, 3
+  size: 359, 60
+  orig: 400, 80
+  offset: 7, 10
+  index: -1
+skil_00029
+  rotate: false
+  xy: 2, 70
+  size: 281, 55
+  orig: 400, 80
+  offset: 4, 12
+  index: -1

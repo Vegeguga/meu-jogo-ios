@@ -1,0 +1,55 @@
+
+chouka-effect3.png
+size: 576,350
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ck-g6
+  rotate: true
+  xy: 140, 1
+  size: 125, 126
+  orig: 140, 140
+  offset: 7, 7
+  index: -1
+mfdz_dian0001
+  rotate: false
+  xy: 452, 33
+  size: 100, 127
+  orig: 200, 300
+  offset: 18, 53
+  index: -1
+mfdz_dian0002
+  rotate: true
+  xy: 293, 20
+  size: 121, 158
+  orig: 200, 300
+  offset: 24, 43
+  index: -1
+mfdz_dian0003
+  rotate: false
+  xy: 436, 161
+  size: 139, 188
+  orig: 200, 300
+  offset: 28, 37
+  index: -1
+mfdz_dian0004
+  rotate: false
+  xy: 293, 142
+  size: 142, 207
+  orig: 200, 300
+  offset: 38, 27
+  index: -1
+mfdz_dian0005
+  rotate: false
+  xy: 140, 127
+  size: 152, 222
+  orig: 200, 300
+  offset: 47, 25
+  index: -1
+mfdz_dian0006
+  rotate: false
+  xy: 1, 84
+  size: 138, 265
+  orig: 200, 300
+  offset: 61, 13
+  index: -1

@@ -1,0 +1,13 @@
+
+shengjie-effect2.png
+size: 323,322
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sxeffect1
+  rotate: false
+  xy: 1, 1
+  size: 321, 320
+  orig: 322, 322
+  offset: 0, 0
+  index: -1

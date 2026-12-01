@@ -1,0 +1,5 @@
+<TextureAtlas name="yindaoshouzhi" imagePath="texture.png">
+ <SubTexture name="guide_79562" x="0" y="0" width="110" height="110"/>
+ <SubTexture name="guide_65466" x="111" y="100" width="90" height="90"/>
+ <SubTexture name="guide_80233" x="111" y="0" width="104" height="98"/>
+</TextureAtlas>

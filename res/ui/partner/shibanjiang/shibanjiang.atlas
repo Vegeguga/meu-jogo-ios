@@ -1,0 +1,111 @@
+
+shibanjiang.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+12/jytd0001
+  rotate: false
+  xy: 744, 151
+  size: 54, 29
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0002
+  rotate: false
+  xy: 301, 35
+  size: 123, 29
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0003
+  rotate: false
+  xy: 817, 152
+  size: 157, 29
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0004
+  rotate: false
+  xy: 817, 183
+  size: 192, 29
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0005
+  rotate: false
+  xy: 480, 119
+  size: 226, 29
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0006
+  rotate: false
+  xy: 480, 150
+  size: 262, 30
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0007
+  rotate: false
+  xy: 2, 34
+  size: 297, 30
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0008
+  rotate: false
+  xy: 2, 66
+  size: 339, 30
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0009
+  rotate: false
+  xy: 480, 214
+  size: 375, 30
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0010
+  rotate: false
+  xy: 2, 98
+  size: 398, 30
+  orig: 500, 100
+  offset: 52, 34
+  index: -1
+12/jytd0011
+  rotate: false
+  xy: 480, 182
+  size: 335, 30
+  orig: 500, 100
+  offset: 116, 34
+  index: -1
+12/jytd0012
+  rotate: false
+  xy: 2, 2
+  size: 246, 30
+  orig: 500, 100
+  offset: 205, 34
+  index: -1
+12/jytd0013
+  rotate: false
+  xy: 857, 214
+  size: 165, 30
+  orig: 500, 100
+  offset: 286, 34
+  index: -1
+12/jytd0014
+  rotate: false
+  xy: 343, 66
+  size: 86, 30
+  orig: 500, 100
+  offset: 365, 34
+  index: -1
+lu
+  rotate: false
+  xy: 2, 130
+  size: 476, 114
+  orig: 550, 150
+  offset: 38, 23
+  index: -1

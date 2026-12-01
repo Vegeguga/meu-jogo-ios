@@ -1,0 +1,27 @@
+<dragonBones name="nuqi_2duanfazhen" frameRate="24" version="2.3">
+ <armature name="nuqi_2duanfazhen">
+  <bone name="图层 4">
+   <transform x="0.5" y="-0.5" skX="0" skY="0" scX="0.8" scY="0.8"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 4" parent="图层 4" z="0">
+    <display name="part" type="image">
+     <transform x="-93.55" y="-61.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0.3" duration="30" scale="1" loop="0" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="14">
+     <transform x="0.5" y="-0.5" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="15">
+     <transform x="0.5" y="-0.5" skX="0" skY="0" scX="1" scY="1" pX="0.05" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0.5" y="-0.5" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

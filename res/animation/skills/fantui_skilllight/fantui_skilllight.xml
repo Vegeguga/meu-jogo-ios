@@ -1,0 +1,48 @@
+<skeleton name="fantui_skilllight" frameRate="24" version="2.1">
+  <armatures>
+    <armature name="fantui_skilllight">
+      <b name="t2" x="-7" y="1.05" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0">
+        <d name="fantui_skilllight_76875" pX="0" pY="0"/>
+        <d name="fantui_skilllight_27475" pX="0" pY="0"/>
+        <d name="fantui_skilllight_22691" pX="0" pY="0"/>
+        <d name="fantui_skilllight_28856" pX="0" pY="0"/>
+        <d name="fantui_skilllight_11260" pX="0" pY="0"/>
+        <d name="fantui_skilllight_65234" pX="0" pY="0"/>
+        <d name="fantui_skilllight_10506" pX="0" pY="0"/>
+        <d name="fantui_skilllight_17096" pX="0" pY="0"/>
+        <d name="fantui_skilllight_51814" pX="0" pY="0"/>
+        <d name="fantui_skilllight_62798" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="fantui_skilllight">
+      <mov name="mv" dr="10" to="6" drTW="10" lp="0" twE="NaN">
+        <b name="t2" sc="1" dl="0">
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="0" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="1" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="2" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="3" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="4" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="5" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="6" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="7" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="8" dr="1"/>
+          <f x="-7" y="1.05" cocos2d_x="-148" cocos2d_y="-139.95" kX="0" kY="0" cX="1" cY="1" pX="141" pY="141" z="0" dI="9" dr="1"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="fantui_skilllight" width="1024" height="2048">
+    <SubTexture name="fantui_skilllight_62798" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="284" y="0"/>
+    <SubTexture name="fantui_skilllight_51814" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="0" y="852"/>
+    <SubTexture name="fantui_skilllight_17096" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="0" y="284"/>
+    <SubTexture name="fantui_skilllight_10506" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="568" y="568"/>
+    <SubTexture name="fantui_skilllight_65234" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="568" y="284"/>
+    <SubTexture name="fantui_skilllight_11260" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+    <SubTexture name="fantui_skilllight_28856" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="568" y="0"/>
+    <SubTexture name="fantui_skilllight_22691" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="284" y="284"/>
+    <SubTexture name="fantui_skilllight_27475" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="0" y="568"/>
+    <SubTexture name="fantui_skilllight_76875" width="282" height="282" cocos2d_pX="0" cocos2d_pY="0" x="284" y="568"/>
+  </TextureAtlas>
+</skeleton>

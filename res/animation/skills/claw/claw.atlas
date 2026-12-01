@@ -1,0 +1,41 @@
+
+claw.png
+size: 717,129
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kl_0000_ATK_00014.png
+  rotate: false
+  xy: 503, 2
+  size: 121, 125
+  orig: 227, 178
+  offset: 106, 0
+  index: -1
+kl_0001_ATK_00015.png
+  rotate: false
+  xy: 2, 3
+  size: 156, 124
+  orig: 227, 178
+  offset: 52, 53
+  index: -1
+kl_0002_ATK_00016.png
+  rotate: false
+  xy: 331, 16
+  size: 170, 111
+  orig: 227, 178
+  offset: 21, 65
+  index: -1
+kl_0003_ATK_00017.png
+  rotate: false
+  xy: 160, 14
+  size: 169, 113
+  orig: 227, 178
+  offset: 0, 65
+  index: -1
+kl_0004_ATK_00018.png
+  rotate: false
+  xy: 626, 18
+  size: 89, 109
+  orig: 227, 178
+  offset: 68, 65
+  index: -1

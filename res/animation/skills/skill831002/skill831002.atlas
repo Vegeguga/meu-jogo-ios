@@ -1,0 +1,104 @@
+
+skill831002.png
+size: 694,298
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_00001
+  rotate: true
+  xy: 532, 148
+  size: 32, 58
+  orig: 422, 238
+  offset: 204, 87
+  index: -1
+bao_00002
+  rotate: false
+  xy: 653, 37
+  size: 39, 64
+  orig: 422, 238
+  offset: 200, 84
+  index: -1
+bao_00004
+  rotate: false
+  xy: 644, 224
+  size: 45, 72
+  orig: 422, 238
+  offset: 195, 79
+  index: -1
+bao_00006
+  rotate: false
+  xy: 594, 19
+  size: 57, 82
+  orig: 422, 238
+  offset: 188, 74
+  index: -1
+bao_00008
+  rotate: true
+  xy: 594, 103
+  size: 77, 97
+  orig: 422, 238
+  offset: 178, 66
+  index: -1
+bao_00010
+  rotate: true
+  xy: 532, 182
+  size: 114, 110
+  orig: 422, 238
+  offset: 159, 59
+  index: -1
+bao_00011
+  rotate: true
+  xy: 476, 12
+  size: 132, 116
+  orig: 422, 238
+  offset: 150, 56
+  index: -1
+bao_00012
+  rotate: false
+  xy: 167, 4
+  size: 150, 122
+  orig: 422, 238
+  offset: 141, 53
+  index: -1
+bao_00013
+  rotate: false
+  xy: 319, 2
+  size: 155, 132
+  orig: 422, 238
+  offset: 139, 47
+  index: -1
+bao_00014
+  rotate: true
+  xy: 281, 136
+  size: 160, 137
+  orig: 422, 238
+  offset: 136, 44
+  index: -1
+bao_00016
+  rotate: false
+  xy: 420, 146
+  size: 110, 150
+  orig: 422, 238
+  offset: 153, 37
+  index: -1
+bao_00018
+  rotate: true
+  xy: 2, 2
+  size: 122, 163
+  orig: 422, 238
+  offset: 146, 30
+  index: -1
+bao_00020
+  rotate: false
+  xy: 148, 128
+  size: 131, 168
+  orig: 422, 238
+  offset: 142, 25
+  index: -1
+bao_00022
+  rotate: false
+  xy: 2, 126
+  size: 144, 170
+  orig: 422, 238
+  offset: 135, 25
+  index: -1

@@ -1,0 +1,62 @@
+
+b140006.png
+size: 917,63
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/_0000_zidan_00014
+  rotate: false
+  xy: 702, 6
+  size: 106, 55
+  orig: 124, 59
+  offset: 18, 3
+  index: -1
+images/_0001_zidan_00012
+  rotate: false
+  xy: 589, 7
+  size: 111, 54
+  orig: 124, 59
+  offset: 13, 2
+  index: -1
+images/_0002_zidan_00010
+  rotate: false
+  xy: 810, 5
+  size: 105, 56
+  orig: 124, 59
+  offset: 19, 2
+  index: -1
+images/_0003_zidan_00008
+  rotate: false
+  xy: 248, 6
+  size: 116, 55
+  orig: 124, 59
+  offset: 8, 2
+  index: -1
+images/_0004_zidan_00006
+  rotate: false
+  xy: 2, 6
+  size: 123, 55
+  orig: 124, 59
+  offset: 1, 2
+  index: -1
+images/_0005_zidan_00004
+  rotate: false
+  xy: 127, 5
+  size: 119, 56
+  orig: 124, 59
+  offset: 5, 1
+  index: -1
+images/_0006_zidan_00002
+  rotate: false
+  xy: 366, 2
+  size: 111, 59
+  orig: 124, 59
+  offset: 13, 0
+  index: -1
+images/_0007_zidan_00000
+  rotate: false
+  xy: 479, 2
+  size: 108, 59
+  orig: 124, 59
+  offset: 16, 0
+  index: -1

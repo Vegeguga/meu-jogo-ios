@@ -1,0 +1,90 @@
+
+pvp110004.png
+size: 966,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+c0001
+  rotate: false
+  xy: 480, 22
+  size: 208, 121
+  orig: 240, 160
+  offset: 19, 24
+  index: -1
+c0002
+  rotate: false
+  xy: 718, 142
+  size: 176, 120
+  orig: 240, 160
+  offset: 60, 26
+  index: -1
+c0003
+  rotate: true
+  xy: 2, 4
+  size: 116, 127
+  orig: 240, 160
+  offset: 120, 24
+  index: -1
+c0004
+  rotate: true
+  xy: 821, 7
+  size: 133, 65
+  orig: 240, 160
+  offset: 99, 83
+  index: -1
+c0005
+  rotate: false
+  xy: 131, 89
+  size: 90, 31
+  orig: 240, 160
+  offset: 96, 116
+  index: -1
+d0001
+  rotate: true
+  xy: 896, 111
+  size: 151, 68
+  orig: 240, 160
+  offset: 62, 49
+  index: -1
+d0002
+  rotate: false
+  xy: 480, 145
+  size: 236, 117
+  orig: 240, 160
+  offset: 4, 25
+  index: -1
+d0003
+  rotate: false
+  xy: 238, 2
+  size: 240, 125
+  orig: 240, 160
+  offset: 0, 20
+  index: -1
+d0004
+  rotate: false
+  xy: 238, 129
+  size: 240, 133
+  orig: 240, 160
+  offset: 0, 16
+  index: -1
+d0005
+  rotate: false
+  xy: 2, 122
+  size: 234, 140
+  orig: 240, 160
+  offset: 6, 13
+  index: -1
+d0006
+  rotate: false
+  xy: 690, 12
+  size: 129, 128
+  orig: 240, 160
+  offset: 108, 14
+  index: -1
+star
+  rotate: false
+  xy: 131, 37
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

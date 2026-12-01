@@ -1,0 +1,41 @@
+
+beskill170009.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/13/htyj0001
+  rotate: false
+  xy: 362, 52
+  size: 84, 74
+  orig: 150, 100
+  offset: 33, 16
+  index: -1
+effect/13/htyj0002
+  rotate: false
+  xy: 268, 51
+  size: 92, 75
+  orig: 150, 100
+  offset: 30, 13
+  index: -1
+effect/13/htyj0003
+  rotate: false
+  xy: 2, 2
+  size: 125, 65
+  orig: 150, 100
+  offset: 14, 18
+  index: -1
+effect/13/htyj0004
+  rotate: false
+  xy: 2, 69
+  size: 140, 57
+  orig: 150, 100
+  offset: 7, 22
+  index: -1
+effect/13/htyj0005
+  rotate: false
+  xy: 144, 76
+  size: 122, 50
+  orig: 150, 100
+  offset: 17, 26
+  index: -1

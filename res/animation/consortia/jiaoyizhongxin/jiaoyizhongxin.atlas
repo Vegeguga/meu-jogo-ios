@@ -1,0 +1,132 @@
+
+jiaoyizhongxin.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 143, 11
+  size: 37, 50
+  orig: 37, 50
+  offset: 0, 0
+  index: -1
+10
+  rotate: false
+  xy: 182, 31
+  size: 34, 30
+  orig: 34, 30
+  offset: 0, 0
+  index: -1
+11
+  rotate: false
+  xy: 414, 137
+  size: 12, 43
+  orig: 12, 43
+  offset: 0, 0
+  index: -1
+12
+  rotate: false
+  xy: 182, 11
+  size: 26, 18
+  orig: 26, 18
+  offset: 0, 0
+  index: -1
+13
+  rotate: false
+  xy: 251, 42
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+14
+  rotate: false
+  xy: 2, 2
+  size: 59, 59
+  orig: 59, 59
+  offset: 0, 0
+  index: -1
+15
+  rotate: true
+  xy: 338, 69
+  size: 14, 43
+  orig: 14, 43
+  offset: 0, 0
+  index: -1
+16
+  rotate: true
+  xy: 480, 193
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1
+17
+  rotate: true
+  xy: 439, 187
+  size: 24, 39
+  orig: 24, 39
+  offset: 0, 0
+  index: -1
+18
+  rotate: true
+  xy: 495, 231
+  size: 23, 8
+  orig: 23, 8
+  offset: 0, 0
+  index: -1
+19
+  rotate: false
+  xy: 439, 213
+  size: 54, 41
+  orig: 54, 41
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 275, 45
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+20
+  rotate: false
+  xy: 338, 85
+  size: 74, 95
+  orig: 74, 95
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 218, 42
+  size: 19, 31
+  orig: 19, 31
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 143, 2
+  size: 7, 14
+  orig: 7, 14
+  offset: 0, 0
+  index: -1
+7
+  rotate: true
+  xy: 63, 5
+  size: 56, 78
+  orig: 56, 78
+  offset: 0, 0
+  index: -1
+8
+  rotate: true
+  xy: 2, 63
+  size: 191, 334
+  orig: 191, 334
+  offset: 0, 0
+  index: -1
+9
+  rotate: false
+  xy: 338, 182
+  size: 99, 72
+  orig: 99, 72
+  offset: 0, 0
+  index: -1

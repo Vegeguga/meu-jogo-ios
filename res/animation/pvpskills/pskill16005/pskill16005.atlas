@@ -1,0 +1,90 @@
+
+pskill16005.png
+size: 990,559
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_kuangnu_00000
+  rotate: true
+  xy: 561, 271
+  size: 286, 187
+  orig: 354, 296
+  offset: 34, 5
+  index: -1
+_0002_kuangnu_00022
+  rotate: true
+  xy: 2, 4
+  size: 8, 149
+  orig: 354, 296
+  offset: 241, 113
+  index: -1
+_0004_kuangnu_00020
+  rotate: false
+  xy: 750, 320
+  size: 56, 237
+  orig: 354, 296
+  offset: 194, 17
+  index: -1
+_0006_kuangnu_00018
+  rotate: false
+  xy: 498, 22
+  size: 170, 242
+  orig: 354, 296
+  offset: 87, 5
+  index: -1
+_0008_kuangnu_00016
+  rotate: false
+  xy: 824, 324
+  size: 164, 233
+  orig: 354, 296
+  offset: 90, 5
+  index: -1
+_0010_kuangnu_00014
+  rotate: false
+  xy: 405, 266
+  size: 154, 291
+  orig: 354, 296
+  offset: 96, 5
+  index: -1
+_0012_kuangnu_00012
+  rotate: false
+  xy: 240, 266
+  size: 163, 291
+  orig: 354, 296
+  offset: 91, 5
+  index: -1
+_0014_kuangnu_00010
+  rotate: false
+  xy: 824, 42
+  size: 160, 280
+  orig: 354, 296
+  offset: 92, 5
+  index: -1
+_0016_kuangnu_00008
+  rotate: false
+  xy: 670, 2
+  size: 152, 267
+  orig: 354, 296
+  offset: 97, 5
+  index: -1
+_0018_kuangnu_00006
+  rotate: false
+  xy: 346, 13
+  size: 150, 251
+  orig: 354, 296
+  offset: 98, 5
+  index: -1
+_0020_kuangnu_00004
+  rotate: true
+  xy: 2, 215
+  size: 342, 236
+  orig: 354, 296
+  offset: 6, 5
+  index: -1
+_0022_kuangnu_00002
+  rotate: false
+  xy: 2, 14
+  size: 342, 199
+  orig: 354, 296
+  offset: 6, 5
+  index: -1

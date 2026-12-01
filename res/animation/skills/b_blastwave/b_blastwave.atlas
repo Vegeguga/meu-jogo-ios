@@ -1,0 +1,13 @@
+
+b_blastwave.png
+size: 142,146
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongjibuo_00017
+  rotate: false
+  xy: 2, 2
+  size: 138, 142
+  orig: 150, 142
+  offset: 12, 0
+  index: -1

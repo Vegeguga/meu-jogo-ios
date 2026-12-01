@@ -1,0 +1,279 @@
+
+crew190001.png
+size: 820,330
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+019cr_1
+  rotate: false
+  xy: 503, 57
+  size: 86, 20
+  orig: 88, 24
+  offset: 2, 2
+  index: -1
+019cr_2
+  rotate: false
+  xy: 782, 125
+  size: 37, 68
+  orig: 40, 80
+  offset: 2, 7
+  index: -1
+019fu_1
+  rotate: false
+  xy: 445, 3
+  size: 42, 60
+  orig: 48, 64
+  offset: 3, 2
+  index: -1
+019fu_2
+  rotate: false
+  xy: 1, 2
+  size: 159, 136
+  orig: 160, 160
+  offset: 0, 14
+  index: -1
+019fuar
+  rotate: false
+  xy: 488, 29
+  size: 117, 27
+  orig: 120, 40
+  offset: 1, 8
+  index: -1
+1901-gong
+  rotate: false
+  xy: 1, 139
+  size: 190, 190
+  orig: 190, 190
+  offset: 0, 0
+  index: -1
+1901-gongxian
+  rotate: false
+  xy: 192, 159
+  size: 174, 170
+  orig: 174, 170
+  offset: 0, 0
+  index: -1
+1901-houpifeng
+  rotate: true
+  xy: 161, 11
+  size: 127, 110
+  orig: 127, 110
+  offset: 0, 0
+  index: -1
+1901-jian
+  rotate: false
+  xy: 503, 78
+  size: 115, 107
+  orig: 115, 107
+  offset: 0, 0
+  index: -1
+1901-lian
+  rotate: false
+  xy: 388, 64
+  size: 114, 121
+  orig: 114, 121
+  offset: 0, 0
+  index: -1
+1901-maozi2
+  rotate: false
+  xy: 689, 194
+  size: 113, 135
+  orig: 113, 135
+  offset: 0, 0
+  index: -1
+1901-maozi3
+  rotate: false
+  xy: 272, 31
+  size: 115, 127
+  orig: 115, 127
+  offset: 0, 0
+  index: -1
+1901-meimao
+  rotate: true
+  xy: 803, 266
+  size: 63, 15
+  orig: 63, 15
+  offset: 0, 0
+  index: -1
+1901-shenti
+  rotate: false
+  xy: 388, 1
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+1901-yanjing
+  rotate: false
+  xy: 192, 140
+  size: 64, 18
+  orig: 64, 18
+  offset: 0, 0
+  index: -1
+1901-yihoubai
+  rotate: false
+  xy: 272, 1
+  size: 64, 29
+  orig: 64, 29
+  offset: 0, 0
+  index: -1
+1901-yikou
+  rotate: true
+  xy: 760, 12
+  size: 31, 22
+  orig: 31, 22
+  offset: 0, 0
+  index: -1
+1901-youbi
+  rotate: true
+  xy: 782, 90
+  size: 34, 37
+  orig: 34, 37
+  offset: 0, 0
+  index: -1
+1901-youbi2
+  rotate: false
+  xy: 367, 159
+  size: 19, 26
+  orig: 19, 26
+  offset: 0, 0
+  index: -1
+1901-youdatui
+  rotate: true
+  xy: 606, 1
+  size: 30, 42
+  orig: 30, 42
+  offset: 0, 0
+  index: -1
+1901-youjiao
+  rotate: true
+  xy: 730, 1
+  size: 26, 14
+  orig: 26, 14
+  offset: 0, 0
+  index: -1
+1901-youpifeng
+  rotate: false
+  xy: 619, 67
+  size: 79, 118
+  orig: 79, 118
+  offset: 0, 0
+  index: -1
+1901-youpijian
+  rotate: false
+  xy: 522, 2
+  size: 58, 26
+  orig: 58, 26
+  offset: 0, 0
+  index: -1
+1901-youshangyibai
+  rotate: false
+  xy: 694, 28
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+1901-youshou
+  rotate: false
+  xy: 760, 44
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+1901-youxiaotui
+  rotate: true
+  xy: 606, 32
+  size: 34, 46
+  orig: 34, 46
+  offset: 0, 0
+  index: -1
+1901-youxiayibai
+  rotate: false
+  xy: 653, 26
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+1901-zuodabi
+  rotate: true
+  xy: 782, 56
+  size: 33, 37
+  orig: 33, 37
+  offset: 0, 0
+  index: -1
+1901-zuodatui
+  rotate: true
+  xy: 337, 1
+  size: 29, 40
+  orig: 29, 40
+  offset: 0, 0
+  index: -1
+1901-zuojiao
+  rotate: true
+  xy: 745, 1
+  size: 26, 14
+  orig: 26, 14
+  offset: 0, 0
+  index: -1
+1901-zuopijian
+  rotate: false
+  xy: 488, 1
+  size: 33, 27
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+1901-zuoshangyibai
+  rotate: false
+  xy: 581, 1
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+1901-zuosho
+  rotate: false
+  xy: 783, 32
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+1901-zuoxiaobi
+  rotate: false
+  xy: 649, 1
+  size: 26, 24
+  orig: 26, 24
+  offset: 0, 0
+  index: -1
+1901-zuoxiaotui
+  rotate: false
+  xy: 729, 28
+  size: 30, 38
+  orig: 30, 38
+  offset: 0, 0
+  index: -1
+1901-zuoxiayibai
+  rotate: true
+  xy: 694, 1
+  size: 26, 35
+  orig: 26, 35
+  offset: 0, 0
+  index: -1
+crew190001-111
+  rotate: false
+  xy: 367, 186
+  size: 160, 143
+  orig: 160, 148
+  offset: 0, 4
+  index: -1
+crew190001-222
+  rotate: true
+  xy: 528, 186
+  size: 143, 160
+  orig: 145, 160
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: true
+  xy: 699, 67
+  size: 126, 82
+  orig: 126, 82
+  offset: 0, 0
+  index: -1

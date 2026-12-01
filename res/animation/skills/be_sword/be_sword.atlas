@@ -1,0 +1,76 @@
+
+be_sword.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/asf (1)
+  rotate: true
+  xy: 955, 185
+  size: 69, 67
+  orig: 160, 160
+  offset: 73, 78
+  index: -1
+1/asf (2)
+  rotate: false
+  xy: 304, 117
+  size: 138, 137
+  orig: 160, 160
+  offset: 9, 8
+  index: -1
+1/asf (3)
+  rotate: false
+  xy: 580, 126
+  size: 131, 128
+  orig: 160, 160
+  offset: 5, 7
+  index: -1
+1/asf (4)
+  rotate: false
+  xy: 158, 115
+  size: 144, 139
+  orig: 160, 160
+  offset: 2, 6
+  index: -1
+1/asf (5)
+  rotate: false
+  xy: 158, 2
+  size: 110, 111
+  orig: 160, 160
+  offset: 10, 15
+  index: -1
+dg_0000_daoguang_00000.png
+  rotate: false
+  xy: 2, 44
+  size: 64, 62
+  orig: 154, 146
+  offset: 75, 76
+  index: -1
+dg_0001_daoguang_00001.png
+  rotate: false
+  xy: 444, 121
+  size: 134, 133
+  orig: 154, 146
+  offset: 9, 4
+  index: -1
+dg_0002_daoguang_00002.png
+  rotate: false
+  xy: 713, 128
+  size: 130, 126
+  orig: 154, 146
+  offset: 4, 2
+  index: -1
+dg_0003_daoguang_00003.png
+  rotate: false
+  xy: 2, 108
+  size: 154, 146
+  orig: 154, 146
+  offset: 0, 0
+  index: -1
+dg_0004_daoguang_00004.png
+  rotate: false
+  xy: 845, 146
+  size: 108, 108
+  orig: 154, 146
+  offset: 7, 9
+  index: -1

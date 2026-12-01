@@ -1,0 +1,110 @@
+<dragonBones name="effect_qianghua" frameRate="24" version="2.3">
+ <armature name="effect_qianghua">
+  <bone name="qianghua-liuguang (1).png">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="元件 3">
+   <transform x="134.95" y="-111.1" skX="74.93" skY="74.93" scX="1" scY="1"/>
+  </bone>
+  <bone name="zhuangbeiqianghua_lizi (1).png">
+   <transform x="-7.05" y="-13.05" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="qianghua-liuguang (1).png" parent="qianghua-liuguang (1).png" z="0" blendMode="add">
+    <display name="effect_qianghua_14060" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="54.5" pY="55"/>
+    </display>
+    <display name="effect_qianghua_76762" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="54.5" pY="55"/>
+    </display>
+    <display name="effect_qianghua_70055" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="54.5" pY="55"/>
+    </display>
+    <display name="effect_qianghua_85337" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="54.5" pY="55"/>
+    </display>
+    <display name="effect_qianghua_37848" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="54.5" pY="55"/>
+    </display>
+   </slot>
+   <slot name="元件 3" parent="元件 3" z="1" blendMode="add">
+    <display name="effect_qianghua_13461" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="195.45" pY="62.4"/>
+    </display>
+   </slot>
+   <slot name="zhuangbeiqianghua_lizi (1).png" parent="zhuangbeiqianghua_lizi (1).png" z="2" blendMode="add">
+    <display name="effect_qianghua_8229" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="182" pY="174"/>
+    </display>
+    <display name="effect_qianghua_58606" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="182" pY="174"/>
+    </display>
+    <display name="effect_qianghua_48250" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="182" pY="174"/>
+    </display>
+    <display name="effect_qianghua_47992" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="182" pY="174"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="15" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="qianghua-liuguang (1).png" scale="1" offset="0">
+    <frame duration="3" displayIndex="-1"/>
+    <frame z="0" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="元件 3" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="2">
+     <transform x="134.95" y="-111.1" skX="74.93" skY="74.93" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="99.95" y="-73.05" skX="16.73" skY="16.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="102.95" y="-73.05" skX="21.43" skY="21.43" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="102.95" y="-73.05" skX="21.43" skY="21.43" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="20" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="8" displayIndex="-1"/>
+   </timeline>
+   <timeline name="zhuangbeiqianghua_lizi (1).png" scale="1" offset="0">
+    <frame duration="3" displayIndex="-1"/>
+    <frame z="2" duration="2">
+     <transform x="-7.05" y="-13.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="1" duration="2">
+     <transform x="-7.05" y="-13.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="2" duration="1">
+     <transform x="-7.05" y="-13.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="3" duration="1">
+     <transform x="-7.05" y="-13.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="6" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

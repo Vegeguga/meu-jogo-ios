@@ -1,0 +1,13 @@
+
+b150008.png
+size: 175,52
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+at1
+  rotate: false
+  xy: 2, 2
+  size: 171, 48
+  orig: 171, 48
+  offset: 0, 0
+  index: -1

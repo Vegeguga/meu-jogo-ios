@@ -1,0 +1,63 @@
+<skeleton name="shanguang" frameRate="30" version="2.1">
+  <armatures>
+    <armature name="shanguang">
+      <b name="图层 3" x="1.5" y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0">
+        <d name="shang_58464" pX="107.5" pY="110"/>
+        <d name="shang_35593" pX="107.5" pY="110"/>
+        <d name="shang_72937" pX="107.5" pY="110"/>
+        <d name="shang_86080" pX="107.5" pY="110"/>
+        <d name="shang_75593" pX="107.5" pY="110"/>
+        <d name="shang_99930" pX="107.5" pY="110"/>
+        <d name="shang_72790" pX="107.5" pY="110"/>
+        <d name="shang_10873" pX="107.5" pY="110"/>
+        <d name="shang_15687" pX="107.5" pY="110"/>
+        <d name="shang_26032" pX="107.5" pY="110"/>
+        <d name="shang_84724" pX="107.5" pY="110"/>
+        <d name="shang_74814" pX="107.5" pY="110"/>
+        <d name="shang_91501" pX="107.5" pY="110"/>
+        <d name="shang_63922" pX="107.5" pY="110"/>
+        <d name="shang_29957" pX="107.5" pY="110"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="shanguang">
+      <mov name="mv" dr="30" to="0" drTW="30" lp="0" twE="NaN">
+        <b name="图层 3" sc="1" dl="0">
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="0" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="1" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="2" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="3" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="4" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="5" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="6" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="7" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="8" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="9" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="10" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="11" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="12" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="13" dr="2"/>
+          <f x="1.5" y="1" cocos2d_x="1.5" cocos2d_y="1" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="14" dr="2"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="shanguang" width="1024" height="1024">
+    <SubTexture name="shang_29957" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="0" y="444"/>
+    <SubTexture name="shang_63922" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="434" y="0"/>
+    <SubTexture name="shang_91501" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="217" y="666"/>
+    <SubTexture name="shang_74814" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="0" y="222"/>
+    <SubTexture name="shang_84724" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="434" y="444"/>
+    <SubTexture name="shang_26032" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="434" y="222"/>
+    <SubTexture name="shang_15687" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="434" y="666"/>
+    <SubTexture name="shang_10873" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="0" y="0"/>
+    <SubTexture name="shang_72790" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="217" y="0"/>
+    <SubTexture name="shang_99930" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="651" y="0"/>
+    <SubTexture name="shang_75593" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="217" y="222"/>
+    <SubTexture name="shang_86080" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="651" y="222"/>
+    <SubTexture name="shang_72937" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="217" y="444"/>
+    <SubTexture name="shang_35593" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="651" y="444"/>
+    <SubTexture name="shang_58464" width="215" height="220" cocos2d_pX="107.5" cocos2d_pY="110" x="0" y="666"/>
+  </TextureAtlas>
+</skeleton>

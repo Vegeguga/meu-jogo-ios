@@ -1,0 +1,146 @@
+
+skill140098.png
+size: 999,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/atk_0001
+  rotate: true
+  xy: 735, 109
+  size: 247, 201
+  orig: 423, 232
+  offset: 54, 15
+  index: -1
+eff/atk_0002
+  rotate: false
+  xy: 403, 811
+  size: 371, 211
+  orig: 423, 232
+  offset: 25, 9
+  index: -1
+eff/atk_0003
+  rotate: false
+  xy: 2, 811
+  size: 399, 211
+  orig: 423, 232
+  offset: 2, 9
+  index: -1
+eff/atk_0004
+  rotate: false
+  xy: 2, 622
+  size: 398, 187
+  orig: 423, 232
+  offset: 18, 33
+  index: -1
+eff/atk_0005
+  rotate: false
+  xy: 2, 622
+  size: 398, 187
+  orig: 423, 232
+  offset: 18, 33
+  index: -1
+eff/atk_0006
+  rotate: false
+  xy: 2, 441
+  size: 381, 179
+  orig: 423, 232
+  offset: 30, 38
+  index: -1
+eff/atk_0007
+  rotate: false
+  xy: 2, 441
+  size: 381, 179
+  orig: 423, 232
+  offset: 30, 38
+  index: -1
+eff/atk_0008
+  rotate: false
+  xy: 2, 264
+  size: 379, 175
+  orig: 423, 232
+  offset: 30, 38
+  index: -1
+eff/atk_0009
+  rotate: false
+  xy: 2, 264
+  size: 379, 175
+  orig: 423, 232
+  offset: 30, 38
+  index: -1
+eff/atk_0010
+  rotate: false
+  xy: 385, 397
+  size: 264, 172
+  orig: 423, 232
+  offset: 42, 38
+  index: -1
+eff/atk_0011
+  rotate: false
+  xy: 385, 397
+  size: 264, 172
+  orig: 423, 232
+  offset: 42, 38
+  index: -1
+eff/atk_0012
+  rotate: true
+  xy: 298, 2
+  size: 195, 174
+  orig: 423, 232
+  offset: 71, 36
+  index: -1
+eff/atk_0013
+  rotate: true
+  xy: 298, 2
+  size: 195, 174
+  orig: 423, 232
+  offset: 71, 36
+  index: -1
+eff/atk_b0001
+  rotate: false
+  xy: 402, 571
+  size: 285, 238
+  orig: 369, 304
+  offset: 44, 33
+  index: -1
+eff/atk_b0002
+  rotate: false
+  xy: 2, 17
+  size: 294, 245
+  orig: 369, 304
+  offset: 39, 30
+  index: -1
+eff/atk_b0003
+  rotate: true
+  xy: 776, 741
+  size: 281, 221
+  orig: 369, 304
+  offset: 46, 42
+  index: -1
+eff/atk_b0004
+  rotate: false
+  xy: 383, 199
+  size: 261, 196
+  orig: 369, 304
+  offset: 54, 52
+  index: -1
+eff/atk_b0005
+  rotate: false
+  xy: 474, 4
+  size: 259, 193
+  orig: 369, 304
+  offset: 55, 54
+  index: -1
+eff/atk_b0006
+  rotate: false
+  xy: 689, 549
+  size: 259, 190
+  orig: 369, 304
+  offset: 55, 55
+  index: -1
+eff/atk_b0007
+  rotate: false
+  xy: 651, 358
+  size: 258, 189
+  orig: 369, 304
+  offset: 56, 56
+  index: -1

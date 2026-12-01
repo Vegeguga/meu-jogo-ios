@@ -1,0 +1,125 @@
+
+skill130004.png
+size: 986,688
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill_b (1)
+  rotate: false
+  xy: 249, 2
+  size: 26, 12
+  orig: 274, 223
+  offset: 121, 56
+  index: -1
+skill_b (2)
+  rotate: true
+  xy: 549, 335
+  size: 104, 66
+  orig: 274, 223
+  offset: 82, 33
+  index: -1
+skill_b (3)
+  rotate: false
+  xy: 796, 209
+  size: 188, 112
+  orig: 274, 223
+  offset: 40, 18
+  index: -1
+skill_b (4)
+  rotate: true
+  xy: 164, 140
+  size: 272, 158
+  orig: 274, 223
+  offset: 0, 3
+  index: -1
+skill_b (5)
+  rotate: true
+  xy: 2, 140
+  size: 272, 160
+  orig: 274, 223
+  offset: 2, 2
+  index: -1
+skill_b (6)
+  rotate: true
+  xy: 2, 414
+  size: 272, 188
+  orig: 274, 223
+  offset: 1, 1
+  index: -1
+skill_b (7)
+  rotate: true
+  xy: 192, 420
+  size: 266, 203
+  orig: 274, 223
+  offset: 2, 2
+  index: -1
+skill_b (8)
+  rotate: true
+  xy: 324, 166
+  size: 252, 223
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_b (9)
+  rotate: false
+  xy: 486, 3
+  size: 245, 161
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_bbk (1)
+  rotate: false
+  xy: 733, 14
+  size: 245, 161
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_bbk (2)
+  rotate: false
+  xy: 2, 4
+  size: 245, 134
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_bbk (3)
+  rotate: false
+  xy: 549, 177
+  size: 245, 144
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_bbk (4)
+  rotate: true
+  xy: 397, 441
+  size: 245, 149
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_bbk (5)
+  rotate: false
+  xy: 733, 323
+  size: 245, 172
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_bbk (6)
+  rotate: true
+  xy: 549, 441
+  size: 245, 180
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_bbk (7)
+  rotate: false
+  xy: 733, 497
+  size: 251, 189
+  orig: 274, 223
+  offset: 5, 0
+  index: -1
+skill_bbk (8)
+  rotate: false
+  xy: 249, 16
+  size: 235, 122
+  orig: 274, 223
+  offset: 9, 4
+  index: -1

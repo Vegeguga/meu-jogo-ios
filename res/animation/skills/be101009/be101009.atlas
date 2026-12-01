@@ -1,0 +1,27 @@
+
+be101009.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/eff1_00001
+  rotate: false
+  xy: 2, 2
+  size: 156, 142
+  orig: 156, 142
+  offset: 0, 0
+  index: -1
+eff/eff1_00003
+  rotate: false
+  xy: 281, 287
+  size: 156, 142
+  orig: 156, 142
+  offset: 0, 0
+  index: -1
+eff/eff2_00003
+  rotate: false
+  xy: 2, 146
+  size: 277, 283
+  orig: 277, 283
+  offset: 0, 0
+  index: -1

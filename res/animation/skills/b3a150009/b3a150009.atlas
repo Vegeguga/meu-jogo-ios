@@ -1,0 +1,55 @@
+
+b3a150009.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f/f0001
+  rotate: true
+  xy: 315, 7
+  size: 89, 150
+  orig: 120, 160
+  offset: 17, 0
+  index: -1
+f/f0002
+  rotate: true
+  xy: 467, 6
+  size: 90, 149
+  orig: 120, 160
+  offset: 16, 2
+  index: -1
+f/f0003
+  rotate: true
+  xy: 2, 2
+  size: 94, 154
+  orig: 120, 160
+  offset: 14, 0
+  index: -1
+f/f0004
+  rotate: true
+  xy: 158, 6
+  size: 90, 155
+  orig: 120, 160
+  offset: 16, 0
+  index: -1
+f/f0005
+  rotate: true
+  xy: 618, 18
+  size: 78, 136
+  orig: 120, 160
+  offset: 22, 6
+  index: -1
+f/f0006
+  rotate: true
+  xy: 756, 23
+  size: 73, 132
+  orig: 120, 160
+  offset: 24, 9
+  index: -1
+f/f2
+  rotate: false
+  xy: 890, 26
+  size: 63, 70
+  orig: 80, 80
+  offset: 8, 4
+  index: -1

@@ -1,0 +1,118 @@
+<dragonBones name="effect_chouka_guangxiao" frameRate="24" version="2.3">
+ <armature name="effect_chouka_guangxiao">
+  <bone name="xxx">
+   <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2"/>
+  </bone>
+  <bone name="chouka-lizi (1).png">
+   <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2"/>
+  </bone>
+  <skin name="default">
+   <slot name="xxx" parent="xxx" z="0" blendMode="add">
+    <display name="effect_chouka_guangxiao_80141" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="96.75" pY="94.85"/>
+    </display>
+   </slot>
+   <slot name="chouka-lizi (1).png" parent="chouka-lizi (1).png" z="1" blendMode="add">
+    <display name="effect_chouka_guangxiao_55218" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_23570" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_41910" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_3422" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_92595" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_54208" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_12638" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_60044" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_28978" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_10798" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_24426" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_17348" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_57517" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+    <display name="effect_chouka_guangxiao_42155" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.25" pY="102.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="40" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="xxx" scale="1" offset="0">
+    <frame z="0" tweenEasing="0.5" duration="19">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0.5" duration="20">
+     <transform x="0" y="0" skX="0" skY="0" scX="2.4" scY="2.4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="chouka-lizi (1).png" scale="1" offset="0">
+    <frame z="1" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="1" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="2" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="3" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="4" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="5" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="6" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="7" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="8" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="9" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="10" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="11" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="12" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="13" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

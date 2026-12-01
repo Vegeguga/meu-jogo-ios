@@ -1,0 +1,293 @@
+
+02_heilong.png
+size: 929,583
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01_jianbang_1
+  rotate: true
+  xy: 299, 364
+  size: 39, 22
+  orig: 39, 22
+  offset: 0, 0
+  index: -1
+01_shou_1
+  rotate: false
+  xy: 864, 460
+  size: 57, 48
+  orig: 57, 53
+  offset: 0, 5
+  index: -1
+02_erduo_1
+  rotate: false
+  xy: 889, 135
+  size: 37, 57
+  orig: 37, 57
+  offset: 0, 0
+  index: -1
+02_erduo_2
+  rotate: false
+  xy: 822, 78
+  size: 47, 42
+  orig: 47, 42
+  offset: 0, 0
+  index: -1
+02_hair_1
+  rotate: true
+  xy: 299, 405
+  size: 176, 242
+  orig: 176, 243
+  offset: 0, 0
+  index: -1
+02_head_1
+  rotate: true
+  xy: 543, 426
+  size: 155, 200
+  orig: 155, 200
+  offset: 0, 0
+  index: -1
+02_toufa_1
+  rotate: false
+  xy: 684, 90
+  size: 107, 89
+  orig: 107, 89
+  offset: 0, 0
+  index: -1
+02_toufa_2
+  rotate: false
+  xy: 793, 102
+  size: 27, 77
+  orig: 27, 77
+  offset: 0, 0
+  index: -1
+02_yachi_1
+  rotate: true
+  xy: 745, 426
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+02_yanjing_3
+  rotate: true
+  xy: 204, 91
+  size: 27, 11
+  orig: 27, 11
+  offset: 0, 0
+  index: -1
+02_yanjing_4
+  rotate: false
+  xy: 705, 11
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+02_yanjing_5
+  rotate: true
+  xy: 543, 405
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+02_yanjing_6
+  rotate: false
+  xy: 864, 435
+  size: 18, 23
+  orig: 19, 23
+  offset: 1, 0
+  index: -1
+02_yanjing_7
+  rotate: true
+  xy: 323, 389
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+02_yanjing_8
+  rotate: false
+  xy: 871, 107
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+02_zuiba_1
+  rotate: true
+  xy: 793, 67
+  size: 33, 27
+  orig: 33, 27
+  offset: 0, 0
+  index: -1
+03_leg_1
+  rotate: false
+  xy: 864, 510
+  size: 63, 71
+  orig: 63, 71
+  offset: 0, 0
+  index: -1
+03_leg_2
+  rotate: false
+  xy: 705, 29
+  size: 85, 59
+  orig: 85, 59
+  offset: 0, 0
+  index: -1
+03_leg_3
+  rotate: false
+  xy: 822, 122
+  size: 65, 70
+  orig: 65, 70
+  offset: 0, 0
+  index: -1
+04_gebo_2
+  rotate: true
+  xy: 672, 2
+  size: 72, 31
+  orig: 81, 36
+  offset: 5, 5
+  index: -1
+04_shou_1
+  rotate: false
+  xy: 574, 5
+  size: 96, 69
+  orig: 96, 70
+  offset: 0, 1
+  index: -1
+05_body_1
+  rotate: true
+  xy: 204, 19
+  size: 69, 124
+  orig: 69, 124
+  offset: 0, 0
+  index: -1
+06_weiba_1
+  rotate: false
+  xy: 2, 7
+  size: 200, 111
+  orig: 200, 111
+  offset: 0, 0
+  index: -1
+07_chibang_1
+  rotate: false
+  xy: 2, 120
+  size: 214, 228
+  orig: 214, 228
+  offset: 0, 0
+  index: -1
+07_chibang_2
+  rotate: false
+  xy: 2, 350
+  size: 295, 231
+  orig: 295, 231
+  offset: 0, 0
+  index: -1
+huoqiu/01_00000
+  rotate: false
+  xy: 218, 90
+  size: 117, 122
+  orig: 216, 216
+  offset: 57, 47
+  index: -1
+huoqiu/01_00002
+  rotate: false
+  xy: 218, 214
+  size: 113, 134
+  orig: 216, 216
+  offset: 59, 45
+  index: -1
+huoqiu/01_00004
+  rotate: false
+  xy: 574, 76
+  size: 108, 107
+  orig: 216, 216
+  offset: 65, 49
+  index: -1
+huoqiu/01_00006
+  rotate: false
+  xy: 702, 181
+  size: 110, 118
+  orig: 216, 216
+  offset: 58, 42
+  index: -1
+huoqiu/01_00008
+  rotate: true
+  xy: 337, 32
+  size: 111, 125
+  orig: 216, 216
+  offset: 58, 30
+  index: -1
+huoqiu/01_00010
+  rotate: false
+  xy: 578, 301
+  size: 122, 123
+  orig: 216, 216
+  offset: 52, 32
+  index: -1
+huoqiu/01_00012
+  rotate: false
+  xy: 333, 271
+  size: 129, 132
+  orig: 216, 216
+  offset: 54, 34
+  index: -1
+huoqiu/01_00014
+  rotate: true
+  xy: 464, 27
+  size: 119, 108
+  orig: 216, 216
+  offset: 58, 36
+  index: -1
+huoqiu/01_00016
+  rotate: false
+  xy: 460, 148
+  size: 109, 121
+  orig: 216, 216
+  offset: 57, 30
+  index: -1
+huoqiu/01_00018
+  rotate: false
+  xy: 745, 435
+  size: 117, 146
+  orig: 216, 216
+  offset: 51, 17
+  index: -1
+huoqiu/01_00020
+  rotate: false
+  xy: 578, 185
+  size: 122, 114
+  orig: 216, 216
+  offset: 46, 37
+  index: -1
+huoqiu/01_00022
+  rotate: true
+  xy: 464, 275
+  size: 128, 112
+  orig: 216, 216
+  offset: 48, 40
+  index: -1
+huoqiu/01_00024
+  rotate: true
+  xy: 814, 194
+  size: 109, 113
+  orig: 216, 216
+  offset: 65, 43
+  index: -1
+huoqiu/01_00026
+  rotate: false
+  xy: 337, 145
+  size: 121, 124
+  orig: 216, 216
+  offset: 60, 46
+  index: -1
+huoqiu/01_00028
+  rotate: false
+  xy: 702, 301
+  size: 106, 123
+  orig: 216, 216
+  offset: 59, 45
+  index: -1
+huoqiu/01_00030
+  rotate: false
+  xy: 810, 305
+  size: 107, 128
+  orig: 216, 216
+  offset: 59, 44
+  index: -1

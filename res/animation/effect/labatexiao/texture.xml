@@ -1,0 +1,5 @@
+<TextureAtlas name="labatexiao" imagePath="texture.png">
+ <SubTexture name="labatexiao_38866" x="89" y="0" width="23" height="47"/>
+ <SubTexture name="labatexiao_37941" x="0" y="89" width="42" height="47"/>
+ <SubTexture name="labatexiao_83164" x="0" y="0" width="90" height="90"/>
+</TextureAtlas>

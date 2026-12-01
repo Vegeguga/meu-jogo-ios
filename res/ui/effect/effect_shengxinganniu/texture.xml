@@ -1,0 +1,22 @@
+<TextureAtlas name="effect_shengxinganniu" imagePath="texture.png">
+ <SubTexture name="shengxing-anniu-01" x="237" y="224" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-02" x="474" y="336" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-03" x="711" y="336" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-04" x="474" y="0" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-05" x="237" y="0" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-06" x="711" y="448" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-07" x="711" y="224" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-08" x="0" y="112" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-09" x="711" y="0" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-10" x="0" y="224" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-11" x="474" y="448" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-12" x="474" y="112" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-13" x="237" y="336" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-14" x="474" y="224" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-15" x="237" y="448" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-16" x="0" y="336" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-17" x="711" y="112" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-18" x="237" y="112" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-19" x="0" y="448" width="237" height="112"/>
+ <SubTexture name="shengxing-anniu-20" x="0" y="0" width="237" height="112"/>
+</TextureAtlas>

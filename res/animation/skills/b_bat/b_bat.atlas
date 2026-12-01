@@ -1,0 +1,27 @@
+
+b_bat.png
+size: 82,36
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianfuchibang4
+  rotate: true
+  xy: 29, 7
+  size: 27, 24
+  orig: 30, 30
+  offset: 0, 6
+  index: -1
+bianfuchibang5
+  rotate: true
+  xy: 2, 2
+  size: 32, 25
+  orig: 35, 30
+  offset: 3, 0
+  index: -1
+bianfutou2
+  rotate: false
+  xy: 55, 9
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1

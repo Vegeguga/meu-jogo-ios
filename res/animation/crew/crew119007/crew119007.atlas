@@ -1,0 +1,524 @@
+
+crew119007.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01_00000
+  rotate: true
+  xy: 372, 505
+  size: 144, 143
+  orig: 150, 150
+  offset: 3, 3
+  index: -1
+02_00000
+  rotate: false
+  xy: 576, 275
+  size: 91, 91
+  orig: 91, 91
+  offset: 0, 0
+  index: -1
+b_enball_0000_b_enball_00000.png
+  rotate: true
+  xy: 622, 409
+  size: 77, 78
+  orig: 81, 80
+  offset: 2, 1
+  index: -1
+b_enball_0001_b_enball_00001.png
+  rotate: true
+  xy: 702, 494
+  size: 78, 77
+  orig: 81, 80
+  offset: 3, 2
+  index: -1
+b_enball_0002_b_enball_00002.png
+  rotate: false
+  xy: 862, 620
+  size: 79, 78
+  orig: 81, 80
+  offset: 2, 2
+  index: -1
+b_enball_0003_b_enball_00003.png
+  rotate: false
+  xy: 618, 623
+  size: 80, 80
+  orig: 81, 80
+  offset: 1, 0
+  index: -1
+b_enball_0004_b_enball_00004.png
+  rotate: false
+  xy: 622, 488
+  size: 78, 80
+  orig: 81, 80
+  offset: 0, 0
+  index: -1
+b_enball_0005_b_enball_00005.png
+  rotate: false
+  xy: 702, 414
+  size: 77, 78
+  orig: 81, 80
+  offset: 0, 0
+  index: -1
+b_enball_0006_b_enball_00006.png
+  rotate: true
+  xy: 782, 551
+  size: 77, 78
+  orig: 81, 80
+  offset: 2, 1
+  index: -1
+b_enball_0007_b_enball_00007.png
+  rotate: false
+  xy: 781, 472
+  size: 78, 77
+  orig: 81, 80
+  offset: 3, 2
+  index: -1
+b_enball_0008_b_enball_00008.png
+  rotate: false
+  xy: 943, 620
+  size: 79, 78
+  orig: 81, 80
+  offset: 2, 2
+  index: -1
+b_enball_0009_b_enball_00009.png
+  rotate: false
+  xy: 700, 623
+  size: 80, 80
+  orig: 81, 80
+  offset: 1, 0
+  index: -1
+b_enball_0010_b_enball_00010.png
+  rotate: false
+  xy: 782, 630
+  size: 78, 80
+  orig: 81, 80
+  offset: 0, 0
+  index: -1
+b_enball_0011_b_enball_00011.png
+  rotate: true
+  xy: 862, 541
+  size: 77, 78
+  orig: 81, 80
+  offset: 0, 0
+  index: -1
+ballshou_0000_jisi-crit_00018.png
+  rotate: true
+  xy: 367, 651
+  size: 159, 147
+  orig: 159, 172
+  offset: 0, 25
+  index: -1
+ballshou_0002_jisi-crit_00020.png
+  rotate: false
+  xy: 735, 861
+  size: 156, 161
+  orig: 159, 172
+  offset: 1, 4
+  index: -1
+ballshou_0004_jisi-crit_00022.png
+  rotate: false
+  xy: 735, 712
+  size: 155, 147
+  orig: 159, 172
+  offset: 1, 17
+  index: -1
+ballshou_0006_jisi-crit_00024.png
+  rotate: true
+  xy: 892, 700
+  size: 139, 120
+  orig: 159, 172
+  offset: 6, 32
+  index: -1
+ballshou_0008_jisi-crit_00026.png
+  rotate: false
+  xy: 482, 287
+  size: 92, 79
+  orig: 159, 172
+  offset: 34, 51
+  index: -1
+ballshou_0010_jisi-crit_00028.png
+  rotate: false
+  xy: 926, 479
+  size: 59, 60
+  orig: 159, 172
+  offset: 51, 65
+  index: -1
+fullskill-d_0000_jisi-fullskill-d-(1).png
+  rotate: true
+  xy: 893, 841
+  size: 181, 122
+  orig: 186, 122
+  offset: 2, 0
+  index: -1
+fullskill-d_0002_jisi-fullskill-d-(3).png
+  rotate: true
+  xy: 2, 397
+  size: 184, 121
+  orig: 186, 122
+  offset: 1, 0
+  index: -1
+fullskill-d_0004_jisi-fullskill-d-(5).png
+  rotate: true
+  xy: 2, 211
+  size: 184, 120
+  orig: 186, 122
+  offset: 0, 1
+  index: -1
+fullskill-d_0006_jisi-fullskill-d-(7).png
+  rotate: true
+  xy: 248, 448
+  size: 177, 122
+  orig: 186, 122
+  offset: 3, 0
+  index: -1
+fullskill-d_0008_jisi-fullskill-d-(9).png
+  rotate: true
+  xy: 2, 26
+  size: 183, 122
+  orig: 186, 122
+  offset: 2, 0
+  index: -1
+fullskill-d_0010_jisi-fullskill-d-(11).png
+  rotate: true
+  xy: 125, 399
+  size: 182, 121
+  orig: 186, 122
+  offset: 1, 0
+  index: -1
+fullskill-d_0012_jisi-fullskill-d-(13).png
+  rotate: true
+  xy: 244, 627
+  size: 183, 121
+  orig: 186, 122
+  offset: 1, 1
+  index: -1
+fullskill-guang (1)
+  rotate: false
+  xy: 146, 597
+  size: 96, 200
+  orig: 200, 228
+  offset: 20, 27
+  index: -1
+fullskill-guang (2)
+  rotate: false
+  xy: 2, 583
+  size: 142, 214
+  orig: 200, 228
+  offset: 9, 14
+  index: -1
+fullskill-guang (3)
+  rotate: false
+  xy: 2, 799
+  size: 183, 223
+  orig: 200, 228
+  offset: 0, 4
+  index: -1
+fullskill-guang (4)
+  rotate: false
+  xy: 187, 812
+  size: 196, 210
+  orig: 200, 228
+  offset: 0, 1
+  index: -1
+fullskill-guang (5)
+  rotate: false
+  xy: 385, 815
+  size: 195, 207
+  orig: 200, 228
+  offset: 5, 0
+  index: -1
+fullskill-guang (6)
+  rotate: false
+  xy: 582, 834
+  size: 151, 188
+  orig: 200, 228
+  offset: 49, 0
+  index: -1
+fullskill-lz_0000_jisi-fullskill-lz_00006.png
+  rotate: false
+  xy: 738, 248
+  size: 54, 49
+  orig: 79, 76
+  offset: 5, 7
+  index: -1
+fullskill-lz_0003_jisi-fullskill-lz_00009.png
+  rotate: true
+  xy: 732, 299
+  size: 59, 40
+  orig: 79, 76
+  offset: 3, 12
+  index: -1
+fullskill-lz_0006_jisi-fullskill-lz_00012.png
+  rotate: false
+  xy: 861, 424
+  size: 63, 55
+  orig: 79, 76
+  offset: 2, 5
+  index: -1
+fullskill-lz_0009_jisi-fullskill-lz_00015.png
+  rotate: false
+  xy: 794, 245
+  size: 53, 57
+  orig: 79, 76
+  offset: 11, 2
+  index: -1
+fullskill-lz_0012_jisi-fullskill-lz_00018.png
+  rotate: false
+  xy: 849, 239
+  size: 50, 63
+  orig: 79, 76
+  offset: 13, 5
+  index: -1
+fullskill-lz_0015_jisi-fullskill-lz_00021.png
+  rotate: true
+  xy: 926, 422
+  size: 55, 63
+  orig: 79, 76
+  offset: 13, 1
+  index: -1
+fullskill-lz_0018_jisi-fullskill-lz_00024.png
+  rotate: false
+  xy: 961, 366
+  size: 57, 54
+  orig: 79, 76
+  offset: 13, 6
+  index: -1
+fullskill-lz_0021_jisi-fullskill-lz_00027.png
+  rotate: true
+  xy: 889, 305
+  size: 59, 47
+  orig: 79, 76
+  offset: 13, 9
+  index: -1
+fullskill-lz_0024_jisi-fullskill-lz_00030.png
+  rotate: false
+  xy: 669, 299
+  size: 61, 59
+  orig: 79, 76
+  offset: 13, 5
+  index: -1
+fullskill-lz_0027_jisi-fullskill-lz_00033.png
+  rotate: false
+  xy: 702, 360
+  size: 68, 52
+  orig: 79, 76
+  offset: 7, 4
+  index: -1
+fullskill-lz_0030_jisi-fullskill-lz_00036.png
+  rotate: false
+  xy: 669, 252
+  size: 67, 45
+  orig: 79, 76
+  offset: 1, 9
+  index: -1
+fullskill-lz_0033_jisi-fullskill-lz_00039.png
+  rotate: false
+  xy: 698, 574
+  size: 69, 47
+  orig: 79, 76
+  offset: 2, 8
+  index: -1
+fullskill-lz_0036_jisi-fullskill-lz_00042.png
+  rotate: false
+  xy: 781, 366
+  size: 66, 49
+  orig: 79, 76
+  offset: 8, 10
+  index: -1
+fullskill-lz_0039_jisi-fullskill-lz_00045.png
+  rotate: false
+  xy: 833, 304
+  size: 54, 60
+  orig: 79, 76
+  offset: 23, 4
+  index: -1
+fullskill-lz_0042_jisi-fullskill-lz_00048.png
+  rotate: false
+  xy: 942, 551
+  size: 60, 67
+  orig: 79, 76
+  offset: 19, 7
+  index: -1
+fullskill-lz_0045_jisi-fullskill-lz_00051.png
+  rotate: true
+  xy: 953, 259
+  size: 53, 46
+  orig: 79, 76
+  offset: 16, 12
+  index: -1
+fullskill-lz_0048_jisi-fullskill-lz_00054.png
+  rotate: false
+  xy: 898, 367
+  size: 61, 53
+  orig: 79, 76
+  offset: 8, 12
+  index: -1
+fullskill-lz_0051_jisi-fullskill-lz_00057.png
+  rotate: false
+  xy: 938, 314
+  size: 55, 50
+  orig: 79, 76
+  offset: 15, 6
+  index: -1
+fullskill-lz_0054_jisi-fullskill-lz_00060.png
+  rotate: false
+  xy: 774, 304
+  size: 57, 60
+  orig: 79, 76
+  offset: 12, 5
+  index: -1
+fullskill-lz_0057_jisi-fullskill-lz_00063.png
+  rotate: true
+  xy: 901, 244
+  size: 59, 50
+  orig: 79, 76
+  offset: 7, 6
+  index: -1
+fullskill-lz_0060_jisi-fullskill-lz_00066.png
+  rotate: false
+  xy: 861, 481
+  size: 63, 58
+  orig: 79, 76
+  offset: 2, 1
+  index: -1
+jisi-jianbang
+  rotate: true
+  xy: 718, 790
+  size: 42, 15
+  orig: 42, 15
+  offset: 0, 0
+  index: -1
+jisi-maozi
+  rotate: false
+  xy: 781, 417
+  size: 68, 53
+  orig: 68, 53
+  offset: 0, 0
+  index: -1
+jisi-shenti
+  rotate: true
+  xy: 610, 372
+  size: 35, 51
+  orig: 35, 51
+  offset: 0, 0
+  index: -1
+jisi-tou
+  rotate: true
+  xy: 849, 366
+  size: 49, 47
+  orig: 49, 47
+  offset: 0, 0
+  index: -1
+jisi-yaoshen1
+  rotate: true
+  xy: 942, 541
+  size: 8, 21
+  orig: 8, 21
+  offset: 0, 0
+  index: -1
+jisi-yaoshen2
+  rotate: true
+  xy: 146, 588
+  size: 7, 20
+  orig: 7, 20
+  offset: 0, 0
+  index: -1
+jisi-yaoshen3
+  rotate: true
+  xy: 772, 386
+  size: 26, 7
+  orig: 26, 7
+  offset: 0, 0
+  index: -1
+jisi-youbi
+  rotate: true
+  xy: 482, 393
+  size: 14, 16
+  orig: 14, 16
+  offset: 0, 0
+  index: -1
+jisi-youshou
+  rotate: false
+  xy: 500, 486
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+jisi-zuobi
+  rotate: true
+  xy: 187, 799
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+jisi-zuoshou
+  rotate: true
+  xy: 2, 2
+  size: 22, 20
+  orig: 22, 21
+  offset: 0, 1
+  index: -1
+mfz (1)
+  rotate: false
+  xy: 372, 409
+  size: 126, 94
+  orig: 128, 100
+  offset: 1, 3
+  index: -1
+mfz (2)
+  rotate: false
+  xy: 248, 350
+  size: 122, 96
+  orig: 128, 100
+  offset: 3, 2
+  index: -1
+mfz (3)
+  rotate: true
+  xy: 618, 705
+  size: 127, 98
+  orig: 128, 100
+  offset: 1, 1
+  index: -1
+mfz (4)
+  rotate: true
+  xy: 516, 685
+  size: 128, 100
+  orig: 128, 100
+  offset: 0, 0
+  index: -1
+mfz (5)
+  rotate: true
+  xy: 517, 559
+  size: 124, 98
+  orig: 128, 100
+  offset: 2, 1
+  index: -1
+skill-ballboom (1)
+  rotate: true
+  xy: 517, 468
+  size: 89, 103
+  orig: 98, 108
+  offset: 5, 4
+  index: -1
+skill-ballboom (3)
+  rotate: true
+  xy: 372, 309
+  size: 98, 108
+  orig: 98, 108
+  offset: 0, 0
+  index: -1
+skill-ballboom (4)
+  rotate: true
+  xy: 500, 368
+  size: 98, 108
+  orig: 98, 108
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 617, 570
+  size: 79, 51
+  orig: 79, 51
+  offset: 0, 0
+  index: -1

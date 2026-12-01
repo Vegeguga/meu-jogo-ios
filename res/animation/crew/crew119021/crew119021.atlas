@@ -1,0 +1,265 @@
+
+crew119021.png
+size: 990,330
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk (1)
+  rotate: true
+  xy: 470, 2
+  size: 156, 143
+  orig: 186, 143
+  offset: 0, 0
+  index: -1
+atk (2)
+  rotate: false
+  xy: 663, 185
+  size: 182, 143
+  orig: 186, 143
+  offset: 0, 0
+  index: -1
+atk (3)
+  rotate: true
+  xy: 847, 162
+  size: 166, 141
+  orig: 186, 143
+  offset: 20, 0
+  index: -1
+atk (4)
+  rotate: false
+  xy: 767, 21
+  size: 167, 139
+  orig: 186, 143
+  offset: 19, 0
+  index: -1
+bj
+  rotate: true
+  xy: 357, 93
+  size: 45, 61
+  orig: 45, 61
+  offset: 0, 0
+  index: -1
+fullskill-zs (1)
+  rotate: false
+  xy: 2, 136
+  size: 240, 192
+  orig: 240, 196
+  offset: 0, 4
+  index: -1
+fullskill-zs (11)
+  rotate: false
+  xy: 123, 36
+  size: 85, 98
+  orig: 240, 196
+  offset: 70, 31
+  index: -1
+fullskill-zs (13)
+  rotate: false
+  xy: 936, 20
+  size: 51, 52
+  orig: 240, 196
+  offset: 84, 61
+  index: -1
+fullskill-zs (15)
+  rotate: true
+  xy: 123, 2
+  size: 32, 28
+  orig: 240, 196
+  offset: 93, 75
+  index: -1
+fullskill-zs (3)
+  rotate: false
+  xy: 244, 140
+  size: 224, 188
+  orig: 240, 196
+  offset: 6, 1
+  index: -1
+fullskill-zs (5)
+  rotate: false
+  xy: 470, 160
+  size: 191, 168
+  orig: 240, 196
+  offset: 19, 0
+  index: -1
+fullskill-zs (7)
+  rotate: true
+  xy: 615, 4
+  size: 154, 150
+  orig: 240, 196
+  offset: 38, 2
+  index: -1
+fullskill-zs (9)
+  rotate: false
+  xy: 2, 3
+  size: 119, 131
+  orig: 240, 196
+  offset: 55, 11
+  index: -1
+guangzhao
+  rotate: false
+  xy: 210, 53
+  size: 69, 81
+  orig: 85, 85
+  offset: 14, 3
+  index: -1
+shizijun-bu
+  rotate: false
+  xy: 715, 172
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+shizijun-dunpai
+  rotate: true
+  xy: 663, 163
+  size: 20, 24
+  orig: 20, 24
+  offset: 0, 0
+  index: -1
+shizijun-shenti
+  rotate: false
+  xy: 153, 13
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+shizijun-tou
+  rotate: true
+  xy: 268, 7
+  size: 38, 50
+  orig: 38, 50
+  offset: 0, 0
+  index: -1
+shizijun-tou2
+  rotate: false
+  xy: 420, 93
+  size: 40, 45
+  orig: 40, 45
+  offset: 0, 0
+  index: -1
+shizijun-toufa
+  rotate: false
+  xy: 689, 172
+  size: 24, 11
+  orig: 24, 11
+  offset: 0, 0
+  index: -1
+shizijun-wuqi
+  rotate: true
+  xy: 320, 11
+  size: 34, 50
+  orig: 34, 50
+  offset: 0, 0
+  index: -1
+shizijun-youbi
+  rotate: true
+  xy: 170, 2
+  size: 9, 14
+  orig: 9, 14
+  offset: 0, 0
+  index: -1
+shizijun-youjianjia
+  rotate: true
+  xy: 767, 2
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+shizijun-youjiao
+  rotate: true
+  xy: 712, 160
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+shizijun-youshou
+  rotate: false
+  xy: 346, 72
+  size: 8, 16
+  orig: 8, 16
+  offset: 0, 0
+  index: -1
+shizijun-youtui
+  rotate: false
+  xy: 782, 2
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+shizijun-zui2
+  rotate: false
+  xy: 689, 160
+  size: 21, 10
+  orig: 22, 10
+  offset: 0, 0
+  index: -1
+shizijun-zuobi
+  rotate: false
+  xy: 462, 127
+  size: 6, 11
+  orig: 6, 11
+  offset: 0, 0
+  index: -1
+shizijun-zuojianjia
+  rotate: false
+  xy: 742, 173
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+shizijun-zuojiao
+  rotate: false
+  xy: 730, 167
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+shizijun-zuoshou
+  rotate: false
+  xy: 186, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+shizijun-zuotui
+  rotate: true
+  xy: 153, 2
+  size: 9, 15
+  orig: 9, 15
+  offset: 0, 0
+  index: -1
+shizijun-zuoxiaobi
+  rotate: false
+  xy: 173, 22
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 281, 47
+  size: 63, 41
+  orig: 63, 41
+  offset: 0, 0
+  index: -1
+{253AD6EF-A621-4DE6-A41B-2C44689C07EE}
+  rotate: false
+  xy: 281, 90
+  size: 74, 48
+  orig: 134, 65
+  offset: 60, 0
+  index: -1
+{2A5CEA84-ADED-4147-9FC0-85D2789CE926}
+  rotate: false
+  xy: 210, 12
+  size: 56, 39
+  orig: 134, 65
+  offset: 78, 8
+  index: -1
+{579EB47A-0595-4B8F-973A-02D19EC244E8}
+  rotate: true
+  xy: 936, 74
+  size: 86, 48
+  orig: 134, 65
+  offset: 42, 0
+  index: -1

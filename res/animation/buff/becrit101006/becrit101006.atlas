@@ -1,0 +1,76 @@
+
+becrit101006.png
+size: 351,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+p1/dw_05
+  rotate: true
+  xy: 272, 2
+  size: 55, 65
+  orig: 154, 154
+  offset: 49, 38
+  index: -1
+p1/dw_06
+  rotate: true
+  xy: 272, 59
+  size: 59, 71
+  orig: 154, 154
+  offset: 47, 38
+  index: -1
+p1/dw_07
+  rotate: true
+  xy: 272, 120
+  size: 62, 77
+  orig: 154, 154
+  offset: 45, 38
+  index: -1
+p1/dw_08
+  rotate: false
+  xy: 209, 99
+  size: 61, 83
+  orig: 154, 154
+  offset: 46, 39
+  index: -1
+p1/dw_09
+  rotate: false
+  xy: 144, 93
+  size: 63, 89
+  orig: 154, 154
+  offset: 45, 39
+  index: -1
+p1/dw_10
+  rotate: true
+  xy: 105, 22
+  size: 64, 95
+  orig: 154, 154
+  offset: 46, 39
+  index: -1
+p1/dw_11
+  rotate: true
+  xy: 2, 6
+  size: 68, 101
+  orig: 154, 154
+  offset: 43, 39
+  index: -1
+p1/dw_12
+  rotate: false
+  xy: 2, 76
+  size: 69, 106
+  orig: 154, 154
+  offset: 40, 40
+  index: -1
+p1/dw_13
+  rotate: false
+  xy: 73, 88
+  size: 69, 94
+  orig: 154, 154
+  offset: 41, 49
+  index: -1
+p1/dw_14
+  rotate: false
+  xy: 202, 15
+  size: 68, 76
+  orig: 154, 154
+  offset: 42, 50
+  index: -1

@@ -1,0 +1,20 @@
+
+yindao_changan.png
+size: 114,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dadd(1)
+  rotate: true
+  xy: 82, 22
+  size: 54, 30
+  orig: 54, 30
+  offset: 0, 0
+  index: -1
+shouzhi
+  rotate: false
+  xy: 2, 2
+  size: 78, 74
+  orig: 78, 74
+  offset: 0, 0
+  index: -1

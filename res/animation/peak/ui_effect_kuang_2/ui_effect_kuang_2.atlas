@@ -1,0 +1,139 @@
+
+ui_effect_kuang_2.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+awfawf_00000
+  rotate: false
+  xy: 340, 136
+  size: 111, 64
+  orig: 126, 70
+  offset: 6, 4
+  index: -1
+awfawf_00002
+  rotate: false
+  xy: 453, 136
+  size: 111, 64
+  orig: 126, 70
+  offset: 6, 4
+  index: -1
+awfawf_00004
+  rotate: false
+  xy: 566, 136
+  size: 111, 64
+  orig: 126, 70
+  offset: 6, 3
+  index: -1
+awfawf_00006
+  rotate: false
+  xy: 2, 136
+  size: 112, 64
+  orig: 126, 70
+  offset: 5, 3
+  index: -1
+awfawf_00008
+  rotate: false
+  xy: 2, 70
+  size: 112, 64
+  orig: 126, 70
+  offset: 5, 3
+  index: -1
+awfawf_00010
+  rotate: false
+  xy: 229, 68
+  size: 109, 64
+  orig: 126, 70
+  offset: 7, 3
+  index: -1
+awfawf_00012
+  rotate: false
+  xy: 790, 70
+  size: 109, 64
+  orig: 126, 70
+  offset: 7, 3
+  index: -1
+awfawf_00014
+  rotate: false
+  xy: 905, 136
+  size: 110, 64
+  orig: 126, 70
+  offset: 7, 3
+  index: -1
+awfawf_00016
+  rotate: false
+  xy: 114, 2
+  size: 110, 65
+  orig: 126, 70
+  offset: 7, 2
+  index: -1
+awfawf_00018
+  rotate: false
+  xy: 340, 69
+  size: 110, 65
+  orig: 126, 70
+  offset: 7, 2
+  index: -1
+awfawf_00020
+  rotate: false
+  xy: 116, 69
+  size: 111, 63
+  orig: 126, 70
+  offset: 6, 4
+  index: -1
+awfawf_00022
+  rotate: false
+  xy: 679, 136
+  size: 111, 64
+  orig: 126, 70
+  offset: 6, 3
+  index: -1
+awfawf_00024
+  rotate: false
+  xy: 792, 136
+  size: 111, 64
+  orig: 126, 70
+  offset: 6, 3
+  index: -1
+awfawf_00026
+  rotate: false
+  xy: 452, 69
+  size: 110, 65
+  orig: 126, 70
+  offset: 7, 2
+  index: -1
+awfawf_00028
+  rotate: false
+  xy: 116, 134
+  size: 110, 66
+  orig: 126, 70
+  offset: 7, 2
+  index: -1
+awfawf_00030
+  rotate: false
+  xy: 2, 2
+  size: 110, 66
+  orig: 126, 70
+  offset: 7, 1
+  index: -1
+awfawf_00032
+  rotate: false
+  xy: 228, 134
+  size: 110, 66
+  orig: 126, 70
+  offset: 7, 1
+  index: -1
+awfawf_00034
+  rotate: false
+  xy: 564, 71
+  size: 111, 63
+  orig: 126, 70
+  offset: 6, 4
+  index: -1
+awfawf_00036
+  rotate: false
+  xy: 677, 71
+  size: 111, 63
+  orig: 126, 70
+  offset: 6, 4
+  index: -1

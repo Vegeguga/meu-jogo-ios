@@ -1,0 +1,34 @@
+
+skill180006.png
+size: 485,121
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eye
+  rotate: false
+  xy: 380, 4
+  size: 57, 37
+  orig: 64, 48
+  offset: 5, 7
+  index: -1
+fog1
+  rotate: false
+  xy: 194, 2
+  size: 184, 117
+  orig: 200, 120
+  offset: 12, 1
+  index: -1
+fog2
+  rotate: false
+  xy: 2, 3
+  size: 190, 116
+  orig: 200, 120
+  offset: 6, 4
+  index: -1
+fog3
+  rotate: false
+  xy: 380, 43
+  size: 103, 76
+  orig: 120, 80
+  offset: 8, 1
+  index: -1

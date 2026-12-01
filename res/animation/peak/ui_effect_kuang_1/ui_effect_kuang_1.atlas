@@ -1,0 +1,153 @@
+
+ui_effect_kuang_1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fdsss_00000
+  rotate: false
+  xy: 205, 120
+  size: 199, 216
+  orig: 250, 262
+  offset: 20, 31
+  index: -1
+fdsss_00002
+  rotate: false
+  xy: 823, 780
+  size: 199, 215
+  orig: 250, 262
+  offset: 19, 31
+  index: -1
+fdsss_00004
+  rotate: true
+  xy: 605, 202
+  size: 198, 215
+  orig: 250, 262
+  offset: 20, 31
+  index: -1
+fdsss_00006
+  rotate: false
+  xy: 822, 131
+  size: 198, 215
+  orig: 250, 262
+  offset: 19, 31
+  index: -1
+fdsss_00008
+  rotate: false
+  xy: 823, 564
+  size: 199, 214
+  orig: 250, 262
+  offset: 19, 31
+  index: -1
+fdsss_00010
+  rotate: false
+  xy: 823, 348
+  size: 199, 214
+  orig: 250, 262
+  offset: 19, 32
+  index: -1
+fdsss_00012
+  rotate: false
+  xy: 404, 561
+  size: 198, 216
+  orig: 250, 262
+  offset: 20, 32
+  index: -1
+fdsss_00014
+  rotate: false
+  xy: 2, 118
+  size: 201, 217
+  orig: 250, 262
+  offset: 19, 30
+  index: -1
+fdsss_00016
+  rotate: false
+  xy: 202, 338
+  size: 199, 217
+  orig: 250, 262
+  offset: 21, 30
+  index: -1
+fdsss_00018
+  rotate: false
+  xy: 203, 558
+  size: 199, 217
+  orig: 250, 262
+  offset: 21, 31
+  index: -1
+fdsss_00020
+  rotate: false
+  xy: 2, 777
+  size: 200, 218
+  orig: 250, 262
+  offset: 20, 31
+  index: -1
+fdsss_00022
+  rotate: false
+  xy: 2, 557
+  size: 199, 218
+  orig: 250, 262
+  offset: 21, 30
+  index: -1
+fdsss_00024
+  rotate: false
+  xy: 2, 337
+  size: 198, 218
+  orig: 250, 262
+  offset: 21, 30
+  index: -1
+fdsss_00026
+  rotate: false
+  xy: 204, 778
+  size: 197, 217
+  orig: 250, 262
+  offset: 21, 30
+  index: -1
+fdsss_00028
+  rotate: false
+  xy: 403, 340
+  size: 199, 216
+  orig: 250, 262
+  offset: 19, 30
+  index: -1
+fdsss_00030
+  rotate: true
+  xy: 605, 600
+  size: 196, 216
+  orig: 250, 262
+  offset: 21, 31
+  index: -1
+fdsss_00032
+  rotate: true
+  xy: 605, 402
+  size: 196, 216
+  orig: 250, 262
+  offset: 21, 31
+  index: -1
+fdsss_00034
+  rotate: false
+  xy: 406, 122
+  size: 197, 216
+  orig: 250, 262
+  offset: 21, 31
+  index: -1
+fdsss_00036
+  rotate: true
+  xy: 605, 798
+  size: 197, 216
+  orig: 250, 262
+  offset: 22, 32
+  index: -1
+fdsss_00038
+  rotate: true
+  xy: 605, 2
+  size: 198, 215
+  orig: 250, 262
+  offset: 22, 32
+  index: -1
+fdsss_00040
+  rotate: false
+  xy: 403, 779
+  size: 200, 216
+  orig: 250, 262
+  offset: 20, 32
+  index: -1

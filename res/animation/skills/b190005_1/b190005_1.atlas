@@ -1,0 +1,69 @@
+
+b190005_1.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/zidan2/regde0001
+  rotate: false
+  xy: 94, 50
+  size: 46, 76
+  orig: 62, 92
+  offset: 9, 9
+  index: -1
+effect/zidan2/regde0004
+  rotate: false
+  xy: 2, 49
+  size: 46, 77
+  orig: 62, 92
+  offset: 9, 9
+  index: -1
+effect/zidan2/regde0006
+  rotate: true
+  xy: 142, 84
+  size: 42, 79
+  orig: 62, 92
+  offset: 12, 9
+  index: -1
+effect/zidan2/regde0007
+  rotate: true
+  xy: 223, 83
+  size: 43, 78
+  orig: 62, 92
+  offset: 12, 9
+  index: -1
+effect/zidan2/regde0009
+  rotate: true
+  xy: 303, 83
+  size: 43, 78
+  orig: 62, 92
+  offset: 12, 9
+  index: -1
+effect/zidan2/regde0010
+  rotate: false
+  xy: 50, 49
+  size: 42, 77
+  orig: 62, 92
+  offset: 12, 9
+  index: -1
+effect/zidan2/regde0012
+  rotate: true
+  xy: 142, 38
+  size: 44, 74
+  orig: 62, 92
+  offset: 11, 9
+  index: -1
+effect/zidan2/regde0013
+  rotate: true
+  xy: 383, 82
+  size: 44, 75
+  orig: 62, 92
+  offset: 10, 9
+  index: -1
+effect/zidan2/regde0015
+  rotate: true
+  xy: 2, 2
+  size: 45, 75
+  orig: 62, 92
+  offset: 9, 9
+  index: -1

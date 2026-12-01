@@ -1,0 +1,76 @@
+
+b_bigfireball.png
+size: 291,169
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+heilong-zd (1)
+  rotate: true
+  xy: 205, 84
+  size: 83, 54
+  orig: 111, 61
+  offset: 26, 3
+  index: -1
+heilong-zd (10)
+  rotate: true
+  xy: 188, 6
+  size: 75, 46
+  orig: 111, 61
+  offset: 32, 7
+  index: -1
+heilong-zd (13)
+  rotate: true
+  xy: 88, 3
+  size: 75, 48
+  orig: 111, 61
+  offset: 32, 7
+  index: -1
+heilong-zd (16)
+  rotate: true
+  xy: 156, 83
+  size: 84, 47
+  orig: 111, 61
+  offset: 23, 5
+  index: -1
+heilong-zd (19)
+  rotate: true
+  xy: 138, 4
+  size: 75, 48
+  orig: 111, 61
+  offset: 32, 4
+  index: -1
+heilong-zd (22)
+  rotate: true
+  xy: 236, 2
+  size: 80, 53
+  orig: 111, 61
+  offset: 28, 1
+  index: -1
+heilong-zd (25)
+  rotate: true
+  xy: 51, 80
+  size: 87, 52
+  orig: 111, 61
+  offset: 24, 2
+  index: -1
+heilong-zd (28)
+  rotate: true
+  xy: 105, 81
+  size: 86, 49
+  orig: 111, 61
+  offset: 22, 8
+  index: -1
+heilong-zd (4)
+  rotate: false
+  xy: 2, 14
+  size: 84, 60
+  orig: 111, 61
+  offset: 24, 0
+  index: -1
+heilong-zd (7)
+  rotate: true
+  xy: 2, 76
+  size: 91, 47
+  orig: 111, 61
+  offset: 17, 8
+  index: -1

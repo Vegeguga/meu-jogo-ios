@@ -1,0 +1,13 @@
+
+b120003.png
+size: 321,54
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arrow
+  rotate: false
+  xy: 2, 2
+  size: 317, 50
+  orig: 317, 50
+  offset: 0, 0
+  index: -1

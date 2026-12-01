@@ -1,0 +1,62 @@
+
+fullskill120002.png
+size: 754,123
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+debuff_00000
+  rotate: false
+  xy: 2, 2
+  size: 116, 119
+  orig: 994, 620
+  offset: 674, 238
+  index: -1
+debuff_00001
+  rotate: false
+  xy: 348, 11
+  size: 101, 110
+  orig: 994, 620
+  offset: 689, 233
+  index: -1
+debuff_00002
+  rotate: true
+  xy: 652, 17
+  size: 104, 100
+  orig: 994, 620
+  offset: 688, 242
+  index: -1
+debuff_00003
+  rotate: true
+  xy: 451, 15
+  size: 106, 104
+  orig: 994, 620
+  offset: 687, 241
+  index: -1
+debuff_00004
+  rotate: true
+  xy: 236, 10
+  size: 111, 110
+  orig: 994, 620
+  offset: 684, 240
+  index: -1
+debuff_00005
+  rotate: true
+  xy: 120, 6
+  size: 115, 114
+  orig: 994, 620
+  offset: 682, 239
+  index: -1
+debuff_00006
+  rotate: true
+  xy: 557, 7
+  size: 114, 93
+  orig: 994, 620
+  offset: 684, 264
+  index: -1
+debuff_00007
+  rotate: false
+  xy: 120, 3
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

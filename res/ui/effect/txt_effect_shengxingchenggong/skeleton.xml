@@ -1,0 +1,107 @@
+<dragonBones name="txt_effect_shengxingchenggong" frameRate="24" version="2.3">
+ <armature name="txt_effect_shengxingchenggong">
+  <bone name="shengxinghou (1).png">
+   <transform x="-189" y="-147" skX="0" skY="0" scX="4" scY="4"/>
+  </bone>
+  <bone name="图层 13">
+   <transform x="0" y="0" skX="0" skY="0" scX="50.4666" scY="50.4666"/>
+  </bone>
+  <skin name="default">
+   <slot name="shengxinghou (1).png" parent="shengxinghou (1).png" z="0" blendMode="add">
+    <display name="txt_effect_shengxingchenggong_39772" type="image">
+     <transform x="-96.75" y="-53.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_8355" type="image">
+     <transform x="-144" y="-90" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_7574" type="image">
+     <transform x="-126" y="-79.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_49966" type="image">
+     <transform x="-144" y="-90" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_156" type="image">
+     <transform x="-144" y="-90" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_2687" type="image">
+     <transform x="-144" y="-90" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_30877" type="image">
+     <transform x="-144" y="-90" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_18780" type="image">
+     <transform x="-144" y="-90" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_53648" type="image">
+     <transform x="-103.75" y="-90" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_48117" type="image">
+     <transform x="-65.25" y="-90" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_45241" type="image">
+     <transform x="-21.25" y="-38" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="txt_effect_shengxingchenggong_63206" type="image">
+     <transform x="-18.25" y="-16.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 13" parent="图层 13" z="1">
+    <display name="txt_effect_shengxingchenggong_87742" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="11.5" pY="7.2"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="60" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="shengxinghou (1).png" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="0" duration="3">
+     <transform x="-189" y="-147" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="3">
+     <transform x="-72" y="-42" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="3">
+     <transform x="0" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="3">
+     <transform x="-161" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="3">
+     <transform x="-315" y="0" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="3">
+     <transform x="-491" y="-112" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="1">
+     <transform x="-503" y="-171" skX="0" skY="0" scX="4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame duration="3" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 13" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="19">
+     <transform x="0" y="0" skX="0" skY="0" scX="50.4666" scY="50.4666" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="50.4666" scY="50.4666" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="40" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

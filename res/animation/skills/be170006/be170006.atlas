@@ -1,0 +1,83 @@
+
+be170006.png
+size: 296,282
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk-b (1)
+  rotate: false
+  xy: 118, 79
+  size: 95, 96
+  orig: 691, 432
+  offset: 438, 166
+  index: -1
+atk-b (2)
+  rotate: false
+  xy: 1, 73
+  size: 116, 102
+  orig: 691, 432
+  offset: 440, 163
+  index: -1
+atk-b (3)
+  rotate: true
+  xy: 121, 177
+  size: 104, 107
+  orig: 691, 432
+  offset: 436, 160
+  index: -1
+atk-b (4)
+  rotate: false
+  xy: 1, 176
+  size: 119, 105
+  orig: 691, 432
+  offset: 427, 159
+  index: -1
+atk-b (5)
+  rotate: false
+  xy: 1, 1
+  size: 116, 71
+  orig: 691, 432
+  offset: 425, 176
+  index: -1
+tx/01_00012
+  rotate: false
+  xy: 240, 31
+  size: 53, 56
+  orig: 346, 216
+  offset: 220, 76
+  index: -1
+tx/01_00013
+  rotate: false
+  xy: 182, 19
+  size: 57, 59
+  orig: 346, 216
+  offset: 218, 75
+  index: -1
+tx/01_00014
+  rotate: true
+  xy: 229, 156
+  size: 59, 66
+  orig: 346, 216
+  offset: 217, 73
+  index: -1
+tx/01_00015
+  rotate: false
+  xy: 214, 88
+  size: 62, 67
+  orig: 346, 216
+  offset: 216, 72
+  index: -1
+tx/01_00016
+  rotate: false
+  xy: 118, 10
+  size: 63, 68
+  orig: 346, 216
+  offset: 215, 71
+  index: -1
+tx/01_00017
+  rotate: true
+  xy: 229, 216
+  size: 65, 66
+  orig: 346, 216
+  offset: 214, 70
+  index: -1

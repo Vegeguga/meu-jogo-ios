@@ -1,0 +1,10 @@
+<TextureAtlas name="tianfu" imagePath="texture.png">
+ <SubTexture name="tianfu1" x="218" y="115" width="107" height="113"/>
+ <SubTexture name="tianfu2" x="109" y="0" width="107" height="113"/>
+ <SubTexture name="tianfu3" x="0" y="0" width="107" height="113"/>
+ <SubTexture name="tianfu4" x="218" y="0" width="107" height="113"/>
+ <SubTexture name="tianfu5" x="327" y="115" width="107" height="113"/>
+ <SubTexture name="tianfu6" x="109" y="115" width="107" height="113"/>
+ <SubTexture name="tianfu7" x="0" y="115" width="107" height="113"/>
+ <SubTexture name="tianfu8" x="327" y="0" width="107" height="113"/>
+</TextureAtlas>

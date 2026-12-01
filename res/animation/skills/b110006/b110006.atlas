@@ -1,0 +1,34 @@
+
+b110006.png
+size: 524,154
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk (1)
+  rotate: false
+  xy: 2, 3
+  size: 132, 149
+  orig: 148, 150
+  offset: 0, 1
+  index: -1
+atk (2)
+  rotate: false
+  xy: 397, 2
+  size: 125, 150
+  orig: 148, 150
+  offset: 5, 0
+  index: -1
+atk (3)
+  rotate: false
+  xy: 267, 4
+  size: 128, 148
+  orig: 148, 150
+  offset: 11, 1
+  index: -1
+atk (4)
+  rotate: false
+  xy: 136, 3
+  size: 129, 149
+  orig: 148, 150
+  offset: 19, 1
+  index: -1

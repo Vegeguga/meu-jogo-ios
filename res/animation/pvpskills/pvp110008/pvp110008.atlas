@@ -1,0 +1,20 @@
+
+pvp110008.png
+size: 687,379
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qizhi
+  rotate: true
+  xy: 2, 2
+  size: 375, 615
+  orig: 375, 615
+  offset: 0, 0
+  index: -1
+shan
+  rotate: true
+  xy: 619, 279
+  size: 98, 66
+  orig: 98, 66
+  offset: 0, 0
+  index: -1

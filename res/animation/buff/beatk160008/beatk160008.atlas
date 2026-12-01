@@ -1,0 +1,83 @@
+
+beatk160008.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beatk/beidahuo1_00000
+  rotate: false
+  xy: 2, 2
+  size: 60, 96
+  orig: 150, 150
+  offset: 44, 21
+  index: -1
+beatk/beidahuo1_00001
+  rotate: false
+  xy: 2, 2
+  size: 60, 96
+  orig: 150, 150
+  offset: 44, 21
+  index: -1
+beatk/beidahuo1_00002
+  rotate: false
+  xy: 64, 8
+  size: 61, 90
+  orig: 150, 150
+  offset: 43, 21
+  index: -1
+beatk/beidahuo1_00003
+  rotate: false
+  xy: 64, 8
+  size: 61, 90
+  orig: 150, 150
+  offset: 43, 21
+  index: -1
+beatk/beidahuo1_00004
+  rotate: true
+  xy: 127, 39
+  size: 59, 91
+  orig: 150, 150
+  offset: 44, 21
+  index: -1
+beatk/beidahuo1_00005
+  rotate: true
+  xy: 127, 39
+  size: 59, 91
+  orig: 150, 150
+  offset: 44, 21
+  index: -1
+beatk/beidahuo1_00006
+  rotate: true
+  xy: 220, 40
+  size: 58, 89
+  orig: 150, 150
+  offset: 44, 21
+  index: -1
+beatk/beidahuo1_00007
+  rotate: true
+  xy: 220, 40
+  size: 58, 89
+  orig: 150, 150
+  offset: 44, 21
+  index: -1
+beatk/beidahuo1_00008
+  rotate: true
+  xy: 311, 40
+  size: 58, 88
+  orig: 150, 150
+  offset: 44, 21
+  index: -1
+beatk/beidahuo1_00009
+  rotate: true
+  xy: 311, 40
+  size: 58, 88
+  orig: 150, 150
+  offset: 44, 21
+  index: -1
+beatk/beidahuo1_00010
+  rotate: true
+  xy: 401, 39
+  size: 59, 87
+  orig: 150, 150
+  offset: 44, 21
+  index: -1

@@ -1,0 +1,48 @@
+
+skill100009_1.png
+size: 947,313
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shang_00017
+  rotate: true
+  xy: 819, 30
+  size: 157, 126
+  orig: 576, 360
+  offset: 109, 74
+  index: -1
+shang_00018
+  rotate: true
+  xy: 663, 2
+  size: 185, 154
+  orig: 576, 360
+  offset: 105, 65
+  index: -1
+shang_00019
+  rotate: true
+  xy: 469, 79
+  size: 232, 192
+  orig: 576, 360
+  offset: 101, 52
+  index: -1
+shang_00020
+  rotate: true
+  xy: 241, 45
+  size: 266, 226
+  orig: 576, 360
+  offset: 92, 44
+  index: -1
+shang_00021
+  rotate: true
+  xy: 2, 7
+  size: 304, 237
+  orig: 576, 360
+  offset: 63, 55
+  index: -1
+shang_00022
+  rotate: false
+  xy: 663, 189
+  size: 227, 122
+  orig: 576, 360
+  offset: 92, 54
+  index: -1

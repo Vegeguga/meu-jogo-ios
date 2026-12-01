@@ -1,0 +1,83 @@
+
+lybk_fire1.png
+size: 881,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f0001
+  rotate: false
+  xy: 330, 5
+  size: 80, 105
+  orig: 88, 112
+  offset: 4, 1
+  index: -1
+f0002
+  rotate: false
+  xy: 493, 8
+  size: 79, 102
+  orig: 88, 112
+  offset: 5, 2
+  index: -1
+f0003
+  rotate: false
+  xy: 412, 6
+  size: 79, 104
+  orig: 88, 112
+  offset: 5, 1
+  index: -1
+f0004
+  rotate: false
+  xy: 85, 2
+  size: 80, 108
+  orig: 88, 112
+  offset: 4, 0
+  index: -1
+f0005
+  rotate: false
+  xy: 249, 3
+  size: 79, 107
+  orig: 88, 112
+  offset: 6, 0
+  index: -1
+f0006
+  rotate: false
+  xy: 2, 2
+  size: 81, 108
+  orig: 88, 112
+  offset: 4, 0
+  index: -1
+f0007
+  rotate: false
+  xy: 167, 2
+  size: 80, 108
+  orig: 88, 112
+  offset: 5, 0
+  index: -1
+f0008
+  rotate: false
+  xy: 574, 2
+  size: 74, 108
+  orig: 88, 112
+  offset: 8, 1
+  index: -1
+f0009
+  rotate: false
+  xy: 805, 10
+  size: 74, 100
+  orig: 88, 112
+  offset: 8, 2
+  index: -1
+f0010
+  rotate: false
+  xy: 729, 9
+  size: 74, 101
+  orig: 88, 112
+  offset: 8, 1
+  index: -1
+f0011
+  rotate: false
+  xy: 650, 8
+  size: 77, 102
+  orig: 88, 112
+  offset: 7, 4
+  index: -1

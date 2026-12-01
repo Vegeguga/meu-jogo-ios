@@ -1,0 +1,195 @@
+
+pskill100007_b.png
+size: 769,787
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_zuzhou_00052
+  rotate: true
+  xy: 2, 341
+  size: 103, 218
+  orig: 121, 268
+  offset: 6, 7
+  index: -1
+_0001_zuzhou_00050
+  rotate: true
+  xy: 2, 236
+  size: 103, 218
+  orig: 121, 268
+  offset: 5, 7
+  index: -1
+_0002_zuzhou_00048
+  rotate: true
+  xy: 2, 446
+  size: 104, 223
+  orig: 121, 268
+  offset: 5, 3
+  index: -1
+_0003_zuzhou_00046
+  rotate: true
+  xy: 233, 450
+  size: 104, 224
+  orig: 121, 268
+  offset: 5, 1
+  index: -1
+_0004_zuzhou_00044
+  rotate: true
+  xy: 459, 446
+  size: 105, 222
+  orig: 121, 268
+  offset: 5, 0
+  index: -1
+_0005_zuzhou_00042
+  rotate: false
+  xy: 331, 22
+  size: 114, 213
+  orig: 121, 268
+  offset: 6, 1
+  index: -1
+_0006_zuzhou_00040
+  rotate: true
+  xy: 227, 332
+  size: 116, 218
+  orig: 121, 268
+  offset: 5, 2
+  index: -1
+_0007_zuzhou_00038
+  rotate: true
+  xy: 544, 323
+  size: 121, 207
+  orig: 121, 268
+  offset: 0, 4
+  index: -1
+_0008_zuzhou_00036
+  rotate: false
+  xy: 447, 33
+  size: 118, 204
+  orig: 121, 268
+  offset: 3, 5
+  index: -1
+_0009_zuzhou_00034
+  rotate: true
+  xy: 567, 207
+  size: 114, 193
+  orig: 121, 268
+  offset: 6, 27
+  index: -1
+_0010_zuzhou_00032
+  rotate: true
+  xy: 251, 556
+  size: 114, 230
+  orig: 121, 268
+  offset: 5, 5
+  index: -1
+_0011_zuzhou_00030
+  rotate: true
+  xy: 251, 672
+  size: 113, 246
+  orig: 121, 268
+  offset: 5, 1
+  index: -1
+_0012_zuzhou_00028
+  rotate: true
+  xy: 2, 667
+  size: 118, 247
+  orig: 121, 268
+  offset: 0, 1
+  index: -1
+_0013_zuzhou_00026
+  rotate: true
+  xy: 499, 553
+  size: 119, 232
+  orig: 121, 268
+  offset: 0, 0
+  index: -1
+_0014_zuzhou_00024
+  rotate: false
+  xy: 214, 21
+  size: 115, 213
+  orig: 121, 268
+  offset: 5, 2
+  index: -1
+_0015_zuzhou_00022
+  rotate: false
+  xy: 2, 19
+  size: 114, 215
+  orig: 121, 268
+  offset: 5, 3
+  index: -1
+_0016_zuzhou_00020
+  rotate: true
+  xy: 2, 552
+  size: 113, 229
+  orig: 121, 268
+  offset: 4, 5
+  index: -1
+_0017_zuzhou_00018
+  rotate: true
+  xy: 499, 674
+  size: 111, 239
+  orig: 121, 268
+  offset: 5, 12
+  index: -1
+_0018_zuzhou_00016
+  rotate: false
+  xy: 118, 20
+  size: 94, 214
+  orig: 121, 268
+  offset: 21, 45
+  index: -1
+_0019_zuzhou_00014
+  rotate: true
+  xy: 665, 107
+  size: 98, 96
+  orig: 121, 268
+  offset: 17, 159
+  index: -1
+_0020_zuzhou_00012
+  rotate: false
+  xy: 428, 239
+  size: 101, 91
+  orig: 121, 268
+  offset: 14, 163
+  index: -1
+_0021_zuzhou_00010
+  rotate: false
+  xy: 222, 236
+  size: 104, 94
+  orig: 121, 268
+  offset: 11, 158
+  index: -1
+_0022_zuzhou_00008
+  rotate: true
+  xy: 447, 339
+  size: 105, 95
+  orig: 121, 268
+  offset: 10, 156
+  index: -1
+_0023_zuzhou_00006
+  rotate: true
+  xy: 567, 104
+  size: 101, 96
+  orig: 121, 268
+  offset: 14, 157
+  index: -1
+_0024_zuzhou_00004
+  rotate: true
+  xy: 567, 2
+  size: 100, 98
+  orig: 121, 268
+  offset: 15, 157
+  index: -1
+_0025_zuzhou_00002
+  rotate: true
+  xy: 328, 237
+  size: 93, 98
+  orig: 121, 268
+  offset: 21, 160
+  index: -1
+_0026_zuzhou_00001
+  rotate: false
+  xy: 683, 475
+  size: 84, 76
+  orig: 121, 268
+  offset: 30, 171
+  index: -1

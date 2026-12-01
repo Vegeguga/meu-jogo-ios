@@ -1,0 +1,146 @@
+
+fullskill180007_1.png
+size: 976,992
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk2 (1)
+  rotate: true
+  xy: 590, 40
+  size: 124, 186
+  orig: 922, 576
+  offset: 339, 382
+  index: -1
+atk2 (10)
+  rotate: false
+  xy: 1, 615
+  size: 264, 376
+  orig: 922, 576
+  offset: 453, 0
+  index: -1
+atk2 (11)
+  rotate: false
+  xy: 1, 48
+  size: 269, 204
+  orig: 922, 576
+  offset: 453, 0
+  index: -1
+atk2 (12)
+  rotate: false
+  xy: 266, 787
+  size: 303, 204
+  orig: 922, 576
+  offset: 451, 0
+  index: -1
+atk2 (13)
+  rotate: false
+  xy: 570, 791
+  size: 295, 200
+  orig: 922, 576
+  offset: 441, 0
+  index: -1
+atk2 (14)
+  rotate: true
+  xy: 266, 461
+  size: 325, 179
+  orig: 922, 576
+  offset: 419, 0
+  index: -1
+atk2 (15)
+  rotate: true
+  xy: 610, 480
+  size: 310, 176
+  orig: 922, 576
+  offset: 436, 0
+  index: -1
+atk2 (17)
+  rotate: true
+  xy: 787, 477
+  size: 313, 147
+  orig: 922, 576
+  offset: 434, 0
+  index: -1
+atk2 (2)
+  rotate: true
+  xy: 590, 165
+  size: 145, 268
+  orig: 922, 576
+  offset: 355, 302
+  index: -1
+atk2 (3)
+  rotate: true
+  xy: 584, 311
+  size: 151, 284
+  orig: 922, 576
+  offset: 379, 245
+  index: -1
+atk2 (4)
+  rotate: true
+  xy: 271, 148
+  size: 154, 318
+  orig: 922, 576
+  offset: 407, 185
+  index: -1
+atk2 (5)
+  rotate: true
+  xy: 271, 1
+  size: 146, 293
+  orig: 922, 576
+  offset: 441, 118
+  index: -1
+atk2 (6)
+  rotate: true
+  xy: 266, 303
+  size: 157, 317
+  orig: 922, 576
+  offset: 459, 58
+  index: -1
+atk2 (7)
+  rotate: false
+  xy: 446, 463
+  size: 163, 323
+  orig: 922, 576
+  offset: 462, 65
+  index: -1
+atk2 (9)
+  rotate: false
+  xy: 1, 253
+  size: 264, 361
+  orig: 922, 576
+  offset: 453, 0
+  index: -1
+ggg_00018
+  rotate: true
+  xy: 1, 21
+  size: 26, 205
+  orig: 26, 210
+  offset: 0, 0
+  index: -1
+tx2/02_00025
+  rotate: true
+  xy: 869, 346
+  size: 130, 73
+  orig: 461, 288
+  offset: 228, 0
+  index: -1
+tx2/02_00026
+  rotate: true
+  xy: 866, 855
+  size: 136, 96
+  orig: 461, 288
+  offset: 226, 0
+  index: -1
+tx2/02_00027
+  rotate: true
+  xy: 777, 28
+  size: 136, 114
+  orig: 461, 288
+  offset: 226, 0
+  index: -1
+tx2/02_00028
+  rotate: true
+  xy: 859, 174
+  size: 136, 116
+  orig: 461, 288
+  offset: 226, 0
+  index: -1

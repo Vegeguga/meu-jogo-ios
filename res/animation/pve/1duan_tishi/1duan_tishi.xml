@@ -1,0 +1,44 @@
+<skeleton name="1duan_tishi" frameRate="24" version="2.2">
+ <armatures>
+  <armature name="1duan_tishi">
+   <b name="图层 5" x="-0.05" y="-0.25" kX="0" kY="0" cX="1" cY="1" pX="35.5" pY="35" z="0">
+    <d name="1duan_tishi_2876" pX="0" pY="0"/>
+   </b>
+   <b name="pve_1duanjinengkuang.png" x="0" y="0" kX="0" kY="0" cX="0.8" cY="0.8" pX="0" pY="0" z="1">
+    <d name="1duan_tishi_49419" pX="35.5" pY="35"/>
+   </b>
+   <b name="pve_1duanjinengkuang.png_0" x="0" y="0" kX="0" kY="0" cX="0.8" cY="0.8" pX="0" pY="0" z="1">
+    <d name="1duan_tishi_49419" pX="35.5" pY="35"/>
+   </b>
+  </armature>
+ </armatures>
+ <animations>
+  <animation name="1duan_tishi">
+   <mov name="mv" dr="45" to="0" drTW="45" lp="1" twE="NaN">
+    <b name="图层 5" sc="1" dl="0">
+     <f x="-0.05" y="-0.25" cocos2d_x="-35.55" cocos2d_y="-35.25" kX="0" kY="0" cX="1" cY="1" pX="35.5" pY="35" z="0" dI="0" dr="45"/>
+    </b>
+    <b name="pve_1duanjinengkuang.png" sc="1" dl="0">
+     <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="0.8" cY="0.8" pX="0" pY="0" z="1" dI="0" twE="0" dr="14"/>
+     <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1.2" cY="1.2" pX="0" pY="0" z="1" dI="0" twE="0" dr="10"/>
+     <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1.5" cY="1.5" pX="0" pY="0" z="1" dI="0" dr="1">
+      <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+     </f>
+     <f dr="20" dI="-1"/>
+    </b>
+    <b name="pve_1duanjinengkuang.png_0" sc="1" dl="0">
+     <f dr="20" dI="-1"/>
+     <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="0.8" cY="0.8" pX="0" pY="0" z="1" dI="0" twE="0" dr="14"/>
+     <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1.2" cY="1.2" pX="0" pY="0" z="1" dI="0" twE="0" dr="10"/>
+     <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1.5" cY="1.5" pX="0" pY="0" z="1" dI="0" dr="1">
+      <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+     </f>
+    </b>
+   </mov>
+  </animation>
+ </animations>
+ <TextureAtlas name="1duan_tishi" width="128" height="256">
+  <SubTexture name="1duan_tishi_49419" width="71" height="70" cocos2d_pX="35.5" cocos2d_pY="35" x="0" y="72"/>
+  <SubTexture name="1duan_tishi_2876" width="71" height="70" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+ </TextureAtlas>
+</skeleton>

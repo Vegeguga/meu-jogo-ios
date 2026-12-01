@@ -1,0 +1,41 @@
+
+be170008.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoliang/erhjjj_00012
+  rotate: false
+  xy: 396, 157
+  size: 97, 96
+  orig: 220, 220
+  offset: 55, 52
+  index: -1
+daoliang/erhjjj_00013
+  rotate: false
+  xy: 286, 146
+  size: 108, 107
+  orig: 220, 220
+  offset: 51, 46
+  index: -1
+daoliang/erhjjj_00014
+  rotate: false
+  xy: 153, 130
+  size: 131, 123
+  orig: 220, 220
+  offset: 41, 38
+  index: -1
+daoliang/erhjjj_00015
+  rotate: false
+  xy: 2, 118
+  size: 149, 135
+  orig: 220, 220
+  offset: 31, 30
+  index: -1
+daoliang/erhjjj_00016
+  rotate: false
+  xy: 2, 2
+  size: 127, 114
+  orig: 220, 220
+  offset: 44, 44
+  index: -1

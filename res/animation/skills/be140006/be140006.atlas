@@ -1,0 +1,90 @@
+
+be140006.png
+size: 511,165
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/_0001_shouji_00022
+  rotate: true
+  xy: 461, 18
+  size: 69, 48
+  orig: 100, 81
+  offset: 13, 5
+  index: -1
+images/_0002_shouji_00020
+  rotate: true
+  xy: 388, 2
+  size: 78, 71
+  orig: 100, 81
+  offset: 11, 4
+  index: -1
+images/_0003_shouji_00018
+  rotate: false
+  xy: 407, 89
+  size: 78, 74
+  orig: 100, 81
+  offset: 11, 3
+  index: -1
+images/_0004_shouji_00016
+  rotate: false
+  xy: 308, 5
+  size: 78, 75
+  orig: 100, 81
+  offset: 10, 3
+  index: -1
+images/_0005_shouji_00014
+  rotate: false
+  xy: 104, 4
+  size: 100, 78
+  orig: 100, 81
+  offset: 0, 3
+  index: -1
+images/_0006_shouji_00012
+  rotate: false
+  xy: 2, 84
+  size: 100, 79
+  orig: 100, 81
+  offset: 0, 2
+  index: -1
+images/_0007_shouji_00010
+  rotate: false
+  xy: 206, 85
+  size: 100, 78
+  orig: 100, 81
+  offset: 0, 2
+  index: -1
+images/_0008_shouji_00008
+  rotate: false
+  xy: 206, 5
+  size: 100, 78
+  orig: 100, 81
+  offset: 0, 2
+  index: -1
+images/_0009_shouji_00006
+  rotate: false
+  xy: 2, 3
+  size: 100, 79
+  orig: 100, 81
+  offset: 0, 0
+  index: -1
+images/_0010_shouji_00004
+  rotate: false
+  xy: 104, 84
+  size: 100, 79
+  orig: 100, 81
+  offset: 0, 0
+  index: -1
+images/_0011_shouji_00002
+  rotate: false
+  xy: 308, 82
+  size: 97, 81
+  orig: 100, 81
+  offset: 2, 0
+  index: -1
+images/_0012_shouji_00000
+  rotate: false
+  xy: 308, 82
+  size: 97, 81
+  orig: 100, 81
+  offset: 2, 0
+  index: -1

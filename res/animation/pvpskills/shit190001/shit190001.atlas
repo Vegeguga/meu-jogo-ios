@@ -1,0 +1,55 @@
+
+shit190001.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/019cr_1
+  rotate: false
+  xy: 737, 236
+  size: 76, 18
+  orig: 77, 21
+  offset: 1, 2
+  index: -1
+images/019sk_2
+  rotate: false
+  xy: 2, 78
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+images/1/pskill11160001
+  rotate: false
+  xy: 566, 2
+  size: 152, 119
+  orig: 210, 175
+  offset: 8, 32
+  index: -1
+images/1/pskill11160002
+  rotate: false
+  xy: 566, 123
+  size: 169, 131
+  orig: 210, 175
+  offset: 5, 32
+  index: -1
+images/1/pskill11160003
+  rotate: false
+  xy: 392, 118
+  size: 172, 136
+  orig: 210, 175
+  offset: 10, 25
+  index: -1
+images/1/pskill11160004
+  rotate: false
+  xy: 2, 101
+  size: 199, 153
+  orig: 210, 175
+  offset: 10, 9
+  index: -1
+images/1/pskill11160005
+  rotate: false
+  xy: 203, 104
+  size: 187, 150
+  orig: 210, 175
+  offset: 20, 11
+  index: -1

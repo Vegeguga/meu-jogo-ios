@@ -1,0 +1,13 @@
+<TextureAtlas name="yanwu" imagePath="texture.png">
+ <SubTexture name="yanwu_76899" x="140" y="111" width="138" height="109"/>
+ <SubTexture name="yanwu_11863" x="280" y="111" width="138" height="109"/>
+ <SubTexture name="yanwu_32249" x="0" y="111" width="138" height="109"/>
+ <SubTexture name="yanwu_34007" x="140" y="333" width="138" height="109"/>
+ <SubTexture name="yanwu_52424" x="0" y="222" width="138" height="109"/>
+ <SubTexture name="yanwu_16951" x="280" y="222" width="138" height="109"/>
+ <SubTexture name="yanwu_11078" x="140" y="0" width="138" height="109"/>
+ <SubTexture name="yanwu_42195" x="0" y="0" width="138" height="109"/>
+ <SubTexture name="yanwu_83794" x="280" y="0" width="138" height="109"/>
+ <SubTexture name="yanwu_39276" x="0" y="333" width="138" height="109"/>
+ <SubTexture name="yanwu_51113" x="140" y="222" width="138" height="109"/>
+</TextureAtlas>

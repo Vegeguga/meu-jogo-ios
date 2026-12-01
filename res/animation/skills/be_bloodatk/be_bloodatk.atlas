@@ -1,0 +1,111 @@
+
+be_bloodatk.png
+size: 1008,434
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk (1)
+  rotate: true
+  xy: 941, 3
+  size: 75, 65
+  orig: 287, 212
+  offset: 98, 88
+  index: -1
+atk (10)
+  rotate: true
+  xy: 174, 168
+  size: 264, 171
+  orig: 287, 212
+  offset: 23, 6
+  index: -1
+atk (11)
+  rotate: true
+  xy: 2, 5
+  size: 144, 192
+  orig: 287, 212
+  offset: 52, 11
+  index: -1
+atk (12)
+  rotate: true
+  xy: 726, 4
+  size: 154, 141
+  orig: 287, 212
+  offset: 70, 6
+  index: -1
+atk (13)
+  rotate: true
+  xy: 702, 296
+  size: 136, 187
+  orig: 287, 212
+  offset: 66, 13
+  index: -1
+atk (14)
+  rotate: false
+  xy: 552, 247
+  size: 148, 185
+  orig: 287, 212
+  offset: 55, 12
+  index: -1
+atk (15)
+  rotate: false
+  xy: 726, 160
+  size: 163, 134
+  orig: 287, 212
+  offset: 64, 13
+  index: -1
+atk (2)
+  rotate: true
+  xy: 869, 2
+  size: 76, 70
+  orig: 287, 212
+  offset: 97, 86
+  index: -1
+atk (3)
+  rotate: false
+  xy: 420, 17
+  size: 164, 197
+  orig: 287, 212
+  offset: 53, 15
+  index: -1
+atk (4)
+  rotate: false
+  xy: 196, 4
+  size: 222, 162
+  orig: 287, 212
+  offset: 24, 0
+  index: -1
+atk (5)
+  rotate: true
+  xy: 891, 80
+  size: 168, 110
+  orig: 287, 212
+  offset: 52, 35
+  index: -1
+atk (6)
+  rotate: true
+  xy: 586, 49
+  size: 196, 138
+  orig: 287, 212
+  offset: 44, 13
+  index: -1
+atk (7)
+  rotate: true
+  xy: 891, 250
+  size: 182, 114
+  orig: 287, 212
+  offset: 44, 45
+  index: -1
+atk (8)
+  rotate: true
+  xy: 347, 216
+  size: 216, 203
+  orig: 287, 212
+  offset: 27, 5
+  index: -1
+atk (9)
+  rotate: true
+  xy: 2, 151
+  size: 281, 170
+  orig: 287, 212
+  offset: 0, 3
+  index: -1

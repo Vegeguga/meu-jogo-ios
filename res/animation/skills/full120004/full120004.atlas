@@ -1,0 +1,55 @@
+
+full120004.png
+size: 317,279
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1204-f1
+  rotate: false
+  xy: 2, 148
+  size: 204, 129
+  orig: 210, 140
+  offset: 3, 9
+  index: -1
+1204-f2
+  rotate: true
+  xy: 122, 42
+  size: 104, 103
+  orig: 105, 105
+  offset: 1, 0
+  index: -1
+1204_f00010001
+  rotate: false
+  xy: 227, 74
+  size: 88, 88
+  orig: 140, 140
+  offset: 0, 11
+  index: -1
+1204_f00010002
+  rotate: false
+  xy: 2, 30
+  size: 118, 116
+  orig: 140, 140
+  offset: 1, 15
+  index: -1
+1204_f00010003
+  rotate: true
+  xy: 208, 164
+  size: 113, 105
+  orig: 140, 140
+  offset: 18, 31
+  index: -1
+1204_f00010004
+  rotate: false
+  xy: 227, 4
+  size: 75, 68
+  orig: 140, 140
+  offset: 60, 72
+  index: -1
+1204_f00010005
+  rotate: false
+  xy: 122, 2
+  size: 46, 38
+  orig: 140, 140
+  offset: 93, 102
+  index: -1

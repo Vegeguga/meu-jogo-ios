@@ -1,0 +1,28 @@
+<dragonBones name="pvpmv_1" frameRate="30" version="2.3">
+ <armature name="pvpmv_1">
+  <bone name="v">
+   <transform x="-576" y="-360" skX="0" skY="0" scX="-4" scY="4"/>
+  </bone>
+  <skin name="default">
+   <slot name="v" parent="v" z="0">
+    <display name="pvpmv_1_6486" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="144" pY="90"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="33" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="v" scale="1" offset="0">
+    <frame z="0" duration="28">
+     <transform x="-576" y="-360" skX="0" skY="0" scX="-4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="0" y="0" skX="0" skY="0" scX="-4" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="-4" scY="4" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

@@ -1,0 +1,21 @@
+<skeleton name="atk_range" frameRate="30" version="2.1">
+  <armatures>
+    <armature name="atkRangeMv">
+      <b name="图层 1" x="0" y="0" kX="0" kY="0" cX="1" cY="1" pX="129.5" pY="129.5" z="0">
+        <d name="atkrangeMap" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="atkRangeMv">
+      <mov name="mv" dr="2" to="6" drTW="10" lp="1" twE="2">
+        <b name="图层 1" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="-129.5" cocos2d_y="-129.5" kX="0" kY="0" cX="1" cY="1" pX="129.5" pY="129.5" z="0" dI="0" dr="2"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="atk_range" width="512" height="512">
+    <SubTexture name="atkrangeMap" width="259" height="259" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

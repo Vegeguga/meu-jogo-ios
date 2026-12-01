@@ -1,0 +1,39 @@
+<skeleton name="guang" frameRate="30" version="2.1">
+ <armatures>
+  <armature name="guang">
+   <b name="Layer 1" x="0" y="-87" kX="0" kY="0" cX="1" cY="1" pX="90" pY="125" z="0">
+    <d name="g_68835" pX="0" pY="0"/>
+    <d name="g_25453" pX="0" pY="0"/>
+    <d name="g_20102" pX="0" pY="0"/>
+    <d name="g_41648" pX="0" pY="0"/>
+    <d name="g_93102" pX="0" pY="0"/>
+    <d name="g_96299" pX="0" pY="0"/>
+    <d name="g_34242" pX="0" pY="0"/>
+   </b>
+  </armature>
+ </armatures>
+ <animations>
+  <animation name="guang">
+   <mov name="mv" dr="14" to="0" drTW="14" lp="0" twE="NaN">
+    <b name="Layer 1" sc="1" dl="0">
+     <f x="0" y="-87" cocos2d_x="-90" cocos2d_y="-212" kX="0" kY="0" cX="1" cY="1" pX="90" pY="125" z="0" dI="0" dr="2"/>
+     <f x="0" y="-87" cocos2d_x="-90" cocos2d_y="-212" kX="0" kY="0" cX="1" cY="1" pX="90" pY="125" z="0" dI="1" dr="2"/>
+     <f x="0" y="-87" cocos2d_x="-90" cocos2d_y="-212" kX="0" kY="0" cX="1" cY="1" pX="90" pY="125" z="0" dI="2" dr="2"/>
+     <f x="0" y="-87" cocos2d_x="-90" cocos2d_y="-212" kX="0" kY="0" cX="1" cY="1" pX="90" pY="125" z="0" dI="3" dr="2"/>
+     <f x="0" y="-87" cocos2d_x="-90" cocos2d_y="-212" kX="0" kY="0" cX="1" cY="1" pX="90" pY="125" z="0" dI="4" dr="2"/>
+     <f x="0" y="-87" cocos2d_x="-90" cocos2d_y="-212" kX="0" kY="0" cX="1" cY="1" pX="90" pY="125" z="0" dI="5" dr="2"/>
+     <f x="0" y="-87" cocos2d_x="-90" cocos2d_y="-212" kX="0" kY="0" cX="1" cY="1" pX="90" pY="125" z="0" dI="6" dr="2"/>
+    </b>
+   </mov>
+  </animation>
+ </animations>
+ <TextureAtlas name="guang" width="1024" height="512">
+  <SubTexture name="g_34242" width="180" height="250" cocos2d_pX="0" cocos2d_pY="0" x="0" y="252"/>
+  <SubTexture name="g_96299" width="180" height="250" cocos2d_pX="0" cocos2d_pY="0" x="364" y="0"/>
+  <SubTexture name="g_93102" width="180" height="250" cocos2d_pX="0" cocos2d_pY="0" x="182" y="252"/>
+  <SubTexture name="g_41648" width="180" height="250" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  <SubTexture name="g_20102" width="180" height="250" cocos2d_pX="0" cocos2d_pY="0" x="182" y="0"/>
+  <SubTexture name="g_25453" width="180" height="250" cocos2d_pX="0" cocos2d_pY="0" x="546" y="0"/>
+  <SubTexture name="g_68835" width="180" height="250" cocos2d_pX="0" cocos2d_pY="0" x="728" y="0"/>
+ </TextureAtlas>
+</skeleton>

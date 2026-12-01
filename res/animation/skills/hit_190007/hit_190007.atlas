@@ -1,0 +1,13 @@
+
+hit_190007.png
+size: 64,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+45
+  rotate: false
+  xy: 2, 2
+  size: 29, 214
+  orig: 29, 214
+  offset: 0, 0
+  index: -1

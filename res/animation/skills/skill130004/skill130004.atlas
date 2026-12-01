@@ -1,0 +1,139 @@
+
+skill130004.png
+size: 994,665
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao/01_00001
+  rotate: true
+  xy: 676, 213
+  size: 42, 27
+  orig: 550, 400
+  offset: 264, 176
+  index: -1
+bao/01_00002
+  rotate: false
+  xy: 617, 212
+  size: 59, 43
+  orig: 550, 400
+  offset: 256, 176
+  index: -1
+bao/01_00003
+  rotate: true
+  xy: 848, 61
+  size: 98, 82
+  orig: 550, 400
+  offset: 238, 166
+  index: -1
+bao/01_00004
+  rotate: false
+  xy: 703, 156
+  size: 131, 99
+  orig: 550, 400
+  offset: 221, 163
+  index: -1
+bao/01_00005
+  rotate: false
+  xy: 687, 33
+  size: 161, 123
+  orig: 550, 400
+  offset: 206, 162
+  index: -1
+bao/01_00006
+  rotate: true
+  xy: 834, 210
+  size: 185, 137
+  orig: 550, 400
+  offset: 192, 162
+  index: -1
+bao/01_00007
+  rotate: true
+  xy: 549, 5
+  size: 206, 138
+  orig: 550, 400
+  offset: 182, 176
+  index: -1
+bing/01_00008
+  rotate: false
+  xy: 834, 472
+  size: 152, 193
+  orig: 1152, 720
+  offset: 488, 290
+  index: -1
+bingzha/01_00021
+  rotate: true
+  xy: 848, 2
+  size: 59, 40
+  orig: 550, 400
+  offset: 259, 199
+  index: -1
+bingzha/01_00022
+  rotate: true
+  xy: 930, 15
+  size: 76, 45
+  orig: 550, 400
+  offset: 251, 200
+  index: -1
+bingzha/01_00023
+  rotate: false
+  xy: 834, 159
+  size: 96, 51
+  orig: 550, 400
+  offset: 239, 194
+  index: -1
+bingzha/01_00024
+  rotate: true
+  xy: 930, 91
+  size: 119, 64
+  orig: 550, 400
+  offset: 225, 181
+  index: -1
+bingzha/01_00025
+  rotate: false
+  xy: 834, 395
+  size: 142, 77
+  orig: 550, 400
+  offset: 211, 168
+  index: -1
+di/01_00003
+  rotate: true
+  xy: 415, 211
+  size: 454, 202
+  orig: 1152, 720
+  offset: 347, 219
+  index: -1
+di/01_00004
+  rotate: true
+  xy: 210, 211
+  size: 454, 205
+  orig: 1152, 720
+  offset: 350, 218
+  index: -1
+di/01_00005
+  rotate: true
+  xy: 0, 211
+  size: 454, 210
+  orig: 1152, 720
+  offset: 349, 216
+  index: -1
+di/01_00006
+  rotate: false
+  xy: 0, 0
+  size: 444, 211
+  orig: 1152, 720
+  offset: 351, 218
+  index: -1
+di/01_00007
+  rotate: true
+  xy: 617, 255
+  size: 410, 217
+  orig: 1152, 720
+  offset: 355, 215
+  index: -1
+yinzi/01_00021
+  rotate: true
+  xy: 444, 2
+  size: 209, 105
+  orig: 1152, 720
+  offset: 449, 248
+  index: -1

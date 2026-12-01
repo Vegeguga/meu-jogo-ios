@@ -1,0 +1,20 @@
+
+ui_nangua_eff2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 218, 196
+  orig: 218, 196
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 222, 99
+  size: 117, 99
+  orig: 117, 99
+  offset: 0, 0
+  index: -1

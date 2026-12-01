@@ -1,0 +1,159 @@
+
+skill130006.png
+size: 911,850
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5_00000
+  rotate: false
+  xy: 2, 638
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00001
+  rotate: false
+  xy: 2, 426
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00002
+  rotate: false
+  xy: 305, 638
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00003
+  rotate: false
+  xy: 2, 214
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00004
+  rotate: false
+  xy: 305, 426
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00005
+  rotate: false
+  xy: 608, 638
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00006
+  rotate: false
+  xy: 2, 2
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00007
+  rotate: false
+  xy: 305, 214
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00008
+  rotate: false
+  xy: 608, 426
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00009
+  rotate: false
+  xy: 305, 2
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00010
+  rotate: false
+  xy: 608, 214
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00011
+  rotate: false
+  xy: 608, 2
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+
+skill1300062.png
+size: 911,638
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5_00012
+  rotate: false
+  xy: 2, 426
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00013
+  rotate: false
+  xy: 2, 214
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00014
+  rotate: false
+  xy: 305, 426
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00015
+  rotate: false
+  xy: 608, 426
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00016
+  rotate: false
+  xy: 2, 2
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00017
+  rotate: false
+  xy: 305, 214
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00018
+  rotate: false
+  xy: 608, 214
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00019
+  rotate: false
+  xy: 305, 2
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1
+5_00020
+  rotate: false
+  xy: 608, 2
+  size: 301, 210
+  orig: 301, 210
+  offset: 0, 0
+  index: -1

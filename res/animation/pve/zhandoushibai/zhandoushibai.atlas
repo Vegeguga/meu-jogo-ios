@@ -1,0 +1,146 @@
+
+zhandoushibai.png
+size: 988,899
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shibai(1)
+  rotate: false
+  xy: 499, 390
+  size: 269, 139
+  orig: 282, 187
+  offset: 4, 39
+  index: -1
+shibai(10)
+  rotate: false
+  xy: 2, 151
+  size: 245, 185
+  orig: 282, 187
+  offset: 16, 2
+  index: -1
+shibai(11)
+  rotate: false
+  xy: 2, 338
+  size: 246, 185
+  orig: 282, 187
+  offset: 15, 2
+  index: -1
+shibai(12)
+  rotate: false
+  xy: 251, 525
+  size: 246, 185
+  orig: 282, 187
+  offset: 15, 2
+  index: -1
+shibai(13)
+  rotate: false
+  xy: 500, 712
+  size: 246, 185
+  orig: 282, 187
+  offset: 15, 2
+  index: -1
+shibai(14)
+  rotate: false
+  xy: 2, 712
+  size: 247, 185
+  orig: 282, 187
+  offset: 14, 2
+  index: -1
+shibai(15)
+  rotate: false
+  xy: 2, 525
+  size: 247, 185
+  orig: 282, 187
+  offset: 14, 2
+  index: -1
+shibai(16)
+  rotate: false
+  xy: 251, 712
+  size: 247, 185
+  orig: 282, 187
+  offset: 14, 2
+  index: -1
+shibai(17)
+  rotate: false
+  xy: 499, 531
+  size: 239, 179
+  orig: 282, 187
+  offset: 18, 6
+  index: -1
+shibai(18)
+  rotate: false
+  xy: 748, 718
+  size: 238, 179
+  orig: 282, 187
+  offset: 18, 6
+  index: -1
+shibai(19)
+  rotate: false
+  xy: 773, 278
+  size: 201, 157
+  orig: 282, 187
+  offset: 36, 10
+  index: -1
+shibai(2)
+  rotate: false
+  xy: 497, 247
+  size: 274, 141
+  orig: 282, 187
+  offset: 3, 37
+  index: -1
+shibai(3)
+  rotate: true
+  xy: 770, 437
+  size: 279, 140
+  orig: 282, 187
+  offset: 2, 36
+  index: -1
+shibai(4)
+  rotate: false
+  xy: 546, 104
+  size: 282, 141
+  orig: 282, 187
+  offset: 0, 34
+  index: -1
+shibai(5)
+  rotate: false
+  xy: 264, 41
+  size: 280, 142
+  orig: 282, 187
+  offset: 1, 32
+  index: -1
+shibai(6)
+  rotate: true
+  xy: 830, 2
+  size: 274, 141
+  orig: 282, 187
+  offset: 3, 31
+  index: -1
+shibai(7)
+  rotate: false
+  xy: 2, 5
+  size: 260, 144
+  orig: 282, 187
+  offset: 9, 27
+  index: -1
+shibai(8)
+  rotate: false
+  xy: 249, 185
+  size: 244, 151
+  orig: 282, 187
+  offset: 16, 19
+  index: -1
+shibai(9)
+  rotate: false
+  xy: 250, 338
+  size: 245, 185
+  orig: 282, 187
+  offset: 16, 2
+  index: -1
+zdsss
+  rotate: true
+  xy: 912, 563
+  size: 153, 42
+  orig: 153, 42
+  offset: 0, 0
+  index: -1

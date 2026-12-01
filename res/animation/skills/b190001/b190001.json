@@ -1,0 +1,1 @@
+{"skeleton":{"hash":"CnjhJ0/WHdzEjHT1q6LgkcAaMT8","spine":"2.1.27","width":0,"height":0},"bones":[{"name":"root","flipX":true}],"slots":[{"name":"images/190001atk1_ar","bone":"root","attachment":"images/190001atk1_ar"}],"skins":{"default":{"images/190001atk1_ar":{"images/190001atk1_ar":{"scaleX":0.252,"scaleY":0.252,"width":194,"height":19}}}},"animations":{"mv":{}}}

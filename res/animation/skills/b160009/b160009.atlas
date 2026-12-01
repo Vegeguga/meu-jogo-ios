@@ -1,0 +1,181 @@
+
+b160009.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/zidan/g_0000
+  rotate: true
+  xy: 177, 201
+  size: 189, 171
+  orig: 205, 205
+  offset: 10, 17
+  index: -1
+effect/zidan/g_0001
+  rotate: true
+  xy: 178, 10
+  size: 189, 171
+  orig: 205, 205
+  offset: 10, 17
+  index: -1
+effect/zidan/g_0002
+  rotate: true
+  xy: 2, 2
+  size: 189, 174
+  orig: 205, 205
+  offset: 10, 17
+  index: -1
+effect/zidan/g_0003
+  rotate: true
+  xy: 370, 388
+  size: 189, 174
+  orig: 205, 205
+  offset: 10, 18
+  index: -1
+effect/zidan/g_0004
+  rotate: false
+  xy: 350, 212
+  size: 189, 174
+  orig: 205, 205
+  offset: 10, 18
+  index: -1
+effect/zidan/g_0005
+  rotate: false
+  xy: 2, 754
+  size: 197, 180
+  orig: 205, 205
+  offset: 6, 14
+  index: -1
+effect/zidan/g_0006
+  rotate: false
+  xy: 2, 572
+  size: 197, 180
+  orig: 205, 205
+  offset: 6, 14
+  index: -1
+effect/zidan/g_0007
+  rotate: false
+  xy: 201, 756
+  size: 196, 178
+  orig: 205, 205
+  offset: 6, 14
+  index: -1
+effect/zidan/g_0008
+  rotate: false
+  xy: 2, 392
+  size: 196, 178
+  orig: 205, 205
+  offset: 6, 14
+  index: -1
+effect/zidan/g_0009
+  rotate: false
+  xy: 399, 761
+  size: 197, 173
+  orig: 205, 205
+  offset: 6, 14
+  index: -1
+effect/zidan/g_0010
+  rotate: true
+  xy: 2, 193
+  size: 197, 173
+  orig: 205, 205
+  offset: 6, 14
+  index: -1
+effect/zidan/g_0011
+  rotate: false
+  xy: 792, 764
+  size: 192, 170
+  orig: 205, 205
+  offset: 9, 16
+  index: -1
+effect/zidan/g_0012
+  rotate: false
+  xy: 598, 763
+  size: 192, 171
+  orig: 205, 205
+  offset: 9, 16
+  index: -1
+effect/zidan/g_0013
+  rotate: false
+  xy: 201, 579
+  size: 194, 175
+  orig: 205, 205
+  offset: 8, 15
+  index: -1
+effect/zidan/g_0014
+  rotate: false
+  xy: 351, 38
+  size: 187, 172
+  orig: 205, 205
+  offset: 12, 18
+  index: -1
+effect/zidan/g_0015
+  rotate: false
+  xy: 399, 587
+  size: 187, 172
+  orig: 205, 205
+  offset: 12, 18
+  index: -1
+effect/zidan/g_0016
+  rotate: true
+  xy: 755, 590
+  size: 171, 169
+  orig: 205, 205
+  offset: 20, 19
+  index: -1
+effect/zidan/g_0017
+  rotate: false
+  xy: 546, 240
+  size: 171, 167
+  orig: 205, 205
+  offset: 20, 21
+  index: -1
+effect/zidan/g_0018
+  rotate: true
+  xy: 719, 238
+  size: 169, 163
+  orig: 205, 205
+  offset: 22, 25
+  index: -1
+effect/zidan/g_0019
+  rotate: false
+  xy: 714, 70
+  size: 169, 166
+  orig: 205, 205
+  offset: 22, 22
+  index: -1
+effect/zidan/g_0020
+  rotate: true
+  xy: 588, 587
+  size: 172, 165
+  orig: 205, 205
+  offset: 18, 22
+  index: -1
+effect/zidan/g_0021
+  rotate: false
+  xy: 541, 72
+  size: 171, 166
+  orig: 205, 205
+  offset: 18, 21
+  index: -1
+effect/zidan/g_0022
+  rotate: true
+  xy: 546, 409
+  size: 176, 166
+  orig: 205, 205
+  offset: 15, 21
+  index: -1
+effect/zidan/g_0023
+  rotate: true
+  xy: 714, 409
+  size: 176, 166
+  orig: 205, 205
+  offset: 15, 21
+  index: -1
+effect/zidan/g_0024
+  rotate: true
+  xy: 201, 392
+  size: 185, 167
+  orig: 205, 205
+  offset: 12, 18
+  index: -1

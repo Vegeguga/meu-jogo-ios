@@ -1,0 +1,34 @@
+
+be_zbeatk1.png
+size: 896,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baokai_0000_shouji_00021.png
+  rotate: false
+  xy: 2, 8
+  size: 237, 170
+  orig: 237, 176
+  offset: 0, 0
+  index: -1
+baokai_0001_shouji_00022.png
+  rotate: false
+  xy: 463, 2
+  size: 211, 176
+  orig: 237, 176
+  offset: 16, 0
+  index: -1
+baokai_0002_shouji_00023.png
+  rotate: false
+  xy: 241, 5
+  size: 220, 173
+  orig: 237, 176
+  offset: 11, 2
+  index: -1
+baokai_0003_shouji_00024.png
+  rotate: false
+  xy: 676, 13
+  size: 218, 165
+  orig: 237, 176
+  offset: 15, 10
+  index: -1

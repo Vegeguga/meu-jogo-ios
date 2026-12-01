@@ -1,0 +1,146 @@
+
+skill110003.png
+size: 852,450
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill-fff_0000_skill_00000.png
+  rotate: false
+  xy: 760, 323
+  size: 45, 58
+  orig: 154, 161
+  offset: 57, 51
+  index: -1
+skill-fff_0003_skill_00003.png
+  rotate: false
+  xy: 760, 383
+  size: 51, 65
+  orig: 154, 161
+  offset: 52, 45
+  index: -1
+skill-fff_0006_skill_00006.png
+  rotate: false
+  xy: 717, 24
+  size: 133, 140
+  orig: 154, 161
+  offset: 10, 6
+  index: -1
+skill-fff_0009_skill_00009.png
+  rotate: false
+  xy: 575, 21
+  size: 140, 143
+  orig: 154, 161
+  offset: 7, 3
+  index: -1
+skill-fff_0012_skill_00012.png
+  rotate: true
+  xy: 452, 166
+  size: 140, 147
+  orig: 154, 161
+  offset: 7, 2
+  index: -1
+skill-fff_0015_skill_00015.png
+  rotate: false
+  xy: 144, 146
+  size: 139, 146
+  orig: 154, 161
+  offset: 9, 3
+  index: -1
+skill-fff_0018_skill_00018.png
+  rotate: true
+  xy: 609, 308
+  size: 140, 149
+  orig: 154, 161
+  offset: 7, 2
+  index: -1
+skill-fff_0021_skill_00021.png
+  rotate: true
+  xy: 457, 308
+  size: 140, 150
+  orig: 154, 161
+  offset: 7, 3
+  index: -1
+skill-fff_0024_skill_00024.png
+  rotate: false
+  xy: 433, 20
+  size: 140, 144
+  orig: 154, 161
+  offset: 7, 3
+  index: -1
+skill-fff_0027_skill_00027.png
+  rotate: false
+  xy: 2, 294
+  size: 148, 154
+  orig: 154, 161
+  offset: 6, 3
+  index: -1
+skill-fff_0030_skill_00030.png
+  rotate: false
+  xy: 2, 133
+  size: 140, 159
+  orig: 154, 161
+  offset: 7, 2
+  index: -1
+skill-fff_0033_skill_00033.png
+  rotate: true
+  xy: 301, 308
+  size: 140, 154
+  orig: 154, 161
+  offset: 7, 2
+  index: -1
+skill-fff_0036_skill_00036.png
+  rotate: true
+  xy: 301, 166
+  size: 140, 149
+  orig: 154, 161
+  offset: 7, 1
+  index: -1
+skill-fff_0039_skill_00039.png
+  rotate: false
+  xy: 152, 299
+  size: 147, 149
+  orig: 154, 161
+  offset: 7, 2
+  index: -1
+skill-fff_0042_skill_00042.png
+  rotate: false
+  xy: 144, 2
+  size: 140, 142
+  orig: 154, 161
+  offset: 7, 2
+  index: -1
+skill-fff_0045_skill_00045.png
+  rotate: true
+  xy: 601, 166
+  size: 140, 146
+  orig: 154, 161
+  offset: 7, 4
+  index: -1
+skill-fff_0048_skill_00048.png
+  rotate: false
+  xy: 286, 20
+  size: 145, 144
+  orig: 154, 161
+  offset: 9, 5
+  index: -1
+skill-fff_0051_skill_00051.png
+  rotate: false
+  xy: 2, 3
+  size: 134, 128
+  orig: 154, 161
+  offset: 0, 18
+  index: -1
+skill-fff_0054_skill_00054.png
+  rotate: false
+  xy: 749, 191
+  size: 94, 115
+  orig: 154, 161
+  offset: 16, 10
+  index: -1
+skill-fff_0057_skill_00057.png
+  rotate: false
+  xy: 807, 325
+  size: 43, 56
+  orig: 154, 161
+  offset: 57, 49
+  index: -1

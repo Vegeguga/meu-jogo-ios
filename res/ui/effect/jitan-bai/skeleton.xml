@@ -1,0 +1,93 @@
+<dragonBones name="jitan-bai" frameRate="24" version="2.3">
+ <armature name="jitan-bai">
+  <bone name="jitan-bai_0000_jitan-bai-(1).png.png">
+   <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="jitan-bai_0000_jitan-bai-(1).png.png" parent="jitan-bai_0000_jitan-bai-(1).png.png" z="0">
+    <display name="jitan-bai_32109" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_99701" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_50157" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_14711" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_5119" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_7914" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_93888" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_29331" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_95340" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_1693" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_98735" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_9578" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+    <display name="jitan-bai_56688" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="159" pY="112.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="25" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="jitan-bai_0000_jitan-bai-(1).png.png" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="2">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="1">
+     <transform x="-1" y="-50.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

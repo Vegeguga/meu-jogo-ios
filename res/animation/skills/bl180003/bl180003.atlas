@@ -1,0 +1,13 @@
+
+bl180003.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/tmkert_00000
+  rotate: false
+  xy: 2, 2
+  size: 261, 110
+  orig: 300, 150
+  offset: 31, 15
+  index: -1

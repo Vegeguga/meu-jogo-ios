@@ -1,0 +1,14 @@
+<TextureAtlas name="shengji" imagePath="texture.png">
+ <SubTexture name="元件 1" x="450" y="171" width="51" height="79"/>
+ <SubTexture name="元件 2" x="418" y="498" width="85" height="137"/>
+ <SubTexture name="元件 3" x="0" y="382" width="125" height="151"/>
+ <SubTexture name="元件 4" x="314" y="0" width="146" height="170"/>
+ <SubTexture name="元件 5" x="0" y="0" width="170" height="203"/>
+ <SubTexture name="元件 6" x="0" y="205" width="132" height="176"/>
+ <SubTexture name="元件 7" x="314" y="171" width="135" height="176"/>
+ <SubTexture name="元件 8" x="171" y="0" width="142" height="176"/>
+ <SubTexture name="元件 9" x="171" y="177" width="142" height="167"/>
+ <SubTexture name="元件 10" x="133" y="345" width="148" height="157"/>
+ <SubTexture name="元件 11" x="282" y="348" width="147" height="149"/>
+ <SubTexture name="元件 12" x="282" y="498" width="134" height="127"/>
+</TextureAtlas>

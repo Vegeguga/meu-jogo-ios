@@ -1,0 +1,41 @@
+
+be130007.png
+size: 329,67
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+be130007_00022
+  rotate: false
+  xy: 134, 2
+  size: 67, 65
+  orig: 800, 640
+  offset: 545, 291
+  index: -1
+be130007_00023
+  rotate: false
+  xy: 0, 0
+  size: 67, 67
+  orig: 800, 640
+  offset: 544, 290
+  index: -1
+be130007_00024
+  rotate: false
+  xy: 67, 1
+  size: 67, 66
+  orig: 800, 640
+  offset: 545, 290
+  index: -1
+be130007_00025
+  rotate: false
+  xy: 201, 1
+  size: 66, 66
+  orig: 800, 640
+  offset: 546, 290
+  index: -1
+be130007_00026
+  rotate: false
+  xy: 267, 1
+  size: 62, 66
+  orig: 800, 640
+  offset: 547, 290
+  index: -1

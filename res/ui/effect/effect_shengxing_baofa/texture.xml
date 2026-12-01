@@ -1,0 +1,10 @@
+<TextureAtlas name="effect_shengxing_baofa" imagePath="texture.png">
+ <SubTexture name="effect_chouka_suipian_34792" x="0" y="490" width="387" height="380"/>
+ <SubTexture name="effect_chouka_suipian_95814" x="1960" y="0" width="61" height="54"/>
+ <SubTexture name="effect_chouka_suipian_94303" x="707" y="490" width="189" height="181"/>
+ <SubTexture name="effect_chouka_suipian_14908" x="389" y="490" width="317" height="311"/>
+ <SubTexture name="effect_chouka_suipian_33254" x="1470" y="0" width="488" height="488"/>
+ <SubTexture name="effect_chouka_suipian_86181" x="980" y="0" width="488" height="488"/>
+ <SubTexture name="effect_chouka_suipian_78011" x="490" y="0" width="488" height="488"/>
+ <SubTexture name="effect_chouka_suipian_14066" x="0" y="0" width="488" height="488"/>
+</TextureAtlas>

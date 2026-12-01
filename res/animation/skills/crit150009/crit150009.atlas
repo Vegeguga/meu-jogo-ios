@@ -1,0 +1,62 @@
+
+crit150009.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/14/kuy0001
+  rotate: false
+  xy: 308, 278
+  size: 303, 352
+  orig: 360, 440
+  offset: 31, 60
+  index: -1
+effect/14/kuy0002
+  rotate: false
+  xy: 616, 647
+  size: 306, 353
+  orig: 360, 440
+  offset: 29, 58
+  index: -1
+effect/14/kuy0003
+  rotate: false
+  xy: 613, 308
+  size: 305, 331
+  orig: 360, 440
+  offset: 29, 69
+  index: -1
+effect/14/kuy0004
+  rotate: false
+  xy: 2, 266
+  size: 304, 364
+  orig: 360, 440
+  offset: 30, 24
+  index: -1
+effect/14/kuy0005
+  rotate: false
+  xy: 309, 641
+  size: 305, 359
+  orig: 360, 440
+  offset: 29, 28
+  index: -1
+effect/14/kuy0006
+  rotate: false
+  xy: 2, 632
+  size: 305, 368
+  orig: 360, 440
+  offset: 30, 53
+  index: -1
+effect/14/kuy0007
+  rotate: true
+  xy: 2, 2
+  size: 262, 330
+  orig: 360, 440
+  offset: 70, 93
+  index: -1
+effect/14/kuy0008
+  rotate: true
+  xy: 334, 15
+  size: 261, 338
+  orig: 360, 440
+  offset: 73, 61
+  index: -1

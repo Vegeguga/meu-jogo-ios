@@ -1,0 +1,20 @@
+
+lord_soil_03.png
+size: 183,58
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1303-c0008
+  rotate: false
+  xy: 2, 2
+  size: 146, 54
+  orig: 160, 64
+  offset: 8, 0
+  index: -1
+yan_effect_8914
+  rotate: false
+  xy: 150, 5
+  size: 31, 51
+  orig: 42, 58
+  offset: 3, 1
+  index: -1

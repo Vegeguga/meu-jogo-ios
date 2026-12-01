@@ -1,0 +1,27 @@
+
+be_fear.png
+size: 369,254
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1902-2
+  rotate: false
+  xy: 253, 90
+  size: 62, 38
+  orig: 62, 38
+  offset: 0, 0
+  index: -1
+1902-3
+  rotate: false
+  xy: 253, 130
+  size: 114, 122
+  orig: 129, 129
+  offset: 8, 4
+  index: -1
+a096
+  rotate: false
+  xy: 2, 2
+  size: 249, 250
+  orig: 256, 256
+  offset: 4, 2
+  index: -1

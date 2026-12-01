@@ -1,0 +1,132 @@
+
+crew999face.png
+size: 975,518
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01-tou
+  rotate: false
+  xy: 759, 297
+  size: 211, 219
+  orig: 221, 220
+  offset: 5, 1
+  index: -1
+02-youjianjia
+  rotate: true
+  xy: 759, 230
+  size: 65, 102
+  orig: 65, 102
+  offset: 0, 0
+  index: -1
+02-zuobi
+  rotate: false
+  xy: 905, 65
+  size: 64, 55
+  orig: 64, 55
+  offset: 0, 0
+  index: -1
+02-zuojianjia
+  rotate: true
+  xy: 183, 13
+  size: 113, 130
+  orig: 113, 130
+  offset: 0, 0
+  index: -1
+03-shenti
+  rotate: false
+  xy: 38, 8
+  size: 143, 118
+  orig: 143, 118
+  offset: 0, 0
+  index: -1
+04-xiashen
+  rotate: false
+  xy: 863, 260
+  size: 110, 35
+  orig: 110, 35
+  offset: 0, 0
+  index: -1
+05-youshou
+  rotate: false
+  xy: 283, 181
+  size: 242, 335
+  orig: 297, 388
+  offset: 24, 53
+  index: -1
+06-qizi
+  rotate: true
+  xy: 2, 128
+  size: 388, 279
+  orig: 393, 279
+  offset: 0, 0
+  index: -1
+erduo
+  rotate: true
+  xy: 843, 122
+  size: 106, 127
+  orig: 106, 127
+  offset: 0, 0
+  index: -1
+mao
+  rotate: false
+  xy: 585, 10
+  size: 256, 218
+  orig: 256, 218
+  offset: 0, 0
+  index: -1
+meimao
+  rotate: false
+  xy: 863, 243
+  size: 85, 15
+  orig: 90, 17
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 527, 230
+  size: 230, 286
+  orig: 230, 286
+  offset: 0, 0
+  index: -1
+toukui
+  rotate: false
+  xy: 315, 8
+  size: 268, 171
+  orig: 268, 171
+  offset: 0, 0
+  index: -1
+youtoufa
+  rotate: false
+  xy: 843, 50
+  size: 60, 70
+  orig: 60, 70
+  offset: 0, 0
+  index: -1
+youyan
+  rotate: true
+  xy: 283, 159
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 183, 2
+  size: 30, 9
+  orig: 30, 9
+  offset: 0, 0
+  index: -1
+zuotoufa
+  rotate: false
+  xy: 2, 5
+  size: 34, 121
+  orig: 34, 121
+  offset: 0, 0
+  index: -1
+zuoyan
+  rotate: false
+  xy: 283, 132
+  size: 16, 25
+  orig: 16, 25
+  offset: 0, 0
+  index: -1

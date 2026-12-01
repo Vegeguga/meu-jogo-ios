@@ -1,0 +1,27 @@
+
+ssseffect.png
+size: 468,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ck-g3
+  rotate: true
+  xy: 207, 10
+  size: 201, 196
+  orig: 210, 205
+  offset: 3, 4
+  index: -1
+ck-g4
+  rotate: true
+  xy: 1, 1
+  size: 210, 205
+  orig: 210, 205
+  offset: 0, 0
+  index: -1
+ck-g6
+  rotate: false
+  xy: 404, 147
+  size: 63, 64
+  orig: 70, 70
+  offset: 3, 3
+  index: -1

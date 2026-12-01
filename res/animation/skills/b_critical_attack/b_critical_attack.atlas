@@ -1,0 +1,118 @@
+
+b_critical_attack.png
+size: 1007,325
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bj3_0001
+  rotate: false
+  xy: 896, 251
+  size: 89, 72
+  orig: 150, 200
+  offset: 37, 107
+  index: -1
+bj3_0002
+  rotate: true
+  xy: 849, 42
+  size: 103, 156
+  orig: 150, 200
+  offset: 31, 35
+  index: -1
+bj3_0003
+  rotate: false
+  xy: 519, 144
+  size: 94, 179
+  orig: 150, 200
+  offset: 35, 2
+  index: -1
+bj3_0004
+  rotate: false
+  xy: 709, 144
+  size: 90, 179
+  orig: 150, 200
+  offset: 39, 2
+  index: -1
+bj3_0005
+  rotate: false
+  xy: 615, 144
+  size: 92, 179
+  orig: 150, 200
+  offset: 37, 2
+  index: -1
+bj3_0006
+  rotate: false
+  xy: 801, 147
+  size: 93, 176
+  orig: 150, 200
+  offset: 36, 3
+  index: -1
+bj4_0001
+  rotate: false
+  xy: 646, 11
+  size: 87, 131
+  orig: 220, 213
+  offset: 41, 37
+  index: -1
+bj4_0002
+  rotate: false
+  xy: 354, 2
+  size: 142, 132
+  orig: 220, 213
+  offset: 27, 36
+  index: -1
+bj4_0003
+  rotate: true
+  xy: 270, 136
+  size: 187, 132
+  orig: 220, 213
+  offset: 7, 36
+  index: -1
+bj4_0004
+  rotate: true
+  xy: 2, 133
+  size: 190, 132
+  orig: 220, 213
+  offset: 1, 36
+  index: -1
+bj4_0005
+  rotate: true
+  xy: 136, 133
+  size: 190, 132
+  orig: 220, 213
+  offset: 10, 36
+  index: -1
+bj4_0006
+  rotate: true
+  xy: 404, 137
+  size: 186, 113
+  orig: 220, 213
+  offset: 10, 36
+  index: -1
+bj4_0007
+  rotate: false
+  xy: 2, 12
+  size: 189, 119
+  orig: 220, 213
+  offset: 10, 36
+  index: -1
+bj4_0008
+  rotate: false
+  xy: 193, 13
+  size: 159, 118
+  orig: 220, 213
+  offset: 0, 36
+  index: -1
+bj4_0009
+  rotate: false
+  xy: 735, 27
+  size: 112, 115
+  orig: 220, 213
+  offset: 48, 36
+  index: -1
+bj5
+  rotate: false
+  xy: 498, 4
+  size: 146, 131
+  orig: 200, 200
+  offset: 24, 45
+  index: -1

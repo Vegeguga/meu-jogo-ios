@@ -1,0 +1,96 @@
+
+bhammer.png
+size: 944,980
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill-xz (1)
+  rotate: false
+  xy: 2, 715
+  size: 276, 263
+  orig: 500, 500
+  offset: 114, 122
+  index: -1
+skill-xz (10)
+  rotate: false
+  xy: 280, 706
+  size: 262, 272
+  orig: 500, 500
+  offset: 116, 114
+  index: -1
+skill-xz (13)
+  rotate: false
+  xy: 544, 716
+  size: 271, 262
+  orig: 500, 500
+  offset: 116, 117
+  index: -1
+skill-xz (16)
+  rotate: false
+  xy: 2, 450
+  size: 276, 263
+  orig: 500, 500
+  offset: 110, 115
+  index: -1
+skill-xz (19)
+  rotate: false
+  xy: 280, 444
+  size: 271, 260
+  orig: 500, 500
+  offset: 110, 118
+  index: -1
+skill-xz (22)
+  rotate: true
+  xy: 539, 184
+  size: 257, 271
+  orig: 500, 500
+  offset: 115, 119
+  index: -1
+skill-xz (25)
+  rotate: false
+  xy: 2, 176
+  size: 262, 272
+  orig: 500, 500
+  offset: 122, 114
+  index: -1
+skill-xz (28)
+  rotate: true
+  xy: 553, 443
+  size: 271, 262
+  orig: 500, 500
+  offset: 113, 121
+  index: -1
+skill-xz (4)
+  rotate: false
+  xy: 266, 182
+  size: 271, 260
+  orig: 500, 500
+  offset: 119, 122
+  index: -1
+wepean
+  rotate: false
+  xy: 817, 825
+  size: 125, 153
+  orig: 125, 153
+  offset: 0, 0
+  index: -1
+wepean (1)
+  rotate: false
+  xy: 2, 2
+  size: 144, 172
+  orig: 166, 189
+  offset: 12, 9
+  index: -1
+
+bhammer2.png
+size: 261,275
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill-xz (7)
+  rotate: false
+  xy: 2, 2
+  size: 257, 271
+  orig: 500, 500
+  offset: 128, 110
+  index: -1

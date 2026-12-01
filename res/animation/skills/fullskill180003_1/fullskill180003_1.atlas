@@ -1,0 +1,256 @@
+
+fullskill180003_1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dadada/11/tjty0001
+  rotate: true
+  xy: 160, 14
+  size: 26, 148
+  orig: 360, 270
+  offset: 181, 102
+  index: -1
+effect/dadada/11/tjty0002
+  rotate: true
+  xy: 2, 2
+  size: 38, 156
+  orig: 360, 270
+  offset: 175, 96
+  index: -1
+effect/dadada/11/tjty0010
+  rotate: false
+  xy: 2, 768
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0011
+  rotate: false
+  xy: 2, 526
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0012
+  rotate: false
+  xy: 342, 768
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0013
+  rotate: false
+  xy: 2, 284
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0014
+  rotate: false
+  xy: 342, 526
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0015
+  rotate: false
+  xy: 682, 768
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0016
+  rotate: false
+  xy: 2, 42
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0017
+  rotate: false
+  xy: 342, 284
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0018
+  rotate: false
+  xy: 682, 526
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0019
+  rotate: false
+  xy: 342, 42
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0020
+  rotate: false
+  xy: 682, 284
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0021
+  rotate: false
+  xy: 682, 42
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+
+fullskill180003_12.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dadada/11/tjty0009
+  rotate: false
+  xy: 680, 2
+  size: 336, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0022
+  rotate: false
+  xy: 2, 728
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0023
+  rotate: false
+  xy: 2, 486
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0024
+  rotate: false
+  xy: 342, 728
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0025
+  rotate: false
+  xy: 2, 244
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0026
+  rotate: false
+  xy: 342, 486
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0027
+  rotate: false
+  xy: 682, 728
+  size: 338, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1
+effect/dadada/11/tjty0028
+  rotate: false
+  xy: 2, 2
+  size: 337, 240
+  orig: 360, 270
+  offset: 11, 14
+  index: -1
+effect/dadada/11/tjty0029
+  rotate: false
+  xy: 342, 244
+  size: 337, 240
+  orig: 360, 270
+  offset: 11, 14
+  index: -1
+effect/dadada/11/tjty0030
+  rotate: false
+  xy: 682, 486
+  size: 337, 240
+  orig: 360, 270
+  offset: 11, 14
+  index: -1
+effect/dadada/11/tjty0031
+  rotate: false
+  xy: 341, 2
+  size: 337, 240
+  orig: 360, 270
+  offset: 11, 14
+  index: -1
+effect/dadada/11/tjty0032
+  rotate: false
+  xy: 681, 244
+  size: 337, 240
+  orig: 360, 270
+  offset: 11, 14
+  index: -1
+effect/dadada/11/tjty0033
+  rotate: false
+  xy: 681, 244
+  size: 337, 240
+  orig: 360, 270
+  offset: 11, 14
+  index: -1
+effect/dadada/11/tjty0034
+  rotate: false
+  xy: 681, 244
+  size: 337, 240
+  orig: 360, 270
+  offset: 11, 14
+  index: -1
+
+fullskill180003_13.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/dadada/11/tjty0003
+  rotate: false
+  xy: 666, 6
+  size: 299, 236
+  orig: 360, 270
+  offset: 13, 17
+  index: -1
+effect/dadada/11/tjty0004
+  rotate: false
+  xy: 338, 4
+  size: 326, 238
+  orig: 360, 270
+  offset: 12, 16
+  index: -1
+effect/dadada/11/tjty0005
+  rotate: false
+  xy: 338, 244
+  size: 329, 239
+  orig: 360, 270
+  offset: 11, 15
+  index: -1
+effect/dadada/11/tjty0006
+  rotate: false
+  xy: 669, 244
+  size: 329, 239
+  orig: 360, 270
+  offset: 11, 15
+  index: -1
+effect/dadada/11/tjty0007
+  rotate: false
+  xy: 2, 2
+  size: 330, 239
+  orig: 360, 270
+  offset: 11, 15
+  index: -1
+effect/dadada/11/tjty0008
+  rotate: false
+  xy: 2, 243
+  size: 334, 240
+  orig: 360, 270
+  offset: 10, 14
+  index: -1

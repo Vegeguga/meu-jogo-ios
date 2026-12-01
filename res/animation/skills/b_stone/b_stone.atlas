@@ -1,0 +1,83 @@
+
+b_stone.png
+size: 999,547
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+crit-stone (1)
+  rotate: true
+  xy: 599, 2
+  size: 230, 273
+  orig: 336, 299
+  offset: 0, 26
+  index: -1
+crit-stone (11)
+  rotate: true
+  xy: 874, 363
+  size: 182, 123
+  orig: 336, 299
+  offset: 83, 24
+  index: -1
+crit-stone (13)
+  rotate: true
+  xy: 464, 17
+  size: 195, 133
+  orig: 336, 299
+  offset: 78, 15
+  index: -1
+crit-stone (15)
+  rotate: true
+  xy: 314, 7
+  size: 205, 148
+  orig: 336, 299
+  offset: 72, 0
+  index: -1
+crit-stone (17)
+  rotate: true
+  xy: 874, 21
+  size: 215, 74
+  orig: 336, 299
+  offset: 68, 73
+  index: -1
+crit-stone (2)
+  rotate: true
+  xy: 2, 213
+  size: 332, 248
+  orig: 336, 299
+  offset: 0, 5
+  index: -1
+crit-stone (3)
+  rotate: true
+  xy: 252, 214
+  size: 331, 225
+  orig: 336, 299
+  offset: 0, 6
+  index: -1
+crit-stone (4)
+  rotate: true
+  xy: 479, 234
+  size: 311, 225
+  orig: 336, 299
+  offset: 25, 9
+  index: -1
+crit-stone (5)
+  rotate: false
+  xy: 2, 4
+  size: 310, 207
+  orig: 336, 299
+  offset: 26, 26
+  index: -1
+crit-stone (7)
+  rotate: true
+  xy: 706, 377
+  size: 168, 130
+  orig: 336, 299
+  offset: 81, 20
+  index: -1
+crit-stone (9)
+  rotate: false
+  xy: 706, 238
+  size: 179, 123
+  orig: 336, 299
+  offset: 78, 22
+  index: -1

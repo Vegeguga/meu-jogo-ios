@@ -1,0 +1,76 @@
+
+be_tree.png
+size: 381,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_chanrao_00018
+  rotate: false
+  xy: 260, 78
+  size: 75, 61
+  orig: 102, 75
+  offset: 16, 9
+  index: -1
+_0001_chanrao_00016
+  rotate: false
+  xy: 105, 14
+  size: 75, 61
+  orig: 102, 75
+  offset: 16, 9
+  index: -1
+_0002_chanrao_00014
+  rotate: false
+  xy: 182, 15
+  size: 75, 61
+  orig: 102, 75
+  offset: 16, 9
+  index: -1
+_0003_chanrao_00012
+  rotate: false
+  xy: 259, 15
+  size: 75, 61
+  orig: 102, 75
+  offset: 16, 9
+  index: -1
+_0004_chanrao_00010
+  rotate: false
+  xy: 182, 78
+  size: 76, 61
+  orig: 102, 75
+  offset: 15, 9
+  index: -1
+_0005_chanrao_00008
+  rotate: false
+  xy: 104, 77
+  size: 76, 62
+  orig: 102, 75
+  offset: 15, 8
+  index: -1
+_0006_chanrao_00006
+  rotate: false
+  xy: 2, 64
+  size: 100, 75
+  orig: 102, 75
+  offset: 0, 0
+  index: -1
+_0007_chanrao_00004
+  rotate: false
+  xy: 2, 2
+  size: 101, 60
+  orig: 102, 75
+  offset: 1, 0
+  index: -1
+_0008_chanrao_00002
+  rotate: true
+  xy: 337, 60
+  size: 79, 42
+  orig: 102, 75
+  offset: 17, 2
+  index: -1
+_0009_chanrao_00000
+  rotate: true
+  xy: 336, 7
+  size: 51, 14
+  orig: 102, 75
+  offset: 26, 14
+  index: -1

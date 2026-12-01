@@ -1,0 +1,212 @@
+{
+"skeleton": { "hash": "jQ3MwYNORK6+WzTpXySL9NAAv3U", "spine": "2.1.27", "width": 100.31, "height": 101.64 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone4", "parent": "root", "x": 0.42, "y": 197.76 },
+	{ "name": "bone", "parent": "bone4", "x": 1.56, "y": -53.27 },
+	{ "name": "bone2", "parent": "bone4", "x": 0.07, "y": -50.72 },
+	{ "name": "bone3", "parent": "bone4", "x": -0.05, "y": -50.89 }
+],
+"slots": [
+	{ "name": "buff02shu/01", "bone": "bone3", "attachment": "buff02shu/01" },
+	{ "name": "buff02guang/01", "bone": "bone2", "attachment": "buff02guang/01", "blend": "additive" },
+	{ "name": "buff02dian/010001", "bone": "bone", "attachment": "buff02dian/010001", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"buff02dian/010001": {
+			"buff02dian/010001": { "x": -1.8, "y": 0.9, "width": 100, "height": 100 },
+			"buff02dian/010002": { "width": 100, "height": 100 },
+			"buff02dian/010003": { "width": 100, "height": 100 },
+			"buff02dian/010004": { "width": 100, "height": 100 },
+			"buff02dian/010005": { "width": 100, "height": 100 },
+			"buff02dian/010006": { "width": 100, "height": 100 },
+			"buff02dian/010007": { "width": 100, "height": 100 },
+			"buff02dian/010008": { "width": 100, "height": 100 },
+			"buff02dian/010009": { "width": 100, "height": 100 },
+			"buff02dian/010010": { "width": 100, "height": 100 },
+			"buff02dian/010011": { "width": 100, "height": 100 },
+			"buff02dian/010012": { "width": 100, "height": 100 },
+			"buff02dian/010013": { "width": 100, "height": 100 },
+			"buff02dian/010014": { "width": 100, "height": 100 },
+			"buff02dian/010015": { "width": 100, "height": 100 },
+			"buff02dian/010016": { "width": 100, "height": 100 },
+			"buff02dian/010017": { "width": 100, "height": 100 },
+			"buff02dian/010018": { "width": 100, "height": 100 },
+			"buff02dian/010019": { "width": 100, "height": 100 },
+			"buff02dian/010020": { "width": 100, "height": 100 },
+			"buff02dian/010021": { "width": 100, "height": 100 },
+			"buff02dian/010022": { "width": 100, "height": 100 },
+			"buff02dian/010023": { "width": 100, "height": 100 },
+			"buff02dian/010024": { "width": 100, "height": 100 },
+			"buff02dian/010025": { "width": 100, "height": 100 },
+			"buff02dian/010026": { "width": 100, "height": 100 },
+			"buff02dian/010027": { "width": 100, "height": 100 },
+			"buff02dian/010028": { "width": 100, "height": 100 },
+			"buff02dian/010029": { "width": 100, "height": 100 },
+			"buff02dian/010030": { "width": 100, "height": 100 },
+			"buff02dian/010031": { "width": 100, "height": 100 },
+			"buff02dian/010032": { "width": 100, "height": 100 },
+			"buff02dian/010033": { "width": 100, "height": 100 }
+		},
+		"buff02guang/01": {
+			"buff02guang/01": { "width": 100, "height": 100 }
+		},
+		"buff02shu/01": {
+			"buff02shu/01": { "width": 100, "height": 100 }
+		}
+	}
+},
+"events": {
+	"atk": {}
+},
+"animations": {
+	"mv": {
+		"slots": {
+			"buff02dian/010001": {
+				"attachment": [
+					{ "time": 0, "name": "buff02dian/010001" },
+					{ "time": 0.0333, "name": "buff02dian/010002" },
+					{ "time": 0.0666, "name": "buff02dian/010003" },
+					{ "time": 0.1, "name": "buff02dian/010004" },
+					{ "time": 0.1333, "name": "buff02dian/010005" },
+					{ "time": 0.1666, "name": "buff02dian/010006" },
+					{ "time": 0.2, "name": "buff02dian/010007" },
+					{ "time": 0.2333, "name": "buff02dian/010008" },
+					{ "time": 0.2666, "name": "buff02dian/010009" },
+					{ "time": 0.3, "name": "buff02dian/010010" },
+					{ "time": 0.3333, "name": "buff02dian/010011" },
+					{ "time": 0.3666, "name": "buff02dian/010012" },
+					{ "time": 0.4, "name": "buff02dian/010013" },
+					{ "time": 0.4333, "name": "buff02dian/010014" },
+					{ "time": 0.4666, "name": "buff02dian/010015" },
+					{ "time": 0.5, "name": "buff02dian/010016" },
+					{ "time": 0.5333, "name": "buff02dian/010017" },
+					{ "time": 0.5666, "name": "buff02dian/010018" },
+					{ "time": 0.6, "name": "buff02dian/010019" },
+					{ "time": 0.6333, "name": "buff02dian/010020" },
+					{ "time": 0.6666, "name": "buff02dian/010021" },
+					{ "time": 0.7, "name": "buff02dian/010022" },
+					{ "time": 0.7333, "name": "buff02dian/010023" },
+					{ "time": 0.7666, "name": "buff02dian/010024" },
+					{ "time": 0.8, "name": "buff02dian/010025" },
+					{ "time": 0.8333, "name": "buff02dian/010026" },
+					{ "time": 0.8666, "name": "buff02dian/010027" },
+					{ "time": 0.9, "name": "buff02dian/010028" },
+					{ "time": 0.9333, "name": "buff02dian/010029" },
+					{ "time": 0.9666, "name": "buff02dian/010030" },
+					{ "time": 1, "name": "buff02dian/010031" },
+					{ "time": 1.0333, "name": "buff02dian/010032" },
+					{ "time": 1.0666, "name": "buff02dian/010033" },
+					{ "time": 1.1, "name": "buff02dian/010001" }
+				]
+			},
+			"buff02guang/01": {
+				"attachment": [
+					{ "time": 0, "name": "buff02guang/01" },
+					{ "time": 1.1, "name": "buff02guang/01" }
+				],
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff5c",
+						"curve": [ 0.225, 0.73, 0.75, 1 ]
+					},
+					{
+						"time": 0.5333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.77, 0.45 ]
+					},
+					{ "time": 1.1, "color": "ffffff5c" }
+				]
+			},
+			"buff02shu/01": {
+				"attachment": [
+					{ "time": 0, "name": "buff02shu/01" },
+					{ "time": 1.1, "name": "buff02shu/01" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.1, "x": 1, "y": 1 }
+				]
+			},
+			"bone": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.1, "x": 1, "y": 1 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.1, "x": 1, "y": 1 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.1, "x": 1, "y": 1 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.1, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5333, "x": 0, "y": 2 },
+					{ "time": 1.1, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.1, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"drawOrder": [
+			{ "time": 0 },
+			{ "time": 1.1 }
+		],
+		"events": [
+			{ "time": 0.3333, "name": "atk" }
+		]
+	}
+}
+}

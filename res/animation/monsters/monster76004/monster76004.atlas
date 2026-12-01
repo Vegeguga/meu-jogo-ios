@@ -1,0 +1,426 @@
+
+monster76004.png
+size: 1010,678
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d/monster160004yuan-dead_0
+  rotate: true
+  xy: 232, 415
+  size: 80, 117
+  orig: 168, 141
+  offset: 22, 15
+  index: -1
+d/monster160004yuan-dead_1
+  rotate: true
+  xy: 351, 410
+  size: 91, 117
+  orig: 168, 141
+  offset: 22, 15
+  index: -1
+d/monster160004yuan-dead_10
+  rotate: false
+  xy: 335, 503
+  size: 110, 106
+  orig: 168, 141
+  offset: 11, 13
+  index: -1
+d/monster160004yuan-dead_12
+  rotate: true
+  xy: 65, 389
+  size: 149, 76
+  orig: 168, 141
+  offset: 3, 9
+  index: -1
+d/monster160004yuan-dead_14
+  rotate: false
+  xy: 489, 606
+  size: 150, 70
+  orig: 168, 141
+  offset: 17, 7
+  index: -1
+d/monster160004yuan-dead_16
+  rotate: false
+  xy: 335, 611
+  size: 152, 65
+  orig: 168, 141
+  offset: 15, 7
+  index: -1
+d/monster160004yuan-dead_18
+  rotate: false
+  xy: 2, 540
+  size: 158, 69
+  orig: 168, 141
+  offset: 9, 7
+  index: -1
+d/monster160004yuan-dead_2
+  rotate: true
+  xy: 769, 584
+  size: 92, 124
+  orig: 168, 141
+  offset: 22, 15
+  index: -1
+d/monster160004yuan-dead_20
+  rotate: false
+  xy: 2, 611
+  size: 164, 65
+  orig: 168, 141
+  offset: 3, 7
+  index: -1
+d/monster160004yuan-dead_22
+  rotate: false
+  xy: 168, 614
+  size: 165, 62
+  orig: 168, 141
+  offset: 2, 7
+  index: -1
+d/monster160004yuan-dead_23
+  rotate: true
+  xy: 2, 372
+  size: 166, 61
+  orig: 168, 141
+  offset: 1, 7
+  index: -1
+d/monster160004yuan-dead_3
+  rotate: true
+  xy: 641, 577
+  size: 99, 126
+  orig: 168, 141
+  offset: 6, 15
+  index: -1
+d/monster160004yuan-dead_4
+  rotate: false
+  xy: 93, 142
+  size: 92, 121
+  orig: 168, 141
+  offset: 11, 15
+  index: -1
+d/monster160004yuan-dead_5
+  rotate: false
+  xy: 490, 279
+  size: 80, 116
+  orig: 168, 141
+  offset: 18, 15
+  index: -1
+d/monster160004yuan-dead_6
+  rotate: false
+  xy: 750, 286
+  size: 76, 113
+  orig: 168, 141
+  offset: 22, 15
+  index: -1
+d/monster160004yuan-dead_7
+  rotate: true
+  xy: 748, 2
+  size: 81, 112
+  orig: 168, 141
+  offset: 22, 15
+  index: -1
+d/monster160004yuan-dead_8
+  rotate: false
+  xy: 187, 59
+  size: 85, 110
+  orig: 168, 141
+  offset: 22, 15
+  index: -1
+s/monster160004yuan-switch1_0
+  rotate: true
+  xy: 782, 86
+  size: 79, 112
+  orig: 108, 119
+  offset: 6, 0
+  index: -1
+s/monster160004yuan-switch1_24
+  rotate: true
+  xy: 782, 86
+  size: 79, 112
+  orig: 108, 119
+  offset: 6, 0
+  index: -1
+s/monster160004yuan-switch1_1
+  rotate: false
+  xy: 836, 174
+  size: 78, 113
+  orig: 108, 119
+  offset: 6, 0
+  index: -1
+s/monster160004yuan-switch1_11
+  rotate: false
+  xy: 395, 280
+  size: 93, 115
+  orig: 108, 119
+  offset: 3, 4
+  index: -1
+s/monster160004yuan-switch1_13
+  rotate: false
+  xy: 654, 286
+  size: 94, 113
+  orig: 108, 119
+  offset: 2, 4
+  index: -1
+s/monster160004yuan-switch1_15
+  rotate: true
+  xy: 895, 580
+  size: 96, 113
+  orig: 108, 119
+  offset: 0, 3
+  index: -1
+s/monster160004yuan-switch1_16
+  rotate: false
+  xy: 916, 173
+  size: 82, 113
+  orig: 108, 119
+  offset: 0, 3
+  index: -1
+s/monster160004yuan-switch1_18
+  rotate: true
+  xy: 862, 2
+  size: 82, 114
+  orig: 108, 119
+  offset: 0, 2
+  index: -1
+s/monster160004yuan-switch1_2
+  rotate: true
+  xy: 769, 421
+  size: 76, 113
+  orig: 108, 119
+  offset: 7, 1
+  index: -1
+s/monster160004yuan-switch1_20
+  rotate: true
+  xy: 633, 2
+  size: 81, 113
+  orig: 108, 119
+  offset: 1, 1
+  index: -1
+s/monster160004yuan-switch1_22
+  rotate: true
+  xy: 896, 92
+  size: 79, 111
+  orig: 108, 119
+  offset: 4, 1
+  index: -1
+s/monster160004yuan-switch1_23
+  rotate: true
+  xy: 896, 407
+  size: 79, 112
+  orig: 108, 119
+  offset: 5, 0
+  index: -1
+s/monster160004yuan-switch1_3
+  rotate: false
+  xy: 567, 398
+  size: 79, 114
+  orig: 108, 119
+  offset: 7, 1
+  index: -1
+s/monster160004yuan-switch1_4
+  rotate: false
+  xy: 470, 397
+  size: 95, 115
+  orig: 108, 119
+  offset: 7, 1
+  index: -1
+s/monster160004yuan-switch1_5
+  rotate: false
+  xy: 232, 497
+  size: 101, 115
+  orig: 108, 119
+  offset: 7, 2
+  index: -1
+s/monster160004yuan-switch1_6
+  rotate: true
+  xy: 276, 317
+  size: 91, 117
+  orig: 108, 119
+  offset: 7, 2
+  index: -1
+s/monster160004yuan-switch1_7
+  rotate: true
+  xy: 276, 224
+  size: 91, 117
+  orig: 108, 119
+  offset: 7, 2
+  index: -1
+s/monster160004yuan-switch1_9
+  rotate: true
+  xy: 648, 401
+  size: 90, 116
+  orig: 108, 119
+  offset: 6, 3
+  index: -1
+w/monster160004yuan-walk_0
+  rotate: false
+  xy: 397, 160
+  size: 90, 118
+  orig: 95, 125
+  offset: 0, 0
+  index: -1
+w/monster160004yuan-walk_1
+  rotate: false
+  xy: 489, 159
+  size: 90, 118
+  orig: 95, 125
+  offset: 1, 0
+  index: -1
+w/monster160004yuan-walk_10
+  rotate: false
+  xy: 187, 171
+  size: 85, 122
+  orig: 95, 125
+  offset: 6, 3
+  index: -1
+w/monster160004yuan-walk_11
+  rotate: true
+  xy: 274, 137
+  size: 85, 121
+  orig: 95, 125
+  offset: 5, 4
+  index: -1
+w/monster160004yuan-walk_12
+  rotate: true
+  xy: 274, 51
+  size: 84, 120
+  orig: 95, 125
+  offset: 4, 4
+  index: -1
+w/monster160004yuan-walk_13
+  rotate: true
+  xy: 769, 499
+  size: 83, 119
+  orig: 95, 125
+  offset: 4, 4
+  index: -1
+w/monster160004yuan-walk_14
+  rotate: true
+  xy: 648, 493
+  size: 82, 119
+  orig: 95, 125
+  offset: 4, 3
+  index: -1
+w/monster160004yuan-walk_15
+  rotate: false
+  xy: 581, 159
+  size: 80, 118
+  orig: 95, 125
+  offset: 4, 3
+  index: -1
+w/monster160004yuan-walk_16
+  rotate: false
+  xy: 572, 279
+  size: 80, 117
+  orig: 95, 125
+  offset: 4, 3
+  index: -1
+w/monster160004yuan-walk_17
+  rotate: false
+  xy: 754, 167
+  size: 80, 117
+  orig: 95, 125
+  offset: 4, 2
+  index: -1
+w/monster160004yuan-walk_18
+  rotate: true
+  xy: 663, 85
+  size: 80, 117
+  orig: 95, 125
+  offset: 4, 2
+  index: -1
+w/monster160004yuan-walk_19
+  rotate: true
+  xy: 515, 2
+  size: 81, 116
+  orig: 95, 125
+  offset: 3, 2
+  index: -1
+w/monster160004yuan-walk_2
+  rotate: false
+  xy: 183, 295
+  size: 91, 118
+  orig: 95, 125
+  offset: 1, 1
+  index: -1
+w/monster160004yuan-walk_20
+  rotate: true
+  xy: 396, 2
+  size: 81, 117
+  orig: 95, 125
+  offset: 3, 1
+  index: -1
+w/monster160004yuan-walk_21
+  rotate: false
+  xy: 916, 288
+  size: 84, 117
+  orig: 95, 125
+  offset: 2, 1
+  index: -1
+w/monster160004yuan-walk_22
+  rotate: false
+  xy: 828, 289
+  size: 86, 116
+  orig: 95, 125
+  offset: 1, 1
+  index: -1
+w/monster160004yuan-walk_23
+  rotate: false
+  xy: 663, 167
+  size: 89, 117
+  orig: 95, 125
+  offset: 0, 0
+  index: -1
+w/monster160004yuan-walk_24
+  rotate: true
+  xy: 890, 488
+  size: 90, 118
+  orig: 95, 125
+  offset: 0, 0
+  index: -1
+w/monster160004yuan-walk_3
+  rotate: false
+  xy: 2, 2
+  size: 90, 120
+  orig: 95, 125
+  offset: 2, 1
+  index: -1
+w/monster160004yuan-walk_4
+  rotate: false
+  xy: 94, 19
+  size: 90, 121
+  orig: 95, 125
+  offset: 3, 1
+  index: -1
+w/monster160004yuan-walk_5
+  rotate: true
+  xy: 447, 514
+  size: 90, 121
+  orig: 95, 125
+  offset: 3, 2
+  index: -1
+w/monster160004yuan-walk_6
+  rotate: false
+  xy: 2, 248
+  size: 89, 122
+  orig: 95, 125
+  offset: 4, 2
+  index: -1
+w/monster160004yuan-walk_7
+  rotate: false
+  xy: 2, 124
+  size: 89, 122
+  orig: 95, 125
+  offset: 4, 2
+  index: -1
+w/monster160004yuan-walk_8
+  rotate: false
+  xy: 93, 265
+  size: 88, 122
+  orig: 95, 125
+  offset: 5, 3
+  index: -1
+w/monster160004yuan-walk_9
+  rotate: false
+  xy: 143, 416
+  size: 87, 122
+  orig: 95, 125
+  offset: 5, 3
+  index: -1

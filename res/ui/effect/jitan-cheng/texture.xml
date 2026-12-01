@@ -1,0 +1,15 @@
+<TextureAtlas name="jitan-huang" imagePath="texture.png">
+ <SubTexture name="jitan-huang_34792" x="318" y="0" width="160" height="133"/>
+ <SubTexture name="jitan-huang_91701" x="477" y="132" width="160" height="133"/>
+ <SubTexture name="jitan-huang_17138" x="795" y="0" width="160" height="133"/>
+ <SubTexture name="jitan-huang_68231" x="159" y="0" width="160" height="133"/>
+ <SubTexture name="jitan-huang_99763" x="318" y="132" width="160" height="133"/>
+ <SubTexture name="jitan-huang_16871" x="159" y="132" width="160" height="133"/>
+ <SubTexture name="jitan-huang_61682" x="636" y="132" width="160" height="133"/>
+ <SubTexture name="jitan-huang_68375" x="795" y="132" width="160" height="133"/>
+ <SubTexture name="jitan-huang_37121" x="636" y="0" width="160" height="133"/>
+ <SubTexture name="jitan-huang_95267" x="0" y="132" width="160" height="133"/>
+ <SubTexture name="jitan-huang_23884" x="0" y="264" width="160" height="133"/>
+ <SubTexture name="jitan-huang_30304" x="0" y="0" width="160" height="133"/>
+ <SubTexture name="jitan-huang_82671" x="477" y="0" width="160" height="133"/>
+</TextureAtlas>

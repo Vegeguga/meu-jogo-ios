@@ -1,0 +1,76 @@
+
+skill170006.png
+size: 298,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx2/01_00000
+  rotate: true
+  xy: 150, 461
+  size: 102, 146
+  orig: 1152, 720
+  offset: 516, 275
+  index: -1
+tx2/01_00003
+  rotate: true
+  xy: 1, 247
+  size: 107, 145
+  orig: 1152, 720
+  offset: 521, 275
+  index: -1
+tx2/01_00006
+  rotate: true
+  xy: 1, 359
+  size: 105, 144
+  orig: 1152, 720
+  offset: 527, 275
+  index: -1
+tx2/01_00009
+  rotate: true
+  xy: 1, 126
+  size: 114, 147
+  orig: 1152, 720
+  offset: 526, 275
+  index: -1
+tx2/01_00012
+  rotate: true
+  xy: 148, 1
+  size: 121, 147
+  orig: 1152, 720
+  offset: 518, 275
+  index: -1
+tx2/01_00015
+  rotate: true
+  xy: 1, 5
+  size: 120, 146
+  orig: 1152, 720
+  offset: 518, 275
+  index: -1
+tx2/01_00018
+  rotate: true
+  xy: 149, 123
+  size: 117, 148
+  orig: 1152, 720
+  offset: 521, 275
+  index: -1
+tx2/01_00021
+  rotate: true
+  xy: 147, 241
+  size: 113, 148
+  orig: 1152, 720
+  offset: 524, 275
+  index: -1
+tx2/01_00024
+  rotate: true
+  xy: 1, 465
+  size: 98, 148
+  orig: 1152, 720
+  offset: 538, 275
+  index: -1
+tx2/01_00027
+  rotate: true
+  xy: 146, 355
+  size: 105, 147
+  orig: 1152, 720
+  offset: 535, 275
+  index: -1

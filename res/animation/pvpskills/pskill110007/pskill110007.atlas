@@ -1,0 +1,125 @@
+
+pskill110007.png
+size: 931,347
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_p_00032
+  rotate: true
+  xy: 862, 168
+  size: 86, 45
+  orig: 140, 220
+  offset: 26, 74
+  index: -1
+_0002_p_00030
+  rotate: true
+  xy: 752, 168
+  size: 86, 108
+  orig: 140, 220
+  offset: 26, 40
+  index: -1
+_0004_p_00028
+  rotate: true
+  xy: 788, 89
+  size: 77, 141
+  orig: 140, 220
+  offset: 28, 7
+  index: -1
+_0006_p_00026
+  rotate: false
+  xy: 599, 15
+  size: 109, 147
+  orig: 140, 220
+  offset: 12, 5
+  index: -1
+_0008_p_00024
+  rotate: false
+  xy: 384, 5
+  size: 126, 156
+  orig: 140, 220
+  offset: 3, 0
+  index: -1
+_0010_p_00022
+  rotate: false
+  xy: 382, 163
+  size: 126, 182
+  orig: 140, 220
+  offset: 3, 3
+  index: -1
+_0012_p_00020
+  rotate: true
+  xy: 2, 2
+  size: 129, 186
+  orig: 140, 220
+  offset: 0, 3
+  index: -1
+_0014_p_00018
+  rotate: true
+  xy: 190, 3
+  size: 134, 192
+  orig: 140, 220
+  offset: 6, 4
+  index: -1
+_0016_p_00016
+  rotate: false
+  xy: 252, 155
+  size: 128, 190
+  orig: 140, 220
+  offset: 6, 4
+  index: -1
+_0018_p_00014
+  rotate: false
+  xy: 631, 166
+  size: 119, 179
+  orig: 140, 220
+  offset: 7, 4
+  index: -1
+_0020_p_00012
+  rotate: false
+  xy: 510, 164
+  size: 119, 181
+  orig: 140, 220
+  offset: 7, 4
+  index: -1
+_0022_p_00010
+  rotate: false
+  xy: 128, 139
+  size: 122, 206
+  orig: 140, 220
+  offset: 7, 4
+  index: -1
+_0024_p_00008
+  rotate: false
+  xy: 2, 133
+  size: 124, 212
+  orig: 140, 220
+  offset: 5, 4
+  index: -1
+_0026_p_00006
+  rotate: true
+  xy: 752, 256
+  size: 89, 175
+  orig: 140, 220
+  offset: 3, 44
+  index: -1
+_0028_p_00004
+  rotate: false
+  xy: 512, 10
+  size: 85, 152
+  orig: 140, 220
+  offset: 2, 61
+  index: -1
+_0030_p_00002
+  rotate: false
+  xy: 710, 22
+  size: 76, 142
+  orig: 140, 220
+  offset: 2, 78
+  index: -1
+_0032_p_00000
+  rotate: true
+  xy: 788, 15
+  size: 72, 108
+  orig: 140, 220
+  offset: 2, 96
+  index: -1

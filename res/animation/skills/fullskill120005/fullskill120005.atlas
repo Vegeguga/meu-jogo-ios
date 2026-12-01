@@ -1,0 +1,90 @@
+
+fullskill120005.png
+size: 405,278
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fullskill-di1 (1)
+  rotate: false
+  xy: 324, 49
+  size: 70, 29
+  orig: 495, 330
+  offset: 192, 122
+  index: -1
+fullskill-di1 (11)
+  rotate: false
+  xy: 259, 6
+  size: 82, 36
+  orig: 495, 330
+  offset: 185, 120
+  index: -1
+fullskill-di1 (3)
+  rotate: true
+  xy: 369, 100
+  size: 83, 34
+  orig: 495, 330
+  offset: 185, 120
+  index: -1
+fullskill-di1 (5)
+  rotate: true
+  xy: 331, 80
+  size: 103, 36
+  orig: 495, 330
+  offset: 175, 120
+  index: -1
+fullskill-di1 (7)
+  rotate: false
+  xy: 158, 2
+  size: 99, 40
+  orig: 495, 330
+  offset: 178, 119
+  index: -1
+fullskill-di1 (9)
+  rotate: true
+  xy: 352, 185
+  size: 91, 38
+  orig: 495, 330
+  offset: 183, 120
+  index: -1
+fullskill-di2 (1)
+  rotate: false
+  xy: 2, 9
+  size: 154, 79
+  orig: 495, 330
+  offset: 148, 107
+  index: -1
+fullskill-di2 (11)
+  rotate: false
+  xy: 182, 44
+  size: 140, 71
+  orig: 495, 330
+  offset: 153, 107
+  index: -1
+fullskill-di2 (3)
+  rotate: false
+  xy: 184, 191
+  size: 166, 85
+  orig: 495, 330
+  offset: 142, 104
+  index: -1
+fullskill-di2 (5)
+  rotate: false
+  xy: 2, 90
+  size: 178, 91
+  orig: 495, 330
+  offset: 136, 100
+  index: -1
+fullskill-di2 (7)
+  rotate: false
+  xy: 2, 183
+  size: 180, 93
+  orig: 495, 330
+  offset: 135, 99
+  index: -1
+fullskill-di2 (9)
+  rotate: false
+  xy: 184, 117
+  size: 145, 72
+  orig: 495, 330
+  offset: 153, 107
+  index: -1

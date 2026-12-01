@@ -1,0 +1,3 @@
+<TextureAtlas name="ruoyindao" imagePath="texture.png">
+ <SubTexture name="ruoyindao_13931" x="0" y="0" width="68" height="51"/>
+</TextureAtlas>

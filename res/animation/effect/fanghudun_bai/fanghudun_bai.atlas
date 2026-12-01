@@ -1,0 +1,13 @@
+
+fanghudun_bai.png
+size: 89,105
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangzhao
+  rotate: false
+  xy: 2, 2
+  size: 85, 101
+  orig: 106, 106
+  offset: 18, 4
+  index: -1

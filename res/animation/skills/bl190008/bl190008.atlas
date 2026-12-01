@@ -1,0 +1,62 @@
+
+bl190008.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/13/io_00000
+  rotate: false
+  xy: 2, 4
+  size: 107, 87
+  orig: 150, 150
+  offset: 21, 33
+  index: -1
+eff/13/io_00001
+  rotate: false
+  xy: 111, 7
+  size: 104, 84
+  orig: 150, 150
+  offset: 20, 33
+  index: -1
+eff/13/io_00002
+  rotate: false
+  xy: 516, 7
+  size: 93, 84
+  orig: 150, 150
+  offset: 26, 33
+  index: -1
+eff/13/io_00003
+  rotate: false
+  xy: 217, 4
+  size: 101, 87
+  orig: 150, 150
+  offset: 25, 33
+  index: -1
+eff/13/io_00004
+  rotate: false
+  xy: 418, 8
+  size: 96, 83
+  orig: 150, 150
+  offset: 28, 34
+  index: -1
+eff/13/io_00005
+  rotate: false
+  xy: 320, 2
+  size: 96, 89
+  orig: 150, 150
+  offset: 26, 34
+  index: -1
+eff/13/io_00006
+  rotate: false
+  xy: 611, 4
+  size: 89, 87
+  orig: 150, 150
+  offset: 29, 34
+  index: -1
+eff/13/io_00007
+  rotate: false
+  xy: 702, 8
+  size: 82, 83
+  orig: 150, 150
+  offset: 34, 34
+  index: -1

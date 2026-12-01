@@ -1,0 +1,307 @@
+
+crew119175.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dt1
+  rotate: false
+  xy: 483, 128
+  size: 25, 43
+  orig: 25, 43
+  offset: 0, 0
+  index: -1
+dt2
+  rotate: false
+  xy: 675, 159
+  size: 23, 32
+  orig: 23, 32
+  offset: 0, 0
+  index: -1
+dt3
+  rotate: false
+  xy: 381, 77
+  size: 23, 44
+  orig: 23, 44
+  offset: 0, 0
+  index: -1
+dt4
+  rotate: false
+  xy: 769, 181
+  size: 19, 26
+  orig: 19, 26
+  offset: 0, 0
+  index: -1
+effect/ergrh
+  rotate: false
+  xy: 514, 170
+  size: 87, 84
+  orig: 90, 90
+  offset: 3, 1
+  index: -1
+effect/tou1/efesw0001
+  rotate: false
+  xy: 158, 2
+  size: 50, 56
+  orig: 60, 60
+  offset: 5, 2
+  index: -1
+effect/tou1/efesw0002
+  rotate: false
+  xy: 330, 77
+  size: 49, 55
+  orig: 60, 60
+  offset: 6, 2
+  index: -1
+effect/tou1/efesw0003
+  rotate: false
+  xy: 258, 2
+  size: 45, 56
+  orig: 60, 60
+  offset: 9, 2
+  index: -1
+effect/tou1/efesw0004
+  rotate: false
+  xy: 210, 2
+  size: 46, 56
+  orig: 60, 60
+  offset: 9, 2
+  index: -1
+effect/tou1/efesw0005
+  rotate: false
+  xy: 305, 11
+  size: 45, 55
+  orig: 60, 60
+  offset: 9, 2
+  index: -1
+effect/tou1/efesw0006
+  rotate: false
+  xy: 352, 22
+  size: 47, 53
+  orig: 60, 60
+  offset: 8, 2
+  index: -1
+effect/tou1/efesw0007
+  rotate: false
+  xy: 974, 201
+  size: 48, 53
+  orig: 60, 60
+  offset: 6, 2
+  index: -1
+effect/tou1/efesw0008
+  rotate: true
+  xy: 391, 123
+  size: 48, 53
+  orig: 60, 60
+  offset: 6, 2
+  index: -1
+fa1
+  rotate: true
+  xy: 391, 173
+  size: 81, 121
+  orig: 81, 121
+  offset: 0, 0
+  index: -1
+fa2
+  rotate: true
+  xy: 700, 209
+  size: 45, 92
+  orig: 45, 92
+  offset: 0, 0
+  index: -1
+fa4
+  rotate: true
+  xy: 881, 226
+  size: 28, 91
+  orig: 28, 91
+  offset: 0, 0
+  index: -1
+fa5
+  rotate: false
+  xy: 276, 159
+  size: 113, 95
+  orig: 113, 95
+  offset: 0, 0
+  index: -1
+ft1
+  rotate: true
+  xy: 550, 136
+  size: 17, 12
+  orig: 17, 12
+  offset: 0, 0
+  index: -1
+ft2
+  rotate: true
+  xy: 433, 99
+  size: 22, 15
+  orig: 22, 15
+  offset: 0, 0
+  index: -1
+hong1
+  rotate: false
+  xy: 276, 134
+  size: 93, 23
+  orig: 137, 53
+  offset: 22, 17
+  index: -1
+hong2
+  rotate: false
+  xy: 603, 168
+  size: 70, 23
+  orig: 137, 53
+  offset: 34, 17
+  index: -1
+jian
+  rotate: false
+  xy: 446, 128
+  size: 35, 43
+  orig: 35, 43
+  offset: 0, 0
+  index: -1
+liandao
+  rotate: false
+  xy: 2, 42
+  size: 154, 212
+  orig: 154, 212
+  offset: 0, 0
+  index: -1
+nai1
+  rotate: false
+  xy: 765, 160
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+nai2
+  rotate: false
+  xy: 371, 138
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+pifeng
+  rotate: false
+  xy: 158, 60
+  size: 111, 72
+  orig: 111, 72
+  offset: 0, 0
+  index: -1
+qugan
+  rotate: true
+  xy: 92, 3
+  size: 37, 63
+  orig: 37, 63
+  offset: 0, 0
+  index: -1
+sb1
+  rotate: true
+  xy: 733, 159
+  size: 22, 30
+  orig: 22, 30
+  offset: 0, 0
+  index: -1
+sb2
+  rotate: false
+  xy: 406, 87
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+sb3
+  rotate: true
+  xy: 700, 156
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+sb4
+  rotate: true
+  xy: 510, 133
+  size: 20, 38
+  orig: 20, 38
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 450, 107
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 564, 149
+  size: 28, 19
+  orig: 28, 19
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 158, 134
+  size: 116, 120
+  orig: 116, 120
+  offset: 0, 0
+  index: -1
+ts1
+  rotate: true
+  xy: 510, 155
+  size: 13, 52
+  orig: 13, 52
+  offset: 0, 0
+  index: -1
+ts2
+  rotate: true
+  xy: 2, 2
+  size: 38, 88
+  orig: 38, 89
+  offset: 0, 0
+  index: -1
+ts3
+  rotate: false
+  xy: 794, 217
+  size: 85, 37
+  orig: 85, 37
+  offset: 0, 0
+  index: -1
+tx2
+  rotate: false
+  xy: 469, 109
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 700, 183
+  size: 67, 24
+  orig: 67, 24
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 603, 193
+  size: 95, 61
+  orig: 95, 61
+  offset: 0, 0
+  index: -1
+zhang1
+  rotate: false
+  xy: 271, 68
+  size: 57, 64
+  orig: 58, 64
+  offset: 0, 0
+  index: -1
+zhang2
+  rotate: true
+  xy: 488, 112
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1
+zhang3
+  rotate: false
+  xy: 510, 118
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1

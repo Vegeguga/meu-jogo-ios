@@ -1,0 +1,13 @@
+
+skill120009_2.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hh_00011
+  rotate: false
+  xy: 2, 10
+  size: 199, 191
+  orig: 248, 218
+  offset: 12, 10
+  index: -1

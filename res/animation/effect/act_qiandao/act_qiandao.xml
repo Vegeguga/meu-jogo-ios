@@ -1,0 +1,108 @@
+<skeleton name="act_qiandao" frameRate="24" version="2.1">
+ <armatures>
+  <armature name="act_qiandao">
+   <b name="图层 1" x="1.5" y="0" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0">
+    <d name="act_qiandao_26516" pX="0" pY="0"/>
+    <d name="act_qiandao_93070" pX="0" pY="0"/>
+    <d name="act_qiandao_44510" pX="0" pY="0"/>
+    <d name="act_qiandao_35153" pX="0" pY="0"/>
+    <d name="act_qiandao_34535" pX="0" pY="0"/>
+    <d name="act_qiandao_23614" pX="0" pY="0"/>
+    <d name="act_qiandao_46751" pX="0" pY="0"/>
+    <d name="act_qiandao_7477" pX="0" pY="0"/>
+    <d name="act_qiandao_88957" pX="0" pY="0"/>
+    <d name="act_qiandao_19680" pX="0" pY="0"/>
+    <d name="act_qiandao_98338" pX="0" pY="0"/>
+    <d name="act_qiandao_51059" pX="0" pY="0"/>
+    <d name="act_qiandao_67551" pX="0" pY="0"/>
+    <d name="act_qiandao_58479" pX="0" pY="0"/>
+    <d name="act_qiandao_36323" pX="0" pY="0"/>
+    <d name="act_qiandao_53373" pX="0" pY="0"/>
+    <d name="act_qiandao_98296" pX="0" pY="0"/>
+    <d name="act_qiandao_34517" pX="0" pY="0"/>
+    <d name="act_qiandao_11490" pX="0" pY="0"/>
+    <d name="act_qiandao_87294" pX="0" pY="0"/>
+    <d name="act_qiandao_61222" pX="0" pY="0"/>
+    <d name="act_qiandao_64106" pX="0" pY="0"/>
+    <d name="act_qiandao_27330" pX="0" pY="0"/>
+    <d name="act_qiandao_40836" pX="0" pY="0"/>
+    <d name="act_qiandao_96628" pX="0" pY="0"/>
+    <d name="act_qiandao_52504" pX="0" pY="0"/>
+    <d name="act_qiandao_29214" pX="0" pY="0"/>
+    <d name="act_qiandao_98132" pX="0" pY="0"/>
+    <d name="act_qiandao_99140" pX="0" pY="0"/>
+    <d name="act_qiandao_57371" pX="0" pY="0"/>
+   </b>
+  </armature>
+ </armatures>
+ <animations>
+  <animation name="act_qiandao">
+   <mov name="mv" dr="30" to="0" drTW="30" lp="1" twE="NaN">
+    <b name="图层 1" sc="1" dl="0">
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="0" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="1" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="2" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="3" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="4" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="5" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="6" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="7" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="8" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="9" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="10" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="11" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="12" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="13" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="14" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="15" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="16" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="17" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="18" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="19" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="20" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="21" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="22" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="23" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="24" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="25" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="26" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="27" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="28" dr="1"/>
+     <f x="1.5" y="0" cocos2d_x="-58" cocos2d_y="-63" kX="0" kY="0" cX="1" cY="1" pX="59.5" pY="63" z="0" dI="29" dr="1"/>
+    </b>
+   </mov>
+  </animation>
+ </animations>
+ <TextureAtlas name="act_qiandao" width="1024" height="512">
+  <SubTexture name="act_qiandao_57371" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="119" y="0"/>
+  <SubTexture name="act_qiandao_99140" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="833" y="252"/>
+  <SubTexture name="act_qiandao_98132" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="357" y="0"/>
+  <SubTexture name="act_qiandao_29214" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="119" y="252"/>
+  <SubTexture name="act_qiandao_52504" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="595" y="0"/>
+  <SubTexture name="act_qiandao_96628" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="476" y="378"/>
+  <SubTexture name="act_qiandao_40836" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="833" y="0"/>
+  <SubTexture name="act_qiandao_27330" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="357" y="252"/>
+  <SubTexture name="act_qiandao_64106" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="119" y="126"/>
+  <SubTexture name="act_qiandao_61222" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="119" y="378"/>
+  <SubTexture name="act_qiandao_87294" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="357" y="126"/>
+  <SubTexture name="act_qiandao_11490" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="595" y="252"/>
+  <SubTexture name="act_qiandao_34517" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="595" y="126"/>
+  <SubTexture name="act_qiandao_98296" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="595" y="378"/>
+  <SubTexture name="act_qiandao_53373" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="833" y="126"/>
+  <SubTexture name="act_qiandao_36323" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  <SubTexture name="act_qiandao_58479" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="238" y="0"/>
+  <SubTexture name="act_qiandao_67551" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="476" y="0"/>
+  <SubTexture name="act_qiandao_51059" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="714" y="0"/>
+  <SubTexture name="act_qiandao_98338" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="0" y="126"/>
+  <SubTexture name="act_qiandao_19680" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="238" y="126"/>
+  <SubTexture name="act_qiandao_88957" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="476" y="126"/>
+  <SubTexture name="act_qiandao_7477" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="714" y="126"/>
+  <SubTexture name="act_qiandao_46751" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="0" y="252"/>
+  <SubTexture name="act_qiandao_23614" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="238" y="252"/>
+  <SubTexture name="act_qiandao_34535" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="476" y="252"/>
+  <SubTexture name="act_qiandao_35153" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="714" y="252"/>
+  <SubTexture name="act_qiandao_44510" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="0" y="378"/>
+  <SubTexture name="act_qiandao_93070" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="238" y="378"/>
+  <SubTexture name="act_qiandao_26516" width="119" height="126" cocos2d_pX="0" cocos2d_pY="0" x="357" y="378"/>
+ </TextureAtlas>
+</skeleton>

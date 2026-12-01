@@ -1,0 +1,314 @@
+
+crew119014face.png
+size: 630,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xieshen-bianzi
+  rotate: true
+  xy: 2, 123
+  size: 16, 374
+  orig: 16, 374
+  offset: 0, 0
+  index: -1
+xieshen-bianziba
+  rotate: true
+  xy: 2, 4
+  size: 27, 65
+  orig: 27, 65
+  offset: 0, 0
+  index: -1
+xieshen-pijian
+  rotate: true
+  xy: 314, 54
+  size: 67, 57
+  orig: 67, 57
+  offset: 0, 0
+  index: -1
+xieshen-qun
+  rotate: false
+  xy: 378, 101
+  size: 74, 38
+  orig: 74, 39
+  offset: 0, 1
+  index: -1
+xieshen-shangjiao 1
+  rotate: false
+  xy: 139, 45
+  size: 95, 76
+  orig: 95, 76
+  offset: 0, 0
+  index: -1
+xieshen-shangjiao 2
+  rotate: true
+  xy: 373, 49
+  size: 50, 74
+  orig: 50, 74
+  offset: 0, 0
+  index: -1
+xieshen-shenti
+  rotate: false
+  xy: 449, 37
+  size: 62, 56
+  orig: 62, 56
+  offset: 0, 0
+  index: -1
+xieshen-tou
+  rotate: true
+  xy: 2, 33
+  size: 88, 135
+  orig: 88, 135
+  offset: 0, 0
+  index: -1
+xieshen-xiaba
+  rotate: false
+  xy: 236, 57
+  size: 76, 64
+  orig: 76, 64
+  offset: 0, 0
+  index: -1
+xieshen-xiajiao1
+  rotate: true
+  xy: 454, 95
+  size: 44, 70
+  orig: 44, 70
+  offset: 0, 0
+  index: -1
+xieshen-yao
+  rotate: false
+  xy: 513, 31
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+xieshen-yinying
+  rotate: false
+  xy: 178, 7
+  size: 55, 36
+  orig: 55, 36
+  offset: 0, 0
+  index: -1
+xieshen-youdabi
+  rotate: true
+  xy: 236, 33
+  size: 22, 34
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+xieshen-youdatui
+  rotate: false
+  xy: 604, 44
+  size: 22, 37
+  orig: 22, 37
+  offset: 0, 0
+  index: -1
+xieshen-youjian
+  rotate: false
+  xy: 139, 2
+  size: 37, 41
+  orig: 37, 41
+  offset: 0, 0
+  index: -1
+xieshen-youjiao
+  rotate: true
+  xy: 596, 112
+  size: 27, 32
+  orig: 27, 32
+  offset: 0, 0
+  index: -1
+xieshen-youshouzhi
+  rotate: false
+  xy: 124, 16
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+xieshen-youshouzhi2
+  rotate: true
+  xy: 420, 3
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+xieshen-youshouzhi3
+  rotate: false
+  xy: 483, 2
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+xieshen-youshouzhi4
+  rotate: false
+  xy: 500, 20
+  size: 9, 15
+  orig: 9, 15
+  offset: 0, 0
+  index: -1
+xieshen-youxiaobi
+  rotate: false
+  xy: 307, 6
+  size: 47, 46
+  orig: 47, 46
+  offset: 0, 0
+  index: -1
+xieshen-zuobi
+  rotate: true
+  xy: 447, 5
+  size: 30, 34
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+xieshen-zuojian
+  rotate: false
+  xy: 526, 83
+  size: 68, 56
+  orig: 68, 56
+  offset: 0, 0
+  index: -1
+xieshen-zuojiao
+  rotate: true
+  xy: 69, 3
+  size: 28, 53
+  orig: 28, 53
+  offset: 0, 0
+  index: -1
+xieshen-zuoshouzhi
+  rotate: true
+  xy: 604, 30
+  size: 12, 20
+  orig: 12, 20
+  offset: 0, 0
+  index: -1
+xieshen-zuoshouzhi2
+  rotate: false
+  xy: 483, 20
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+xieshen-zuoshouzhi3
+  rotate: false
+  xy: 124, 4
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+xieshen-zuoshouzhi4
+  rotate: true
+  xy: 495, 3
+  size: 15, 7
+  orig: 15, 7
+  offset: 0, 0
+  index: -1
+xieshen-zuoshouzhi5
+  rotate: true
+  xy: 437, 9
+  size: 6, 8
+  orig: 6, 8
+  offset: 0, 0
+  index: -1
+xieshen-zuoshouzhi6
+  rotate: false
+  xy: 356, 30
+  size: 12, 22
+  orig: 12, 22
+  offset: 0, 0
+  index: -1
+xieshen-zuoxiaobi
+  rotate: false
+  xy: 565, 30
+  size: 37, 51
+  orig: 38, 51
+  offset: 0, 0
+  index: -1
+xieshen-zuozuodatui
+  rotate: true
+  xy: 235, 2
+  size: 27, 37
+  orig: 27, 37
+  offset: 0, 0
+  index: -1
+yan/yanjing_00036
+  rotate: true
+  xy: 274, 2
+  size: 26, 31
+  orig: 672, 448
+  offset: 312, 270
+  index: -1
+yan/yanjing_00037
+  rotate: true
+  xy: 274, 2
+  size: 26, 31
+  orig: 672, 448
+  offset: 312, 270
+  index: -1
+yan/yanjing_00038
+  rotate: true
+  xy: 274, 30
+  size: 25, 31
+  orig: 672, 448
+  offset: 312, 270
+  index: -1
+yan/yanjing_00039
+  rotate: true
+  xy: 274, 30
+  size: 25, 31
+  orig: 672, 448
+  offset: 312, 270
+  index: -1
+yan/yanjing_00040
+  rotate: true
+  xy: 596, 83
+  size: 27, 30
+  orig: 672, 448
+  offset: 311, 270
+  index: -1
+yan/yanjing_00041
+  rotate: true
+  xy: 596, 83
+  size: 27, 30
+  orig: 672, 448
+  offset: 311, 270
+  index: -1
+yan/yanjing_00042
+  rotate: true
+  xy: 356, 2
+  size: 26, 30
+  orig: 672, 448
+  offset: 311, 270
+  index: -1
+yan/yanjing_00043
+  rotate: true
+  xy: 356, 2
+  size: 26, 30
+  orig: 672, 448
+  offset: 311, 270
+  index: -1
+yan/yanjing_00044
+  rotate: true
+  xy: 388, 2
+  size: 26, 30
+  orig: 672, 448
+  offset: 312, 270
+  index: -1
+yan/yanjing_00045
+  rotate: true
+  xy: 388, 2
+  size: 26, 30
+  orig: 672, 448
+  offset: 312, 270
+  index: -1
+yan/yanjing_00046
+  rotate: false
+  xy: 420, 17
+  size: 25, 30
+  orig: 672, 448
+  offset: 312, 270
+  index: -1
+yan/yanjing_00047
+  rotate: false
+  xy: 420, 17
+  size: 25, 30
+  orig: 672, 448
+  offset: 312, 270
+  index: -1

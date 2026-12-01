@@ -1,0 +1,76 @@
+
+skill110007.png
+size: 960,289
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill-df (1)
+  rotate: false
+  xy: 763, 4
+  size: 75, 96
+  orig: 240, 345
+  offset: 88, 248
+  index: -1
+skill-df (11)
+  rotate: false
+  xy: 422, 8
+  size: 183, 279
+  orig: 240, 345
+  offset: 37, 8
+  index: -1
+skill-df (13)
+  rotate: false
+  xy: 2, 15
+  size: 224, 272
+  orig: 240, 345
+  offset: 10, 7
+  index: -1
+skill-df (15)
+  rotate: true
+  xy: 763, 186
+  size: 101, 152
+  orig: 240, 345
+  offset: 69, 40
+  index: -1
+skill-df (17)
+  rotate: false
+  xy: 896, 27
+  size: 49, 146
+  orig: 240, 345
+  offset: 114, 47
+  index: -1
+skill-df (3)
+  rotate: false
+  xy: 840, 5
+  size: 47, 95
+  orig: 240, 345
+  offset: 103, 247
+  index: -1
+skill-df (5)
+  rotate: false
+  xy: 917, 175
+  size: 41, 112
+  orig: 240, 345
+  offset: 105, 139
+  index: -1
+skill-df (6)
+  rotate: true
+  xy: 763, 102
+  size: 82, 131
+  orig: 240, 345
+  offset: 88, 30
+  index: -1
+skill-df (7)
+  rotate: false
+  xy: 607, 8
+  size: 154, 279
+  orig: 240, 345
+  offset: 48, 0
+  index: -1
+skill-df (9)
+  rotate: false
+  xy: 228, 2
+  size: 192, 285
+  orig: 240, 345
+  offset: 30, 0
+  index: -1

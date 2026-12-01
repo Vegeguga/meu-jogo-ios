@@ -1,0 +1,167 @@
+
+skill180008.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hrtj0001
+  rotate: true
+  xy: 373, 37
+  size: 172, 165
+  orig: 200, 216
+  offset: 24, 17
+  index: -1
+hrtj0002
+  rotate: false
+  xy: 190, 205
+  size: 175, 185
+  orig: 200, 216
+  offset: 22, 17
+  index: -1
+hrtj0003
+  rotate: false
+  xy: 549, 598
+  size: 175, 192
+  orig: 200, 216
+  offset: 21, 15
+  index: -1
+hrtj0004
+  rotate: false
+  xy: 192, 590
+  size: 175, 194
+  orig: 200, 216
+  offset: 21, 14
+  index: -1
+hrtj0005
+  rotate: false
+  xy: 726, 600
+  size: 183, 192
+  orig: 200, 216
+  offset: 13, 15
+  index: -1
+hrtj0006
+  rotate: false
+  xy: 188, 2
+  size: 183, 192
+  orig: 200, 216
+  offset: 13, 15
+  index: -1
+hrtj0007
+  rotate: false
+  xy: 2, 786
+  size: 194, 192
+  orig: 200, 216
+  offset: 6, 17
+  index: -1
+hrtj0008
+  rotate: false
+  xy: 191, 397
+  size: 172, 190
+  orig: 200, 216
+  offset: 22, 19
+  index: -1
+hrtj0009
+  rotate: false
+  xy: 365, 398
+  size: 172, 190
+  orig: 200, 216
+  offset: 22, 19
+  index: -1
+hrtj0010
+  rotate: false
+  xy: 2, 392
+  size: 187, 195
+  orig: 200, 216
+  offset: 13, 14
+  index: -1
+hrtj0011
+  rotate: true
+  xy: 395, 792
+  size: 186, 194
+  orig: 200, 216
+  offset: 6, 14
+  index: -1
+hrtj0012
+  rotate: false
+  xy: 2, 196
+  size: 186, 194
+  orig: 200, 216
+  offset: 6, 14
+  index: -1
+hrtj0013
+  rotate: false
+  xy: 2, 589
+  size: 188, 195
+  orig: 200, 216
+  offset: 4, 14
+  index: -1
+hrtj0014
+  rotate: true
+  xy: 198, 790
+  size: 188, 195
+  orig: 200, 216
+  offset: 4, 14
+  index: -1
+hrtj0015
+  rotate: false
+  xy: 369, 594
+  size: 178, 194
+  orig: 200, 216
+  offset: 15, 14
+  index: -1
+hrtj0016
+  rotate: false
+  xy: 2, 2
+  size: 184, 192
+  orig: 200, 216
+  offset: 8, 14
+  index: -1
+hrtj0017
+  rotate: true
+  xy: 786, 794
+  size: 184, 192
+  orig: 200, 216
+  offset: 8, 14
+  index: -1
+hrtj0018
+  rotate: true
+  xy: 591, 794
+  size: 184, 193
+  orig: 200, 216
+  offset: 6, 14
+  index: -1
+hrtj0019
+  rotate: false
+  xy: 539, 404
+  size: 170, 188
+  orig: 200, 216
+  offset: 21, 14
+  index: -1
+hrtj0020
+  rotate: false
+  xy: 711, 408
+  size: 170, 188
+  orig: 200, 216
+  offset: 21, 14
+  index: -1
+hrtj0021
+  rotate: false
+  xy: 367, 211
+  size: 170, 185
+  orig: 200, 216
+  offset: 21, 15
+  index: -1
+hrtj0022
+  rotate: false
+  xy: 539, 217
+  size: 170, 185
+  orig: 200, 216
+  offset: 21, 15
+  index: -1
+hrtj0023
+  rotate: false
+  xy: 711, 234
+  size: 171, 172
+  orig: 200, 216
+  offset: 23, 17
+  index: -1

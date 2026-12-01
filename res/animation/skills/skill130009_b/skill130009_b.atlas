@@ -1,0 +1,258 @@
+
+skill130009_b.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/20/xcfg0001
+  rotate: false
+  xy: 2, 2
+  size: 94, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0002
+  rotate: false
+  xy: 2, 2
+  size: 94, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0003
+  rotate: false
+  xy: 2, 2
+  size: 94, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0004
+  rotate: false
+  xy: 194, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0005
+  rotate: false
+  xy: 194, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0006
+  rotate: false
+  xy: 194, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0007
+  rotate: false
+  xy: 194, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0008
+  rotate: false
+  xy: 285, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0009
+  rotate: false
+  xy: 285, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0010
+  rotate: false
+  xy: 649, 93
+  size: 88, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0011
+  rotate: false
+  xy: 649, 93
+  size: 88, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0012
+  rotate: false
+  xy: 98, 93
+  size: 94, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0013
+  rotate: false
+  xy: 98, 93
+  size: 94, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0014
+  rotate: false
+  xy: 285, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0015
+  rotate: false
+  xy: 285, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0016
+  rotate: false
+  xy: 376, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0017
+  rotate: false
+  xy: 376, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0018
+  rotate: false
+  xy: 376, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0019
+  rotate: false
+  xy: 376, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0020
+  rotate: false
+  xy: 649, 3
+  size: 88, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0021
+  rotate: false
+  xy: 649, 3
+  size: 88, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0022
+  rotate: false
+  xy: 2, 92
+  size: 94, 89
+  orig: 101, 103
+  offset: 6, 6
+  index: -1
+effect/20/xcfg0024
+  rotate: false
+  xy: 2, 92
+  size: 94, 89
+  orig: 101, 103
+  offset: 6, 6
+  index: -1
+effect/20/xcfg0023
+  rotate: false
+  xy: 2, 92
+  size: 94, 89
+  orig: 101, 103
+  offset: 6, 6
+  index: -1
+effect/20/xcfg0025
+  rotate: false
+  xy: 467, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0026
+  rotate: false
+  xy: 467, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0027
+  rotate: false
+  xy: 467, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0028
+  rotate: false
+  xy: 467, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0029
+  rotate: false
+  xy: 558, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0030
+  rotate: false
+  xy: 558, 93
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0031
+  rotate: false
+  xy: 739, 93
+  size: 88, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0032
+  rotate: false
+  xy: 739, 93
+  size: 88, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0033
+  rotate: false
+  xy: 98, 3
+  size: 94, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0034
+  rotate: false
+  xy: 98, 3
+  size: 94, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0035
+  rotate: false
+  xy: 558, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1
+effect/20/xcfg0036
+  rotate: false
+  xy: 558, 3
+  size: 89, 88
+  orig: 101, 103
+  offset: 6, 7
+  index: -1

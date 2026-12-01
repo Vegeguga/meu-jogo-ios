@@ -1,0 +1,139 @@
+
+skill150005.png
+size: 922,660
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill (1)
+  rotate: false
+  xy: 762, 27
+  size: 147, 69
+  orig: 238, 175
+  offset: 41, 19
+  index: -1
+skill (10)
+  rotate: true
+  xy: 648, 209
+  size: 223, 107
+  orig: 238, 175
+  offset: 1, 5
+  index: -1
+skill (13)
+  rotate: true
+  xy: 231, 2
+  size: 180, 141
+  orig: 238, 175
+  offset: 40, 13
+  index: -1
+skill (16)
+  rotate: true
+  xy: 599, 4
+  size: 199, 161
+  orig: 238, 175
+  offset: 29, 10
+  index: -1
+skill (19)
+  rotate: false
+  xy: 374, 33
+  size: 223, 163
+  orig: 238, 175
+  offset: 13, 12
+  index: -1
+skill (22)
+  rotate: true
+  xy: 622, 434
+  size: 224, 161
+  orig: 238, 175
+  offset: 7, 10
+  index: -1
+skill (25)
+  rotate: true
+  xy: 2, 420
+  size: 238, 161
+  orig: 238, 175
+  offset: 0, 11
+  index: -1
+skill (28)
+  rotate: true
+  xy: 323, 198
+  size: 229, 159
+  orig: 238, 175
+  offset: 4, 9
+  index: -1
+skill (31)
+  rotate: false
+  xy: 2, 13
+  size: 227, 165
+  orig: 238, 175
+  offset: 1, 10
+  index: -1
+skill (34)
+  rotate: true
+  xy: 162, 184
+  size: 234, 159
+  orig: 238, 175
+  offset: 2, 12
+  index: -1
+skill (37)
+  rotate: true
+  xy: 484, 205
+  size: 224, 162
+  orig: 238, 175
+  offset: 7, 10
+  index: -1
+skill (4)
+  rotate: true
+  xy: 785, 438
+  size: 220, 103
+  orig: 238, 175
+  offset: 3, 2
+  index: -1
+skill (40)
+  rotate: true
+  xy: 2, 180
+  size: 238, 158
+  orig: 238, 175
+  offset: 0, 11
+  index: -1
+skill (43)
+  rotate: true
+  xy: 305, 429
+  size: 229, 160
+  orig: 238, 175
+  offset: 4, 9
+  index: -1
+skill (46)
+  rotate: true
+  xy: 467, 431
+  size: 227, 153
+  orig: 238, 175
+  offset: 1, 10
+  index: -1
+skill (49)
+  rotate: true
+  xy: 165, 424
+  size: 234, 138
+  orig: 238, 175
+  offset: 2, 23
+  index: -1
+skill (52)
+  rotate: false
+  xy: 762, 98
+  size: 158, 109
+  orig: 238, 175
+  offset: 7, 25
+  index: -1
+skill (55)
+  rotate: true
+  xy: 861, 295
+  size: 141, 59
+  orig: 238, 175
+  offset: 0, 23
+  index: -1
+skill (7)
+  rotate: true
+  xy: 757, 209
+  size: 223, 102
+  orig: 238, 175
+  offset: 2, 4
+  index: -1

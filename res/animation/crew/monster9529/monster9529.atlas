@@ -1,0 +1,118 @@
+
+monster9529.png
+size: 432,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+j1
+  rotate: false
+  xy: 2, 3
+  size: 70, 67
+  orig: 70, 67
+  offset: 0, 0
+  index: -1
+j2
+  rotate: true
+  xy: 371, 102
+  size: 52, 58
+  orig: 52, 58
+  offset: 0, 0
+  index: -1
+rb1
+  rotate: false
+  xy: 244, 9
+  size: 38, 65
+  orig: 38, 65
+  offset: 0, 0
+  index: -1
+rb2
+  rotate: true
+  xy: 368, 41
+  size: 26, 62
+  orig: 26, 62
+  offset: 0, 0
+  index: -1
+re1
+  rotate: true
+  xy: 289, 71
+  size: 39, 78
+  orig: 39, 78
+  offset: 0, 0
+  index: -1
+re2
+  rotate: true
+  xy: 130, 20
+  size: 32, 79
+  orig: 32, 79
+  offset: 0, 0
+  index: -1
+rh1
+  rotate: true
+  xy: 74, 22
+  size: 48, 54
+  orig: 48, 54
+  offset: 0, 0
+  index: -1
+rp1
+  rotate: false
+  xy: 238, 76
+  size: 49, 78
+  orig: 49, 78
+  offset: 0, 0
+  index: -1
+rs1
+  rotate: true
+  xy: 369, 69
+  size: 31, 37
+  orig: 31, 37
+  offset: 0, 0
+  index: -1
+rs2
+  rotate: true
+  xy: 368, 2
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+rs3
+  rotate: false
+  xy: 284, 20
+  size: 42, 49
+  orig: 42, 49
+  offset: 0, 0
+  index: -1
+rs4
+  rotate: false
+  xy: 328, 28
+  size: 38, 41
+  orig: 38, 41
+  offset: 0, 0
+  index: -1
+rtou
+  rotate: false
+  xy: 130, 54
+  size: 106, 100
+  orig: 106, 100
+  offset: 0, 0
+  index: -1
+rxj1
+  rotate: false
+  xy: 289, 112
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+yd
+  rotate: true
+  xy: 211, 2
+  size: 50, 31
+  orig: 50, 31
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 2, 72
+  size: 126, 82
+  orig: 126, 82
+  offset: 0, 0
+  index: -1

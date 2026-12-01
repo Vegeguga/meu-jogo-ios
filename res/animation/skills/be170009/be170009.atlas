@@ -1,0 +1,139 @@
+
+be170009.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/123
+  rotate: false
+  xy: 652, 163
+  size: 88, 88
+  orig: 128, 128
+  offset: 20, 20
+  index: -1
+effect/dun/1/htrj0001
+  rotate: false
+  xy: 334, 109
+  size: 72, 59
+  orig: 125, 125
+  offset: 35, 46
+  index: -1
+effect/dun/1/htrj0002
+  rotate: false
+  xy: 919, 183
+  size: 83, 68
+  orig: 125, 125
+  offset: 28, 41
+  index: -1
+effect/dun/1/htrj0003
+  rotate: false
+  xy: 834, 177
+  size: 83, 74
+  orig: 125, 125
+  offset: 22, 37
+  index: -1
+effect/dun/1/htrj0004
+  rotate: false
+  xy: 742, 169
+  size: 90, 82
+  orig: 125, 125
+  offset: 18, 32
+  index: -1
+effect/dun/1/htrj0005
+  rotate: false
+  xy: 553, 165
+  size: 97, 86
+  orig: 125, 125
+  offset: 14, 29
+  index: -1
+effect/dun/1/htrj0006
+  rotate: false
+  xy: 449, 160
+  size: 102, 91
+  orig: 125, 125
+  offset: 11, 25
+  index: -1
+effect/dun/1/htrj0007
+  rotate: false
+  xy: 226, 159
+  size: 106, 92
+  orig: 125, 125
+  offset: 9, 23
+  index: -1
+effect/dun/1/htrj0008
+  rotate: false
+  xy: 116, 157
+  size: 108, 94
+  orig: 125, 125
+  offset: 8, 21
+  index: -1
+effect/dun/1/htrj0009
+  rotate: false
+  xy: 2, 54
+  size: 111, 97
+  orig: 125, 125
+  offset: 6, 19
+  index: -1
+effect/dun/1/htrj0010
+  rotate: false
+  xy: 2, 153
+  size: 112, 98
+  orig: 125, 125
+  offset: 5, 18
+  index: -1
+effect/dun/1/htrj0011
+  rotate: false
+  xy: 334, 170
+  size: 113, 81
+  orig: 125, 125
+  offset: 5, 17
+  index: -1
+effect/hit/2/htrj0001
+  rotate: false
+  xy: 58, 10
+  size: 48, 42
+  orig: 98, 100
+  offset: 23, 18
+  index: -1
+effect/hit/2/htrj0002
+  rotate: true
+  xy: 2, 2
+  size: 50, 54
+  orig: 98, 100
+  offset: 25, 15
+  index: -1
+effect/hit/2/htrj0003
+  rotate: false
+  xy: 696, 97
+  size: 61, 64
+  orig: 98, 100
+  offset: 20, 12
+  index: -1
+effect/hit/2/htrj0004
+  rotate: true
+  xy: 625, 93
+  size: 68, 69
+  orig: 98, 100
+  offset: 17, 10
+  index: -1
+effect/hit/2/htrj0005
+  rotate: false
+  xy: 482, 87
+  size: 70, 71
+  orig: 98, 100
+  offset: 16, 10
+  index: -1
+effect/hit/2/htrj0006
+  rotate: false
+  xy: 408, 86
+  size: 72, 72
+  orig: 98, 100
+  offset: 15, 10
+  index: -1
+effect/hit/2/htrj0007
+  rotate: false
+  xy: 554, 94
+  size: 69, 69
+  orig: 98, 100
+  offset: 17, 12
+  index: -1

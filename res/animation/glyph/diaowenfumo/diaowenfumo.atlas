@@ -1,0 +1,111 @@
+
+diaowenfumo.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+t10001
+  rotate: false
+  xy: 2, 2
+  size: 84, 73
+  orig: 200, 200
+  offset: 59, 75
+  index: -1
+t10002
+  rotate: false
+  xy: 291, 126
+  size: 116, 106
+  orig: 200, 200
+  offset: 43, 59
+  index: -1
+t10003
+  rotate: false
+  xy: 292, 234
+  size: 124, 114
+  orig: 200, 200
+  offset: 39, 55
+  index: -1
+t10004
+  rotate: false
+  xy: 852, 238
+  size: 129, 119
+  orig: 200, 200
+  offset: 36, 52
+  index: -1
+t10005
+  rotate: false
+  xy: 852, 359
+  size: 133, 123
+  orig: 200, 200
+  offset: 34, 50
+  index: -1
+t10006
+  rotate: false
+  xy: 715, 356
+  size: 135, 126
+  orig: 200, 200
+  offset: 33, 49
+  index: -1
+t10007
+  rotate: false
+  xy: 576, 354
+  size: 137, 128
+  orig: 200, 200
+  offset: 32, 48
+  index: -1
+t10008
+  rotate: false
+  xy: 435, 352
+  size: 139, 130
+  orig: 200, 200
+  offset: 31, 47
+  index: -1
+t10009
+  rotate: false
+  xy: 147, 80
+  size: 141, 131
+  orig: 200, 200
+  offset: 30, 46
+  index: -1
+t10010
+  rotate: false
+  xy: 292, 350
+  size: 141, 132
+  orig: 200, 200
+  offset: 30, 46
+  index: -1
+t10011
+  rotate: false
+  xy: 147, 213
+  size: 142, 133
+  orig: 200, 200
+  offset: 30, 45
+  index: -1
+t10012
+  rotate: false
+  xy: 2, 77
+  size: 143, 133
+  orig: 200, 200
+  offset: 29, 45
+  index: -1
+t10013
+  rotate: false
+  xy: 2, 348
+  size: 143, 134
+  orig: 200, 200
+  offset: 29, 45
+  index: -1
+t10014
+  rotate: false
+  xy: 2, 212
+  size: 143, 134
+  orig: 200, 200
+  offset: 29, 45
+  index: -1
+t10015
+  rotate: false
+  xy: 147, 348
+  size: 143, 134
+  orig: 200, 200
+  offset: 29, 45
+  index: -1

@@ -1,0 +1,83 @@
+
+fullskill190002.png
+size: 663,238
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1902-1
+  rotate: false
+  xy: 455, 31
+  size: 103, 103
+  orig: 103, 103
+  offset: 0, 0
+  index: -1
+1902-100
+  rotate: false
+  xy: 162, 113
+  size: 150, 124
+  orig: 160, 130
+  offset: 8, 0
+  index: -1
+1902-14
+  rotate: true
+  xy: 563, 126
+  size: 111, 63
+  orig: 112, 63
+  offset: 0, 0
+  index: -1
+1902-2
+  rotate: true
+  xy: 441, 135
+  size: 102, 121
+  orig: 102, 121
+  offset: 0, 0
+  index: -1
+1902-3
+  rotate: false
+  xy: 559, 22
+  size: 103, 103
+  orig: 103, 103
+  offset: 0, 0
+  index: -1
+1902-4
+  rotate: false
+  xy: 352, 8
+  size: 102, 121
+  orig: 102, 121
+  offset: 0, 0
+  index: -1
+1902-40
+  rotate: false
+  xy: 1, 112
+  size: 160, 125
+  orig: 160, 125
+  offset: 0, 0
+  index: -1
+1902-5
+  rotate: false
+  xy: 130, 1
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: -1
+1902-6
+  rotate: false
+  xy: 313, 130
+  size: 127, 107
+  orig: 127, 107
+  offset: 0, 0
+  index: -1
+1902-7
+  rotate: false
+  xy: 241, 2
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: -1
+1902-8
+  rotate: false
+  xy: 1, 4
+  size: 128, 107
+  orig: 128, 107
+  offset: 0, 0
+  index: -1

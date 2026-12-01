@@ -1,0 +1,17 @@
+<TextureAtlas name="effect_chouka_guangxiao" imagePath="texture.png">
+ <SubTexture name="effect_chouka_guangxiao_80141" x="416" y="615" width="194" height="190"/>
+ <SubTexture name="effect_chouka_guangxiao_55218" x="208" y="0" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_23570" x="208" y="205" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_41910" x="416" y="410" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_3422" x="0" y="205" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_92595" x="624" y="205" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_54208" x="0" y="615" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_12638" x="208" y="615" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_60044" x="624" y="0" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_28978" x="416" y="0" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_10798" x="416" y="205" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_24426" x="208" y="410" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_17348" x="0" y="410" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_57517" x="0" y="0" width="209" height="205"/>
+ <SubTexture name="effect_chouka_guangxiao_42155" x="624" y="410" width="209" height="205"/>
+</TextureAtlas>

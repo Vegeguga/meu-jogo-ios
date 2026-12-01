@@ -1,0 +1,104 @@
+
+pskill100008_b.png
+size: 609,310
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0001_pojia_00026
+  rotate: true
+  xy: 487, 174
+  size: 134, 118
+  orig: 167, 156
+  offset: 13, 26
+  index: -1
+_0002_pojia_00024
+  rotate: true
+  xy: 487, 174
+  size: 134, 118
+  orig: 167, 156
+  offset: 13, 26
+  index: -1
+_0003_pojia_00022
+  rotate: true
+  xy: 326, 19
+  size: 142, 130
+  orig: 167, 156
+  offset: 9, 15
+  index: -1
+_0004_pojia_00020
+  rotate: false
+  xy: 332, 167
+  size: 153, 141
+  orig: 167, 156
+  offset: 6, 8
+  index: -1
+_0005_pojia_00018
+  rotate: false
+  xy: 171, 20
+  size: 153, 141
+  orig: 167, 156
+  offset: 6, 8
+  index: -1
+_0006_pojia_00016
+  rotate: false
+  xy: 171, 163
+  size: 159, 145
+  orig: 167, 156
+  offset: 4, 6
+  index: -1
+_0007_pojia_00014
+  rotate: false
+  xy: 2, 2
+  size: 162, 148
+  orig: 167, 156
+  offset: 3, 5
+  index: -1
+_0008_pojia_00012
+  rotate: false
+  xy: 2, 2
+  size: 162, 148
+  orig: 167, 156
+  offset: 3, 5
+  index: -1
+_0009_pojia_00010
+  rotate: false
+  xy: 2, 152
+  size: 167, 156
+  orig: 167, 156
+  offset: 0, 0
+  index: -1
+_0010_pojia_00008
+  rotate: true
+  xy: 458, 91
+  size: 74, 73
+  orig: 167, 156
+  offset: 38, 47
+  index: -1
+_0011_pojia_00006
+  rotate: false
+  xy: 533, 99
+  size: 74, 73
+  orig: 167, 156
+  offset: 38, 47
+  index: -1
+_0012_pojia_00004
+  rotate: false
+  xy: 533, 99
+  size: 74, 73
+  orig: 167, 156
+  offset: 38, 47
+  index: -1
+_0013_pojia_00002
+  rotate: false
+  xy: 533, 24
+  size: 74, 73
+  orig: 167, 156
+  offset: 38, 47
+  index: -1
+_0014_pojia_00001
+  rotate: true
+  xy: 458, 15
+  size: 74, 73
+  orig: 167, 156
+  offset: 38, 47
+  index: -1

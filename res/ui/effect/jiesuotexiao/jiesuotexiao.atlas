@@ -1,0 +1,125 @@
+
+jiesuotexiao.png
+size: 862,435
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/_0000_bao_00024
+  rotate: false
+  xy: 710, 99
+  size: 144, 155
+  orig: 265, 234
+  offset: 62, 34
+  index: -1
+images/_0000_sui_00019
+  rotate: false
+  xy: 757, 14
+  size: 36, 40
+  orig: 106, 101
+  offset: 65, 7
+  index: -1
+images/_0001_bao_00023
+  rotate: false
+  xy: 548, 83
+  size: 160, 161
+  orig: 265, 234
+  offset: 63, 36
+  index: -1
+images/_0002_bao_00022
+  rotate: false
+  xy: 548, 83
+  size: 160, 161
+  orig: 265, 234
+  offset: 63, 36
+  index: -1
+images/_0001_sui_00018
+  rotate: false
+  xy: 710, 56
+  size: 90, 41
+  orig: 106, 101
+  offset: 4, 10
+  index: -1
+images/_0002_sui_00017
+  rotate: true
+  xy: 548, 3
+  size: 78, 80
+  orig: 106, 101
+  offset: 9, 15
+  index: -1
+images/_0003_bao_00021
+  rotate: false
+  xy: 2, 9
+  size: 186, 188
+  orig: 265, 234
+  offset: 44, 19
+  index: -1
+images/_0003_sui_00016
+  rotate: false
+  xy: 630, 12
+  size: 63, 69
+  orig: 106, 101
+  offset: 16, 20
+  index: -1
+images/_0004_bao_00020
+  rotate: false
+  xy: 486, 246
+  size: 185, 187
+  orig: 265, 234
+  offset: 45, 20
+  index: -1
+images/_0004_sui_00015
+  rotate: true
+  xy: 802, 49
+  size: 48, 58
+  orig: 106, 101
+  offset: 23, 25
+  index: -1
+images/_0005_bao_00019
+  rotate: false
+  xy: 190, 15
+  size: 181, 182
+  orig: 265, 234
+  offset: 47, 22
+  index: -1
+images/_0006_bao_00018
+  rotate: false
+  xy: 673, 256
+  size: 176, 177
+  orig: 265, 234
+  offset: 50, 24
+  index: -1
+images/_0007_bao_00017
+  rotate: false
+  xy: 373, 24
+  size: 173, 173
+  orig: 265, 234
+  offset: 58, 33
+  index: -1
+images/_0008_bao_00016
+  rotate: false
+  xy: 2, 199
+  size: 240, 234
+  orig: 265, 234
+  offset: 25, 0
+  index: -1
+images/_0009_bao_00015
+  rotate: false
+  xy: 244, 199
+  size: 240, 234
+  orig: 265, 234
+  offset: 25, 0
+  index: -1
+images/guang_00000
+  rotate: true
+  xy: 695, 2
+  size: 52, 60
+  orig: 52, 60
+  offset: 0, 0
+  index: -1
+images/suo_00000
+  rotate: false
+  xy: 486, 200
+  size: 36, 44
+  orig: 46, 50
+  offset: 5, 4
+  index: -1

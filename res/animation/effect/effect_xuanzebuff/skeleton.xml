@@ -1,0 +1,105 @@
+<dragonBones name="effect_xuanzebuff" frameRate="24" version="2.3">
+ <armature name="effect_xuanzebuff">
+  <bone name="zengyi (1).png">
+   <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="zengyi (1).png" parent="zengyi (1).png" z="0" blendMode="add">
+    <display name="effect_xuanzebuff_34706" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_38012" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_36965" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_80474" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_34608" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_92326" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_65754" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_75832" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_93225" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_12458" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_90530" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_42608" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_33445" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_87844" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+    <display name="effect_xuanzebuff_53571" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="104.5" pY="113.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="30" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="zengyi (1).png" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="13" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="14" duration="2">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

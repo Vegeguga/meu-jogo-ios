@@ -1,0 +1,300 @@
+
+monster11005.png
+size: 849,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianzi
+  rotate: true
+  xy: 78, 80
+  size: 5, 158
+  orig: 5, 158
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 527, 4
+  size: 19, 31
+  orig: 19, 31
+  offset: 0, 0
+  index: -1
+switch_0000_switch_00024.png
+  rotate: false
+  xy: 601, 2
+  size: 33, 24
+  orig: 93, 74
+  offset: 30, 1
+  index: -1
+switch_0001_switch_00025.png
+  rotate: true
+  xy: 818, 132
+  size: 38, 28
+  orig: 93, 74
+  offset: 27, 1
+  index: -1
+switch_0002_switch_00026.png
+  rotate: true
+  xy: 812, 76
+  size: 44, 35
+  orig: 93, 74
+  offset: 24, 0
+  index: -1
+switch_0003_switch_00027.png
+  rotate: false
+  xy: 795, 16
+  size: 49, 40
+  orig: 93, 74
+  offset: 21, 1
+  index: -1
+switch_0004_switch_00028.png
+  rotate: true
+  xy: 729, 114
+  size: 56, 49
+  orig: 93, 74
+  offset: 18, 0
+  index: -1
+switch_0005_switch_00029.png
+  rotate: false
+  xy: 168, 14
+  size: 66, 64
+  orig: 93, 74
+  offset: 13, 0
+  index: -1
+switch_0006_switch_00030.png
+  rotate: false
+  xy: 453, 21
+  size: 71, 73
+  orig: 93, 74
+  offset: 10, 1
+  index: -1
+switch_0007_switch_00031.png
+  rotate: true
+  xy: 154, 88
+  size: 82, 74
+  orig: 93, 74
+  offset: 7, 0
+  index: -1
+switch_0008_switch_00032.png
+  rotate: true
+  xy: 2, 77
+  size: 93, 74
+  orig: 93, 74
+  offset: 0, 0
+  index: -1
+switch_0009_switch_00033.png
+  rotate: true
+  xy: 78, 87
+  size: 83, 74
+  orig: 93, 74
+  offset: 4, 0
+  index: -1
+switch_0010_switch_00034.png
+  rotate: false
+  xy: 447, 96
+  size: 74, 74
+  orig: 93, 74
+  offset: 8, 0
+  index: -1
+switch_0011_switch_00035.png
+  rotate: false
+  xy: 607, 109
+  size: 68, 61
+  orig: 93, 74
+  offset: 12, 0
+  index: -1
+switch_0012_switch_00036.png
+  rotate: true
+  xy: 712, 49
+  size: 59, 49
+  orig: 93, 74
+  offset: 16, 1
+  index: -1
+switch_0013_switch_00037.png
+  rotate: false
+  xy: 738, 6
+  size: 55, 41
+  orig: 93, 74
+  offset: 18, 0
+  index: -1
+switch_0014_switch_00038.png
+  rotate: true
+  xy: 780, 122
+  size: 48, 36
+  orig: 93, 74
+  offset: 22, 0
+  index: -1
+switch_0015_switch_00039.png
+  rotate: false
+  xy: 654, 4
+  size: 41, 30
+  orig: 93, 74
+  offset: 25, 1
+  index: -1
+switch_0016_switch_00040.png
+  rotate: false
+  xy: 697, 6
+  size: 39, 28
+  orig: 93, 74
+  offset: 26, 0
+  index: -1
+tou
+  rotate: true
+  xy: 763, 58
+  size: 54, 47
+  orig: 54, 47
+  offset: 0, 0
+  index: -1
+walk_0000_switch-(1)_00000.png
+  rotate: true
+  xy: 86, 7
+  size: 71, 80
+  orig: 74, 85
+  offset: 3, 0
+  index: -1
+walk_0001_switch-(1)_00002.png
+  rotate: false
+  xy: 376, 90
+  size: 69, 80
+  orig: 74, 85
+  offset: 4, 0
+  index: -1
+walk_0002_switch-(1)_00004.png
+  rotate: false
+  xy: 382, 8
+  size: 69, 80
+  orig: 74, 85
+  offset: 3, 0
+  index: -1
+walk_0003_switch-(1)_00006.png
+  rotate: false
+  xy: 311, 6
+  size: 69, 81
+  orig: 74, 85
+  offset: 2, 0
+  index: -1
+walk_0004_switch-(1)_00008.png
+  rotate: false
+  xy: 304, 89
+  size: 70, 81
+  orig: 74, 85
+  offset: 1, 0
+  index: -1
+walk_0005_switch-(1)_00010.png
+  rotate: false
+  xy: 238, 3
+  size: 71, 82
+  orig: 74, 85
+  offset: 1, 0
+  index: -1
+walk_0006_switch-(1)_00012.png
+  rotate: true
+  xy: 2, 2
+  size: 73, 82
+  orig: 74, 85
+  offset: 0, 0
+  index: -1
+walk_0007_switch-(1)_00014.png
+  rotate: false
+  xy: 230, 87
+  size: 72, 83
+  orig: 74, 85
+  offset: 1, 1
+  index: -1
+walk_0008_switch-(1)_00016.png
+  rotate: true
+  xy: 523, 107
+  size: 63, 82
+  orig: 74, 85
+  offset: 5, 2
+  index: -1
+walk_0009_switch-(1)_00018.png
+  rotate: false
+  xy: 526, 25
+  size: 64, 80
+  orig: 74, 85
+  offset: 7, 4
+  index: -1
+walk_0010_switch-(1)_00020.png
+  rotate: false
+  xy: 592, 28
+  size: 60, 77
+  orig: 74, 85
+  offset: 11, 7
+  index: -1
+walk_0011_switch-(1)_00022.png
+  rotate: false
+  xy: 654, 36
+  size: 56, 71
+  orig: 74, 85
+  offset: 14, 14
+  index: -1
+walk_0012_switch-(1)_00024.png
+  rotate: false
+  xy: 677, 110
+  size: 50, 60
+  orig: 74, 85
+  offset: 15, 18
+  index: -1
+yinying
+  rotate: false
+  xy: 453, 2
+  size: 26, 17
+  orig: 26, 17
+  offset: 0, 0
+  index: -1
+youbi
+  rotate: false
+  xy: 560, 4
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 183, 2
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: false
+  xy: 481, 3
+  size: 20, 16
+  orig: 20, 16
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: true
+  xy: 588, 10
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+zuobi
+  rotate: true
+  xy: 196, 2
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 168, 3
+  size: 9, 13
+  orig: 9, 13
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 503, 5
+  size: 14, 22
+  orig: 14, 22
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: false
+  xy: 575, 7
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1

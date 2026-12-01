@@ -1,0 +1,90 @@
+
+b_enball.png
+size: 961,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_enball_0000_b_enball_00000.png
+  rotate: false
+  xy: 486, 4
+  size: 77, 78
+  orig: 81, 80
+  offset: 2, 1
+  index: -1
+b_enball_0001_b_enball_00001.png
+  rotate: true
+  xy: 565, 4
+  size: 78, 77
+  orig: 81, 80
+  offset: 3, 2
+  index: -1
+b_enball_0002_b_enball_00002.png
+  rotate: true
+  xy: 326, 3
+  size: 79, 78
+  orig: 81, 80
+  offset: 2, 2
+  index: -1
+b_enball_0003_b_enball_00003.png
+  rotate: false
+  xy: 2, 2
+  size: 80, 80
+  orig: 81, 80
+  offset: 1, 0
+  index: -1
+b_enball_0004_b_enball_00004.png
+  rotate: false
+  xy: 166, 2
+  size: 78, 80
+  orig: 81, 80
+  offset: 0, 0
+  index: -1
+b_enball_0005_b_enball_00005.png
+  rotate: false
+  xy: 644, 4
+  size: 77, 78
+  orig: 81, 80
+  offset: 0, 0
+  index: -1
+b_enball_0006_b_enball_00006.png
+  rotate: false
+  xy: 723, 4
+  size: 77, 78
+  orig: 81, 80
+  offset: 2, 1
+  index: -1
+b_enball_0007_b_enball_00007.png
+  rotate: true
+  xy: 802, 4
+  size: 78, 77
+  orig: 81, 80
+  offset: 3, 2
+  index: -1
+b_enball_0008_b_enball_00008.png
+  rotate: true
+  xy: 406, 3
+  size: 79, 78
+  orig: 81, 80
+  offset: 2, 2
+  index: -1
+b_enball_0009_b_enball_00009.png
+  rotate: false
+  xy: 84, 2
+  size: 80, 80
+  orig: 81, 80
+  offset: 1, 0
+  index: -1
+b_enball_0010_b_enball_00010.png
+  rotate: false
+  xy: 246, 2
+  size: 78, 80
+  orig: 81, 80
+  offset: 0, 0
+  index: -1
+b_enball_0011_b_enball_00011.png
+  rotate: true
+  xy: 881, 5
+  size: 77, 78
+  orig: 81, 80
+  offset: 0, 0
+  index: -1

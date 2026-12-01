@@ -1,0 +1,41 @@
+
+shengjie-effect.png
+size: 821,330
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ck-g3
+  rotate: true
+  xy: 337, 9
+  size: 320, 314
+  orig: 335, 328
+  offset: 5, 6
+  index: -1
+ck-g4
+  rotate: false
+  xy: 1, 1
+  size: 335, 328
+  orig: 335, 328
+  offset: 0, 0
+  index: -1
+ck-g6
+  rotate: true
+  xy: 718, 228
+  size: 101, 102
+  orig: 112, 112
+  offset: 5, 5
+  index: -1
+ck-g7
+  rotate: false
+  xy: 652, 12
+  size: 112, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+sxeffect2
+  rotate: true
+  xy: 652, 125
+  size: 204, 65
+  orig: 248, 84
+  offset: 25, 10
+  index: -1

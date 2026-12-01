@@ -1,0 +1,16 @@
+<TextureAtlas name="effect_shengxing_star" imagePath="texture.png">
+ <SubTexture name="xingxingdi" x="298" y="159" width="98" height="95"/>
+ <SubTexture name="xingxing" x="267" y="342" width="88" height="88"/>
+ <SubTexture name="xingxingliuguang1" x="396" y="159" width="89" height="88"/>
+ <SubTexture name="xingxingliuguang2" x="396" y="247" width="89" height="88"/>
+ <SubTexture name="xingxingliuguang3" x="178" y="318" width="89" height="88"/>
+ <SubTexture name="xingxingliuguang4" x="387" y="335" width="89" height="88"/>
+ <SubTexture name="xingxingliuguang5" x="0" y="318" width="89" height="88"/>
+ <SubTexture name="xingxingliuguang6" x="89" y="318" width="89" height="88"/>
+ <SubTexture name="xingxingliuguang7" x="298" y="254" width="89" height="88"/>
+ <SubTexture name="shengxing-lizi1" x="149" y="159" width="149" height="159"/>
+ <SubTexture name="shengxing-lizi2" x="0" y="0" width="149" height="159"/>
+ <SubTexture name="shengxing-lizi3" x="149" y="0" width="149" height="159"/>
+ <SubTexture name="shengxing-lizi4" x="298" y="0" width="149" height="159"/>
+ <SubTexture name="shengxing-lizi5" x="0" y="159" width="149" height="159"/>
+</TextureAtlas>

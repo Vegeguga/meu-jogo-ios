@@ -1,0 +1,11 @@
+<TextureAtlas name="act_wupin_01" imagePath="texture.png">
+ <SubTexture name="act_wupin_01_49253" x="125" y="0" width="125" height="126"/>
+ <SubTexture name="act_wupin_01_38389" x="250" y="0" width="125" height="126"/>
+ <SubTexture name="act_wupin_01_46142" x="0" y="0" width="125" height="126"/>
+ <SubTexture name="act_wupin_01_35643" x="375" y="126" width="125" height="126"/>
+ <SubTexture name="act_wupin_01_56868" x="125" y="126" width="125" height="126"/>
+ <SubTexture name="act_wupin_01_37891" x="375" y="0" width="125" height="126"/>
+ <SubTexture name="act_wupin_01_60328" x="250" y="126" width="125" height="126"/>
+ <SubTexture name="act_wupin_01_64569" x="0" y="126" width="125" height="126"/>
+ <SubTexture name="act_wupin_01_34001" x="0" y="252" width="125" height="126"/>
+</TextureAtlas>

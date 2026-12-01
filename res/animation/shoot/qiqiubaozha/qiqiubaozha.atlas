@@ -1,0 +1,62 @@
+
+qiqiubaozha.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ff1/heilong-baokai (2)
+  rotate: false
+  xy: 780, 271
+  size: 175, 175
+  orig: 202, 197
+  offset: 18, 11
+  index: -1
+ff1/heilong-baokai (3)
+  rotate: true
+  xy: 388, 265
+  size: 181, 194
+  orig: 202, 197
+  offset: 9, 0
+  index: -1
+ff1/heilong-baokai (4)
+  rotate: false
+  xy: 201, 253
+  size: 185, 193
+  orig: 202, 197
+  offset: 8, 0
+  index: -1
+ff1/heilong-baokai (5)
+  rotate: false
+  xy: 2, 57
+  size: 191, 192
+  orig: 202, 197
+  offset: 8, 2
+  index: -1
+ff1/heilong-baokai (6)
+  rotate: false
+  xy: 2, 251
+  size: 197, 195
+  orig: 202, 197
+  offset: 5, 2
+  index: -1
+ff1/heilong-baokai (7)
+  rotate: false
+  xy: 584, 265
+  size: 194, 181
+  orig: 202, 197
+  offset: 5, 12
+  index: -1
+ff1/heilong-baokai (8)
+  rotate: false
+  xy: 388, 113
+  size: 199, 150
+  orig: 202, 197
+  offset: 0, 26
+  index: -1
+q4/1903fsk2
+  rotate: false
+  xy: 2, 2
+  size: 55, 53
+  orig: 56, 56
+  offset: 1, 2
+  index: -1

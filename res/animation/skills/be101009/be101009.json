@@ -1,0 +1,127 @@
+{
+    "animations": {
+        "mv": {
+            "bones": {
+                "eff1_atk1_1": {
+                    "rotate": [{
+                            "angle": 0,
+                            "time": 0.4
+                        }
+                    ],
+                    "scale": [{
+                            "time": 0.4,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ],
+                    "translate": [{
+                            "time": 0.4,
+                            "x": 73.76,
+                            "y": 45.18
+                        }
+                    ]
+                },
+                "eff1_atk1_2": {
+                    "rotate": [{
+                            "angle": 0,
+                            "time": 0.4
+                        }
+                    ],
+                    "scale": [{
+                            "time": 0.4,
+                            "x": 1,
+                            "y": 1
+                        }, {
+                            "time": 0.5667,
+                            "x": 0.851,
+                            "y": 0.851
+                        }
+                    ],
+                    "translate": [{
+                            "time": 0.4,
+                            "x": 121.7,
+                            "y": 44.26
+                        }
+                    ]
+                }
+            },
+            "slots": {
+                "eff1_atk1_1": {
+                    "attachment": [{
+                            "name": "eff/eff1_00001",
+                            "time": 0.4
+                        }, {
+                            "name": "eff/eff1_00003",
+                            "time": 0.4667
+                        }, {
+                            "name": null,
+                            "time": 0.5333
+                        }
+                    ]
+                },
+                "eff1_atk1_2": {
+                    "attachment": [{
+                            "name": "eff/eff2_00003",
+                            "time": 0.4
+                        }, {
+                            "name": null,
+                            "time": 0.5
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "bones": [{
+            "name": "root"
+        }, {
+            "name": "eff1",
+            "parent": "root"
+        }, {
+            "name": "eff_atk1",
+            "parent": "eff1"
+        }, {
+            "name": "eff1_atk1_1",
+            "parent": "eff_atk1"
+        }, {
+            "name": "eff1_atk1_2",
+            "parent": "eff_atk1"
+        }
+    ],
+    "skeleton": {
+        "hash": "ij0AyVNDxEeQhWzYBWPU/pvNnvs",
+        "height": 0,
+        "spine": "3.6.51",
+        "width": 0
+    },
+    "skins": {
+        "default": {
+            "eff1_atk1_1": {
+                "eff/eff1_00001": {
+                    "height": 142,
+                    "width": 156
+                },
+                "eff/eff1_00003": {
+                    "height": 142,
+                    "width": 156
+                }
+            },
+            "eff1_atk1_2": {
+                "eff/eff2_00003": {
+                    "height": 283,
+                    "width": 277
+                }
+            }
+        }
+    },
+    "slots": [{
+            "blend": "additive",
+            "bone": "eff1_atk1_1",
+            "name": "eff1_atk1_1"
+        }, {
+            "blend": "additive",
+            "bone": "eff1_atk1_2",
+            "name": "eff1_atk1_2"
+        }
+    ]
+}

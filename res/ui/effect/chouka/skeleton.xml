@@ -1,0 +1,94 @@
+<dragonBones name="chouka" frameRate="24" version="2.3">
+ <armature name="chouka">
+  <bone name="chouka_0000_chouka_00000.png.png">
+   <transform x="-1.95" y="1.05" skX="0" skY="0" scX="2" scY="2"/>
+  </bone>
+  <skin name="default">
+   <slot name="chouka_0000_chouka_00000.png.png" parent="chouka_0000_chouka_00000.png.png" z="0">
+    <display name="chouka_99556" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="26.5" pY="9"/>
+    </display>
+    <display name="chouka_49662" type="image">
+     <transform x="0.05" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="56.55" pY="50.6"/>
+    </display>
+    <display name="chouka_78800" type="image">
+     <transform x="0.05" y="0.05" skX="0" skY="0" scX="1" scY="1" pX="58.55" pY="80.6"/>
+    </display>
+    <display name="chouka_71839" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="86.25" pY="111"/>
+    </display>
+    <display name="chouka_56313" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="86.25" pY="113.5"/>
+    </display>
+    <display name="chouka_34997" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="74.5" pY="111"/>
+    </display>
+    <display name="chouka_23363" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="86.25" pY="113.5"/>
+    </display>
+    <display name="chouka_93526" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="86.25" pY="113.5"/>
+    </display>
+    <display name="chouka_99766" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="86.25" pY="113.5"/>
+    </display>
+    <display name="chouka_17511" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="66.05" pY="112"/>
+    </display>
+    <display name="chouka_48202" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="59.05" pY="110.5"/>
+    </display>
+    <display name="chouka_89195" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="62.05" pY="102"/>
+    </display>
+    <display name="chouka_46029" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="55.05" pY="86.5"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="27" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="chouka_0000_chouka_00000.png.png" scale="1" offset="0">
+    <frame z="0" duration="1">
+     <transform x="-1.95" y="1.05" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-2" y="-66" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-4" y="-116" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-6" y="-165" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-6" y="-160.05" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-3.95" y="-165" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="-6" y="-160.05" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="-6" y="-160.05" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="-6" y="-160.05" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="-1" y="-163" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="2">
+     <transform x="-1" y="-166" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="2">
+     <transform x="-3" y="-169" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="2">
+     <transform x="-3" y="-136" skX="0" skY="0" scX="2" scY="2" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

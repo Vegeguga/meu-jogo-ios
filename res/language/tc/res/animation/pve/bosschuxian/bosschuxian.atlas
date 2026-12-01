@@ -1,0 +1,111 @@
+
+bosschuxian.png
+size: 991,178
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BOSS
+  rotate: false
+  xy: 0, 42
+  size: 298, 71
+  orig: 481, 71
+  offset: 108, 0
+  index: -1
+di
+  rotate: false
+  xy: 0, 113
+  size: 658, 65
+  orig: 737, 73
+  offset: 44, 4
+  index: -1
+guang0002
+  rotate: false
+  xy: 962, 156
+  size: 27, 22
+  orig: 550, 400
+  offset: 129, 228
+  index: -1
+guang0003
+  rotate: false
+  xy: 860, 32
+  size: 69, 71
+  orig: 550, 400
+  offset: 124, 179
+  index: -1
+guang0004
+  rotate: true
+  xy: 369, 4
+  size: 109, 71
+  orig: 550, 400
+  offset: 131, 179
+  index: -1
+guang0005
+  rotate: true
+  xy: 720, 23
+  size: 80, 71
+  orig: 550, 400
+  offset: 197, 179
+  index: -1
+guang0006
+  rotate: true
+  xy: 580, 7
+  size: 106, 71
+  orig: 550, 400
+  offset: 218, 179
+  index: -1
+guang0007
+  rotate: true
+  xy: 298, 3
+  size: 110, 71
+  orig: 550, 400
+  offset: 265, 179
+  index: -1
+guang0008
+  rotate: true
+  xy: 440, 5
+  size: 108, 71
+  orig: 550, 400
+  offset: 309, 179
+  index: -1
+guang0009
+  rotate: true
+  xy: 791, 30
+  size: 73, 69
+  orig: 550, 400
+  offset: 349, 179
+  index: -1
+guang0010
+  rotate: false
+  xy: 962, 141
+  size: 16, 15
+  orig: 550, 400
+  offset: 393, 179
+  index: -1
+guang0011
+  rotate: true
+  xy: 511, 3
+  size: 110, 69
+  orig: 550, 400
+  offset: 371, 245
+  index: -1
+guang0012
+  rotate: true
+  xy: 651, 0
+  size: 103, 69
+  orig: 550, 400
+  offset: 413, 245
+  index: -1
+guang0013
+  rotate: true
+  xy: 929, 43
+  size: 60, 62
+  orig: 550, 400
+  offset: 456, 245
+  index: -1
+xian1
+  rotate: false
+  xy: 658, 103
+  size: 304, 75
+  orig: 335, 111
+  offset: 15, 17
+  index: -1

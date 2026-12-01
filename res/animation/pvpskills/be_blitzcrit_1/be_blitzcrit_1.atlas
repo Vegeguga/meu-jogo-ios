@@ -1,0 +1,237 @@
+
+be_blitzcrit_1.png
+size: 219,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+critdanzhu/010001
+  rotate: true
+  xy: 94, 5
+  size: 8, 13
+  orig: 120, 120
+  offset: 64, 55
+  index: -1
+critdanzhu/010002
+  rotate: true
+  xy: 80, 4
+  size: 9, 12
+  orig: 120, 120
+  offset: 62, 68
+  index: -1
+critdanzhu/010003
+  rotate: false
+  xy: 147, 6
+  size: 8, 9
+  orig: 120, 120
+  offset: 61, 74
+  index: -1
+critdanzhu/010004
+  rotate: false
+  xy: 157, 6
+  size: 8, 9
+  orig: 120, 120
+  offset: 61, 76
+  index: -1
+critdanzhu/010005
+  rotate: false
+  xy: 167, 6
+  size: 8, 9
+  orig: 120, 120
+  offset: 60, 77
+  index: -1
+critdanzhu/010006
+  rotate: false
+  xy: 210, 244
+  size: 7, 8
+  orig: 120, 120
+  offset: 60, 77
+  index: -1
+critdanzhu/010007
+  rotate: false
+  xy: 210, 234
+  size: 7, 8
+  orig: 120, 120
+  offset: 60, 76
+  index: -1
+critdanzhu/010008
+  rotate: false
+  xy: 109, 43
+  size: 9, 9
+  orig: 120, 120
+  offset: 58, 72
+  index: -1
+critdanzhu/010009
+  rotate: true
+  xy: 109, 5
+  size: 8, 12
+  orig: 120, 120
+  offset: 58, 64
+  index: -1
+critdanzhu/010010
+  rotate: true
+  xy: 64, 5
+  size: 8, 14
+  orig: 120, 120
+  offset: 57, 47
+  index: -1
+critdanzhu/010011
+  rotate: false
+  xy: 177, 6
+  size: 8, 9
+  orig: 120, 120
+  offset: 57, 31
+  index: -1
+critdanzhu/010012
+  rotate: false
+  xy: 120, 42
+  size: 8, 10
+  orig: 120, 120
+  offset: 55, 34
+  index: -1
+critdanzhu/010013
+  rotate: true
+  xy: 207, 8
+  size: 7, 9
+  orig: 120, 120
+  offset: 55, 38
+  index: -1
+critdanzhu/010014
+  rotate: false
+  xy: 137, 5
+  size: 8, 10
+  orig: 120, 120
+  offset: 54, 40
+  index: -1
+critdanzhu/010015
+  rotate: false
+  xy: 210, 195
+  size: 7, 7
+  orig: 120, 120
+  offset: 53, 43
+  index: -1
+critdanzhu/010016
+  rotate: false
+  xy: 210, 224
+  size: 7, 8
+  orig: 120, 120
+  offset: 52, 43
+  index: -1
+critdanzhu/010017
+  rotate: false
+  xy: 210, 214
+  size: 7, 8
+  orig: 120, 120
+  offset: 52, 42
+  index: -1
+critdanzhu/010018
+  rotate: false
+  xy: 210, 186
+  size: 7, 7
+  orig: 120, 120
+  offset: 51, 41
+  index: -1
+critdanzhu/010019
+  rotate: false
+  xy: 210, 204
+  size: 7, 8
+  orig: 120, 120
+  offset: 50, 38
+  index: -1
+critdanzhu/010020
+  rotate: false
+  xy: 187, 6
+  size: 8, 9
+  orig: 120, 120
+  offset: 49, 32
+  index: -1
+critdanzhu/010021
+  rotate: true
+  xy: 123, 5
+  size: 8, 12
+  orig: 120, 120
+  offset: 49, 19
+  index: -1
+critdanzhu/010022
+  rotate: false
+  xy: 197, 7
+  size: 8, 8
+  orig: 120, 120
+  offset: 49, 15
+  index: -1
+critdanzhu/010023
+  rotate: false
+  xy: 197, 7
+  size: 8, 8
+  orig: 120, 120
+  offset: 49, 15
+  index: -1
+critguang/01
+  rotate: false
+  xy: 2, 2
+  size: 60, 34
+  orig: 90, 60
+  offset: 17, 13
+  index: -1
+critguang2/010001
+  rotate: false
+  xy: 64, 15
+  size: 65, 21
+  orig: 120, 60
+  offset: 29, 17
+  index: -1
+critguang2/010002
+  rotate: true
+  xy: 109, 221
+  size: 63, 5
+  orig: 120, 60
+  offset: 30, 25
+  index: -1
+critshandian/010001
+  rotate: false
+  xy: 121, 254
+  size: 95, 264
+  orig: 180, 300
+  offset: 32, 25
+  index: -1
+critshandian/010003
+  rotate: false
+  xy: 170, 141
+  size: 38, 111
+  orig: 90, 150
+  offset: 22, 21
+  index: -1
+critshandian/010004
+  rotate: false
+  xy: 2, 38
+  size: 105, 246
+  orig: 180, 300
+  offset: 40, 29
+  index: -1
+critshandian/010005
+  rotate: true
+  xy: 131, 17
+  size: 35, 82
+  orig: 90, 150
+  offset: 29, 22
+  index: -1
+critshandian/010006
+  rotate: false
+  xy: 2, 286
+  size: 117, 232
+  orig: 180, 300
+  offset: 43, 36
+  index: -1
+critshandian/010007
+  rotate: false
+  xy: 109, 109
+  size: 59, 110
+  orig: 90, 150
+  offset: 24, 19
+  index: -1
+critshandian/010008
+  rotate: true
+  xy: 109, 54
+  size: 53, 101
+  orig: 90, 150
+  offset: 25, 23
+  index: -1

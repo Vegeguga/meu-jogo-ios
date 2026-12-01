@@ -1,0 +1,62 @@
+
+be_windexplode.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/ewgw (1)
+  rotate: true
+  xy: 325, 2
+  size: 130, 127
+  orig: 168, 160
+  offset: 16, 23
+  index: -1
+1/ewgw (2)
+  rotate: false
+  xy: 2, 120
+  size: 160, 134
+  orig: 168, 160
+  offset: 6, 12
+  index: -1
+1/ewgw (3)
+  rotate: false
+  xy: 325, 134
+  size: 147, 120
+  orig: 168, 160
+  offset: 12, 24
+  index: -1
+1/ewgw (4)
+  rotate: false
+  xy: 753, 134
+  size: 126, 120
+  orig: 168, 160
+  offset: 18, 24
+  index: -1
+atk2-bk_0000_atk2-sj-(1).png
+  rotate: false
+  xy: 622, 127
+  size: 129, 127
+  orig: 163, 139
+  offset: 14, 12
+  index: -1
+atk2-bk_0002_atk2-sj-(3).png
+  rotate: false
+  xy: 164, 121
+  size: 159, 133
+  orig: 163, 139
+  offset: 4, 2
+  index: -1
+atk2-bk_0004_atk2-sj-(5).png
+  rotate: false
+  xy: 474, 135
+  size: 146, 119
+  orig: 163, 139
+  offset: 10, 14
+  index: -1
+atk2-bk_0006_atk2-sj-(7).png
+  rotate: false
+  xy: 881, 135
+  size: 126, 119
+  orig: 163, 139
+  offset: 16, 14
+  index: -1

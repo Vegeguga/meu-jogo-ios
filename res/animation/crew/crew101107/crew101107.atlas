@@ -1,0 +1,181 @@
+
+crew101107.png
+size: 917,299
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/smk0001
+  rotate: true
+  xy: 724, 100
+  size: 90, 78
+  orig: 160, 120
+  offset: 36, 6
+  index: -1
+1/smk0002
+  rotate: false
+  xy: 804, 131
+  size: 94, 82
+  orig: 160, 120
+  offset: 32, 6
+  index: -1
+1/smk0003
+  rotate: false
+  xy: 804, 215
+  size: 99, 82
+  orig: 160, 120
+  offset: 27, 9
+  index: -1
+1/smk0004
+  rotate: true
+  xy: 720, 192
+  size: 105, 82
+  orig: 160, 120
+  offset: 24, 12
+  index: -1
+1/smk0005
+  rotate: true
+  xy: 644, 184
+  size: 113, 74
+  orig: 160, 120
+  offset: 20, 15
+  index: -1
+1/smk0006
+  rotate: true
+  xy: 651, 63
+  size: 77, 71
+  orig: 160, 120
+  offset: 60, 18
+  index: -1
+bz1
+  rotate: false
+  xy: 301, 2
+  size: 124, 133
+  orig: 136, 142
+  offset: 6, 0
+  index: -1
+bz2
+  rotate: false
+  xy: 2, 89
+  size: 137, 208
+  orig: 137, 208
+  offset: 0, 0
+  index: -1
+bz3
+  rotate: false
+  xy: 445, 147
+  size: 84, 150
+  orig: 84, 152
+  offset: 0, 0
+  index: -1
+ds
+  rotate: false
+  xy: 283, 137
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+ht1
+  rotate: true
+  xy: 651, 7
+  size: 54, 64
+  orig: 54, 64
+  offset: 0, 0
+  index: -1
+qg1
+  rotate: false
+  xy: 2, 2
+  size: 141, 85
+  orig: 141, 85
+  offset: 0, 0
+  index: -1
+qt1
+  rotate: false
+  xy: 863, 63
+  size: 52, 66
+  orig: 52, 66
+  offset: 0, 0
+  index: -1
+t1
+  rotate: true
+  xy: 531, 169
+  size: 128, 111
+  orig: 132, 118
+  offset: 0, 7
+  index: -1
+t2
+  rotate: true
+  xy: 141, 112
+  size: 185, 140
+  orig: 185, 140
+  offset: 0, 0
+  index: -1
+t3
+  rotate: false
+  xy: 427, 5
+  size: 138, 130
+  orig: 138, 130
+  offset: 0, 0
+  index: -1
+wb2
+  rotate: true
+  xy: 145, 5
+  size: 105, 154
+  orig: 105, 154
+  offset: 0, 0
+  index: -1
+xb1
+  rotate: false
+  xy: 644, 142
+  size: 78, 40
+  orig: 78, 40
+  offset: 0, 0
+  index: -1
+xb2
+  rotate: true
+  xy: 724, 4
+  size: 94, 73
+  orig: 94, 73
+  offset: 0, 0
+  index: -1
+xb3
+  rotate: true
+  xy: 799, 24
+  size: 74, 62
+  orig: 74, 62
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: true
+  xy: 567, 11
+  size: 126, 82
+  orig: 126, 82
+  offset: 0, 0
+  index: -1
+yjjj
+  rotate: true
+  xy: 283, 118
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+z1
+  rotate: false
+  xy: 531, 139
+  size: 44, 28
+  orig: 44, 28
+  offset: 0, 0
+  index: -1
+z2
+  rotate: true
+  xy: 863, 11
+  size: 50, 33
+  orig: 50, 33
+  offset: 0, 0
+  index: -1
+z3
+  rotate: false
+  xy: 577, 139
+  size: 44, 28
+  orig: 44, 28
+  offset: 0, 0
+  index: -1

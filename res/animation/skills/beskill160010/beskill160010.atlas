@@ -1,0 +1,20 @@
+
+beskill160010.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/2/25555
+  rotate: true
+  xy: 264, 2
+  size: 128, 259
+  orig: 128, 260
+  offset: 0, 0
+  index: -1
+images/25
+  rotate: true
+  xy: 2, 2
+  size: 128, 260
+  orig: 128, 260
+  offset: 0, 0
+  index: -1

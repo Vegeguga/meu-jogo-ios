@@ -1,0 +1,62 @@
+
+d130007.png
+size: 101,129
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_leidianjian_00014
+  rotate: false
+  xy: 0, 96
+  size: 101, 33
+  orig: 105, 41
+  offset: 4, 4
+  index: -1
+_0007_leidianjian_00007
+  rotate: false
+  xy: 0, 96
+  size: 101, 33
+  orig: 105, 41
+  offset: 4, 4
+  index: -1
+_0003_leidianjian_00011
+  rotate: false
+  xy: 0, 96
+  size: 101, 33
+  orig: 105, 41
+  offset: 4, 4
+  index: -1
+_0001_leidianjian_00013
+  rotate: false
+  xy: 0, 64
+  size: 101, 32
+  orig: 105, 41
+  offset: 3, 4
+  index: -1
+_0004_leidianjian_00010
+  rotate: false
+  xy: 0, 64
+  size: 101, 32
+  orig: 105, 41
+  offset: 3, 4
+  index: -1
+_0002_leidianjian_00012
+  rotate: false
+  xy: 0, 32
+  size: 101, 32
+  orig: 105, 41
+  offset: 3, 4
+  index: -1
+_0005_leidianjian_00009
+  rotate: false
+  xy: 0, 32
+  size: 101, 32
+  orig: 105, 41
+  offset: 3, 4
+  index: -1
+_0006_leidianjian_00008
+  rotate: false
+  xy: 0, 0
+  size: 100, 32
+  orig: 105, 41
+  offset: 4, 4
+  index: -1

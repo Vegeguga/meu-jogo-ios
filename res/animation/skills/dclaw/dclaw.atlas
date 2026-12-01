@@ -1,0 +1,41 @@
+
+dclaw.png
+size: 953,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+crit_0000_CRIT_00019.png
+  rotate: false
+  xy: 649, 3
+  size: 164, 148
+  orig: 251, 206
+  offset: 38, 58
+  index: -1
+crit_0001_CRIT_00020.png
+  rotate: false
+  xy: 463, 2
+  size: 184, 149
+  orig: 251, 206
+  offset: 35, 1
+  index: -1
+crit_0002_CRIT_00021.png
+  rotate: false
+  xy: 255, 15
+  size: 206, 136
+  orig: 251, 206
+  offset: 23, 2
+  index: -1
+crit_0003_CRIT_00022.png
+  rotate: false
+  xy: 2, 12
+  size: 251, 139
+  orig: 251, 206
+  offset: 0, 0
+  index: -1
+crit_0004_CRIT_00023.png
+  rotate: true
+  xy: 815, 6
+  size: 145, 136
+  orig: 251, 206
+  offset: 64, 5
+  index: -1

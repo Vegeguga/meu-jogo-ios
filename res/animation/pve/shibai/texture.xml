@@ -1,0 +1,12 @@
+<TextureAtlas name="shibai" imagePath="texture.png">
+ <SubTexture name="shibai (1).png" x="355" y="236" width="353" height="234"/>
+ <SubTexture name="shibai (3).png" x="0" y="472" width="353" height="234"/>
+ <SubTexture name="shibai (5).png" x="355" y="708" width="353" height="234"/>
+ <SubTexture name="shibai (7).png" x="355" y="472" width="353" height="234"/>
+ <SubTexture name="shibai (9).png" x="0" y="708" width="353" height="234"/>
+ <SubTexture name="shibai (11).png" x="0" y="236" width="353" height="234"/>
+ <SubTexture name="shibai (13).png" x="355" y="944" width="353" height="234"/>
+ <SubTexture name="shibai (15).png" x="355" y="0" width="353" height="234"/>
+ <SubTexture name="shibai (17).png" x="0" y="944" width="353" height="234"/>
+ <SubTexture name="shibai (19).png" x="0" y="0" width="353" height="234"/>
+</TextureAtlas>

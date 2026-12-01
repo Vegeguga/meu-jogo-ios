@@ -1,0 +1,62 @@
+
+b_darkfire.png
+size: 408,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xzgx0001
+  rotate: false
+  xy: 2, 5
+  size: 16, 11
+  orig: 100, 60
+  offset: 57, 43
+  index: -1
+xzgx0002
+  rotate: false
+  xy: 371, 2
+  size: 30, 18
+  orig: 100, 60
+  offset: 57, 36
+  index: -1
+xzgx0003
+  rotate: true
+  xy: 371, 22
+  size: 38, 35
+  orig: 100, 60
+  offset: 57, 19
+  index: -1
+xzgx0004
+  rotate: false
+  xy: 249, 16
+  size: 70, 44
+  orig: 100, 60
+  offset: 28, 8
+  index: -1
+xzgx0005
+  rotate: false
+  xy: 2, 18
+  size: 95, 42
+  orig: 100, 60
+  offset: 5, 5
+  index: -1
+xzgx0006
+  rotate: false
+  xy: 99, 8
+  size: 78, 52
+  orig: 100, 60
+  offset: 1, 2
+  index: -1
+xzgx0007
+  rotate: false
+  xy: 179, 2
+  size: 68, 58
+  orig: 100, 60
+  offset: 0, 0
+  index: -1
+xzgx0008
+  rotate: false
+  xy: 321, 12
+  size: 48, 48
+  orig: 100, 60
+  offset: 0, 12
+  index: -1

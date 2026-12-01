@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker http://texturepacker.com-->
+<!-- $TexturePacker:SmartUpdate:d723ab6321ee70083ea1a4408946abe7$ -->
+<TextureAtlas imagePath="texture.png">
+    <SubTexture name="effect_baoxiang_11859" x="2" y="290" width="210" height="159"/>
+    <SubTexture name="effect_baoxiang_16685" x="151" y="2" width="101" height="107" frameX="-32" frameY="-24" frameWidth="149" frameHeight="153"/>
+    <SubTexture name="effect_baoxiang_20951" x="2" y="75" width="141" height="142" frameX="-12" frameY="-12" frameWidth="167" frameHeight="166"/>
+    <SubTexture name="effect_baoxiang_2358" x="28" y="2" width="50" height="50" frameX="-2" frameY="-2" frameWidth="56" frameHeight="56"/>
+    <SubTexture name="effect_baoxiang_32212" x="254" y="2" width="125" height="133" frameX="-19" frameY="-10" frameWidth="149" frameHeight="153"/>
+    <SubTexture name="effect_baoxiang_54877" x="294" y="137" width="129" height="153" frameX="-8" frameY="0" frameWidth="149" frameHeight="153"/>
+    <SubTexture name="effect_baoxiang_67648" x="145" y="137" width="147" height="151" frameX="0" frameY="0" frameWidth="149" frameHeight="153"/>
+    <SubTexture name="effect_baoxiang_6966" x="2" y="2" width="24" height="33" frameX="-4" frameY="0" frameWidth="32" frameHeight="33"/>
+    <SubTexture name="effect_baoxiang_72057" x="214" y="292" width="219" height="176"/>
+    <SubTexture name="effect_baoxiang_72382" x="80" y="2" width="69" height="71" frameX="-47" frameY="-41" frameWidth="149" frameHeight="153"/>
+</TextureAtlas>

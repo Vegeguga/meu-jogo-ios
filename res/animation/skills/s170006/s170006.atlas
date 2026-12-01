@@ -1,0 +1,13 @@
+
+s170006.png
+size: 30,36
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shitou_ban2
+  rotate: false
+  xy: 2, 2
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1

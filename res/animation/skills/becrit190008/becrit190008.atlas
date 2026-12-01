@@ -1,0 +1,132 @@
+
+becrit190008.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/14/li_00000
+  rotate: false
+  xy: 366, 102
+  size: 142, 111
+  orig: 180, 180
+  offset: 20, 29
+  index: -1
+eff/14/li_00001
+  rotate: false
+  xy: 184, 200
+  size: 180, 150
+  orig: 180, 180
+  offset: 0, 19
+  index: -1
+eff/14/li_00002
+  rotate: false
+  xy: 2, 341
+  size: 180, 169
+  orig: 180, 180
+  offset: 0, 11
+  index: -1
+eff/14/li_00003
+  rotate: false
+  xy: 366, 360
+  size: 180, 150
+  orig: 180, 180
+  offset: 0, 19
+  index: -1
+eff/14/li_00004
+  rotate: false
+  xy: 2, 175
+  size: 180, 164
+  orig: 180, 180
+  offset: 0, 12
+  index: -1
+eff/14/li_00005
+  rotate: false
+  xy: 184, 352
+  size: 180, 158
+  orig: 180, 180
+  offset: 0, 14
+  index: -1
+eff/14/li_00006
+  rotate: false
+  xy: 2, 15
+  size: 180, 158
+  orig: 180, 180
+  offset: 0, 14
+  index: -1
+eff/14/li_00007
+  rotate: false
+  xy: 184, 55
+  size: 180, 143
+  orig: 180, 180
+  offset: 0, 20
+  index: -1
+eff/14/li_00008
+  rotate: false
+  xy: 366, 215
+  size: 180, 143
+  orig: 180, 180
+  offset: 0, 20
+  index: -1
+eff/14/li_00009
+  rotate: false
+  xy: 548, 391
+  size: 156, 119
+  orig: 180, 180
+  offset: 14, 30
+  index: -1
+eff/14/li_00010
+  rotate: false
+  xy: 366, 2
+  size: 117, 98
+  orig: 180, 180
+  offset: 31, 46
+  index: -1
+eff/14/li_00011
+  rotate: false
+  xy: 548, 290
+  size: 118, 99
+  orig: 180, 180
+  offset: 31, 45
+  index: -1
+eff/14/li_00012
+  rotate: false
+  xy: 706, 411
+  size: 117, 99
+  orig: 180, 180
+  offset: 32, 45
+  index: -1
+eff/14/li_00013
+  rotate: false
+  xy: 825, 411
+  size: 116, 99
+  orig: 180, 180
+  offset: 33, 45
+  index: -1
+eff/14/li_00014
+  rotate: false
+  xy: 548, 217
+  size: 101, 71
+  orig: 180, 180
+  offset: 48, 63
+  index: -1
+eff/14/li_00015
+  rotate: true
+  xy: 943, 408
+  size: 102, 70
+  orig: 180, 180
+  offset: 48, 64
+  index: -1
+eff/14/li_00016
+  rotate: true
+  xy: 510, 111
+  size: 102, 69
+  orig: 180, 180
+  offset: 48, 64
+  index: -1
+eff/14/li_00017
+  rotate: true
+  xy: 581, 122
+  size: 93, 60
+  orig: 180, 180
+  offset: 49, 73
+  index: -1

@@ -1,0 +1,41 @@
+
+s110006.png
+size: 774,174
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+crit (1)
+  rotate: true
+  xy: 495, 9
+  size: 163, 156
+  orig: 177, 170
+  offset: 0, 14
+  index: -1
+crit (2)
+  rotate: false
+  xy: 169, 4
+  size: 164, 168
+  orig: 177, 170
+  offset: 5, 2
+  index: -1
+crit (3)
+  rotate: false
+  xy: 2, 4
+  size: 165, 168
+  orig: 177, 170
+  offset: 11, 1
+  index: -1
+crit (4)
+  rotate: false
+  xy: 335, 2
+  size: 158, 170
+  orig: 177, 170
+  offset: 19, 0
+  index: -1
+crit (5)
+  rotate: false
+  xy: 653, 24
+  size: 119, 148
+  orig: 177, 170
+  offset: 43, 7
+  index: -1

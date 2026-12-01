@@ -1,0 +1,160 @@
+
+zhandoushengli.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+010001
+  rotate: false
+  xy: 497, 60
+  size: 65, 64
+  orig: 220, 160
+  offset: 73, 49
+  index: -1
+010002
+  rotate: false
+  xy: 728, 248
+  size: 109, 109
+  orig: 220, 160
+  offset: 50, 26
+  index: -1
+010003
+  rotate: false
+  xy: 615, 152
+  size: 99, 98
+  orig: 220, 160
+  offset: 55, 32
+  index: -1
+010004
+  rotate: false
+  xy: 716, 163
+  size: 85, 83
+  orig: 220, 160
+  offset: 63, 39
+  index: -1
+010005
+  rotate: false
+  xy: 239, 44
+  size: 144, 144
+  orig: 440, 320
+  offset: 139, 89
+  index: -1
+010006
+  rotate: false
+  xy: 839, 270
+  size: 100, 113
+  orig: 440, 320
+  offset: 160, 108
+  index: -1
+010007
+  rotate: false
+  xy: 385, 65
+  size: 110, 125
+  orig: 440, 320
+  offset: 155, 100
+  index: -1
+010008
+  rotate: false
+  xy: 375, 192
+  size: 126, 136
+  orig: 440, 320
+  offset: 148, 92
+  index: -1
+010010
+  rotate: false
+  xy: 400, 349
+  size: 154, 160
+  orig: 440, 320
+  offset: 134, 78
+  index: -1
+010012
+  rotate: false
+  xy: 219, 330
+  size: 179, 179
+  orig: 440, 320
+  offset: 121, 66
+  index: -1
+010014
+  rotate: false
+  xy: 2, 110
+  size: 199, 194
+  orig: 440, 320
+  offset: 111, 56
+  index: -1
+010016
+  rotate: false
+  xy: 2, 306
+  size: 215, 203
+  orig: 440, 320
+  offset: 103, 49
+  index: -1
+010018
+  rotate: false
+  xy: 123, 3
+  size: 114, 105
+  orig: 220, 160
+  offset: 48, 21
+  index: -1
+010020
+  rotate: false
+  xy: 609, 252
+  size: 117, 105
+  orig: 220, 160
+  offset: 47, 20
+  index: -1
+010022
+  rotate: false
+  xy: 2, 2
+  size: 119, 106
+  orig: 220, 160
+  offset: 45, 18
+  index: -1
+010024
+  rotate: true
+  xy: 503, 227
+  size: 120, 104
+  orig: 220, 160
+  offset: 45, 18
+  index: -1
+01_00000
+  rotate: false
+  xy: 556, 359
+  size: 229, 78
+  orig: 400, 400
+  offset: 94, 162
+  index: -1
+lALOZ-PchHzMiQ_137_124
+  rotate: false
+  xy: 503, 126
+  size: 110, 99
+  orig: 110, 99
+  offset: 0, 0
+  index: -1
+shengli_sucai1.png
+  rotate: false
+  xy: 219, 190
+  size: 154, 138
+  orig: 154, 138
+  offset: 0, 0
+  index: -1
+shengli_sucai2.png
+  rotate: false
+  xy: 798, 385
+  size: 177, 124
+  orig: 177, 124
+  offset: 0, 0
+  index: -1
+shengli_sucai3.png
+  rotate: false
+  xy: 556, 439
+  size: 240, 70
+  orig: 242, 71
+  offset: 2, 1
+  index: -1
+zhandoushengli_73605
+  rotate: true
+  xy: 977, 392
+  size: 117, 15
+  orig: 129, 24
+  offset: 6, 6
+  index: -1

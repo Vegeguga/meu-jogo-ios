@@ -1,0 +1,209 @@
+
+shejian.png
+size: 235,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+LBfoot
+  rotate: true
+  xy: 183, 2
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+LBleg
+  rotate: false
+  xy: 212, 103
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+LFfoot
+  rotate: true
+  xy: 200, 2
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+LFleg
+  rotate: false
+  xy: 141, 2
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+Larm
+  rotate: true
+  xy: 212, 186
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+Lforearm
+  rotate: false
+  xy: 212, 67
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+Lhand
+  rotate: false
+  xy: 126, 2
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+LowerBody
+  rotate: true
+  xy: 74, 2
+  size: 40, 29
+  orig: 40, 29
+  offset: 0, 0
+  index: -1
+LowerBody-bs
+  rotate: false
+  xy: 211, 133
+  size: 16, 23
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+RBleg
+  rotate: true
+  xy: 170, 14
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+RFfoot
+  rotate: true
+  xy: 165, 2
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+RFleg
+  rotate: false
+  xy: 211, 158
+  size: 17, 26
+  orig: 17, 26
+  offset: 0, 0
+  index: -1
+Rarm
+  rotate: true
+  xy: 211, 120
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+Rbfoot
+  rotate: false
+  xy: 200, 14
+  size: 11, 20
+  orig: 11, 20
+  offset: 0, 0
+  index: -1
+Rforearm
+  rotate: true
+  xy: 212, 84
+  size: 17, 11
+  orig: 17, 11
+  offset: 0, 0
+  index: -1
+Rhand
+  rotate: false
+  xy: 215, 32
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+ass
+  rotate: false
+  xy: 2, 10
+  size: 70, 32
+  orig: 86, 32
+  offset: 16, 0
+  index: -1
+backhair
+  rotate: false
+  xy: 138, 119
+  size: 71, 68
+  orig: 71, 68
+  offset: 0, 0
+  index: -1
+backhair2
+  rotate: true
+  xy: 207, 203
+  size: 62, 26
+  orig: 62, 26
+  offset: 0, 0
+  index: -1
+bei
+  rotate: true
+  xy: 154, 2
+  size: 12, 9
+  orig: 12, 9
+  offset: 0, 0
+  index: -1
+chest
+  rotate: true
+  xy: 179, 36
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 138, 189
+  size: 67, 76
+  orig: 68, 80
+  offset: 0, 4
+  index: -1
+hua1
+  rotate: true
+  xy: 131, 37
+  size: 27, 46
+  orig: 27, 46
+  offset: 0, 0
+  index: -1
+hua2
+  rotate: true
+  xy: 126, 16
+  size: 19, 42
+  orig: 19, 42
+  offset: 0, 0
+  index: -1
+liusu
+  rotate: false
+  xy: 215, 47
+  size: 7, 18
+  orig: 7, 18
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 105, 8
+  size: 19, 34
+  orig: 19, 34
+  offset: 0, 0
+  index: -1
+weapen
+  rotate: false
+  xy: 2, 44
+  size: 127, 105
+  orig: 132, 109
+  offset: 3, 2
+  index: -1
+weapen1
+  rotate: false
+  xy: 2, 151
+  size: 134, 114
+  orig: 135, 114
+  offset: 1, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 131, 66
+  size: 79, 51
+  orig: 79, 51
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+fullskill110008.png
+size: 964,404
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f2/fff1
+  rotate: false
+  xy: 830, 74
+  size: 132, 328
+  orig: 132, 328
+  offset: 0, 0
+  index: -1
+f2/fff2
+  rotate: true
+  xy: 413, 2
+  size: 112, 291
+  orig: 113, 291
+  offset: 0, 0
+  index: -1
+f2/fff3
+  rotate: false
+  xy: 2, 2
+  size: 405, 95
+  orig: 423, 155
+  offset: 0, 7
+  index: -1
+f2/fff5
+  rotate: false
+  xy: 413, 255
+  size: 415, 147
+  orig: 423, 155
+  offset: 0, 7
+  index: -1
+f2/fff6
+  rotate: false
+  xy: 2, 248
+  size: 409, 154
+  orig: 423, 155
+  offset: 6, 0
+  index: -1
+f2/fff7
+  rotate: false
+  xy: 2, 99
+  size: 409, 147
+  orig: 423, 155
+  offset: 6, 0
+  index: -1
+f2/fff8
+  rotate: false
+  xy: 413, 116
+  size: 411, 137
+  orig: 423, 155
+  offset: 5, 6
+  index: -1
+f2/fff9
+  rotate: false
+  xy: 706, 29
+  size: 216, 43
+  orig: 423, 155
+  offset: 105, 76
+  index: -1

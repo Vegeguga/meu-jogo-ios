@@ -1,0 +1,62 @@
+
+crit190002.png
+size: 477,542
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1902-15
+  rotate: false
+  xy: 103, 1
+  size: 64, 62
+  orig: 64, 62
+  offset: 0, 0
+  index: -1
+images/1902-c0001
+  rotate: true
+  xy: 1, 7
+  size: 199, 101
+  orig: 280, 210
+  offset: 16, 5
+  index: -1
+images/1902-c0002
+  rotate: false
+  xy: 1, 376
+  size: 275, 165
+  orig: 280, 210
+  offset: 5, 16
+  index: -1
+images/1902-c0003
+  rotate: false
+  xy: 234, 171
+  size: 241, 145
+  orig: 280, 210
+  offset: 22, 19
+  index: -1
+images/1902-c0004
+  rotate: true
+  xy: 103, 64
+  size: 142, 113
+  orig: 280, 210
+  offset: 131, 35
+  index: -1
+images/1902-cc0001
+  rotate: true
+  xy: 217, 24
+  size: 146, 234
+  orig: 245, 280
+  offset: 54, 0
+  index: -1
+images/1902-cc0002
+  rotate: true
+  xy: 1, 207
+  size: 168, 232
+  orig: 245, 280
+  offset: 40, 7
+  index: -1
+images/1902-cc0003
+  rotate: true
+  xy: 277, 317
+  size: 224, 199
+  orig: 245, 280
+  offset: 11, 54
+  index: -1

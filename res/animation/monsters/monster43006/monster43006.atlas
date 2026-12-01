@@ -1,0 +1,223 @@
+
+monster43006.png
+size: 850,790
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d/crew130006-dead_0
+  rotate: false
+  xy: 2, 642
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_1
+  rotate: true
+  xy: 174, 618
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_10
+  rotate: true
+  xy: 470, 446
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_11
+  rotate: true
+  xy: 470, 274
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_12
+  rotate: false
+  xy: 2, 150
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_13
+  rotate: true
+  xy: 174, 126
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_14
+  rotate: false
+  xy: 2, 2
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_15
+  rotate: true
+  xy: 322, 126
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_2
+  rotate: true
+  xy: 2, 470
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_3
+  rotate: false
+  xy: 150, 470
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_4
+  rotate: true
+  xy: 322, 618
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_5
+  rotate: true
+  xy: 322, 446
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_6
+  rotate: true
+  xy: 2, 298
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_7
+  rotate: true
+  xy: 150, 298
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_8
+  rotate: false
+  xy: 298, 298
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+d/crew130006-dead_9
+  rotate: true
+  xy: 470, 618
+  size: 170, 146
+  orig: 170, 146
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_0
+  rotate: true
+  xy: 470, 158
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_10
+  rotate: true
+  xy: 304, 10
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_12
+  rotate: false
+  xy: 618, 660
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_14
+  rotate: false
+  xy: 618, 530
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_16
+  rotate: false
+  xy: 618, 400
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_18
+  rotate: true
+  xy: 618, 284
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_2
+  rotate: false
+  xy: 600, 144
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_20
+  rotate: false
+  xy: 716, 154
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_22
+  rotate: false
+  xy: 716, 24
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_24
+  rotate: false
+  xy: 734, 660
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_26
+  rotate: false
+  xy: 734, 530
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_28
+  rotate: false
+  xy: 734, 400
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_4
+  rotate: false
+  xy: 470, 28
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_6
+  rotate: true
+  xy: 586, 28
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+w/crew130006-walk_8
+  rotate: true
+  xy: 174, 10
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1

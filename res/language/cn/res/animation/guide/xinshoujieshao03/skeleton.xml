@@ -1,0 +1,66 @@
+<dragonBones name="xinshoujieshao03" frameRate="24" version="2.3">
+ <armature name="xinshoujieshao03">
+  <bone name="元件 8">
+   <transform x="-62.6" y="310.65" skX="-17.47" skY="-17.47" scX="0.08" scY="1"/>
+  </bone>
+  <bone name="元件 7">
+   <transform x="104.75" y="-133.35" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="元件 8" parent="元件 8" z="0">
+    <display name="元件 8" type="image">
+     <transform x="-194.2" y="-163.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="元件 7" parent="元件 7" z="1">
+    <display name="元件 7" type="image">
+     <transform x="-194.5" y="-163.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv1" fadeInTime="0" duration="21" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="元件 8" scale="1" offset="0">
+    <frame z="0" tweenEasing="1" duration="14">
+     <transform x="-62.6" y="310.65" skX="-17.47" skY="-17.47" scX="0.08" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="7">
+     <transform x="-107.9" y="-135.8" skX="0" skY="0" scX="1" scY="1" pX="0.25" pY="-0.05"/>
+    </frame>
+   </timeline>
+   <timeline name="元件 7" scale="1" offset="0">
+    <frame duration="6" displayIndex="-1"/>
+    <frame z="1" tweenEasing="1" duration="14">
+     <transform x="71.7" y="337.75" skX="13.65" skY="13.65" scX="0.09" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="104.75" y="-133.35" skX="0" skY="0" scX="1" scY="1" pX="0.45" pY="0.15"/>
+    </frame>
+   </timeline>
+  </animation>
+  <animation name="mv2" fadeInTime="0" duration="17" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="元件 8" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="10">
+     <transform x="-107.9" y="-135.8" skX="0" skY="0" scX="1" scY="1" pX="0.25" pY="-0.05"/>
+    </frame>
+    <frame z="0" duration="7">
+     <transform x="-250.05" y="-504.75" skX="-18.73" skY="-18.73" scX="0.58" scY="1" pX="0.2" pY="-0.1"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="元件 7" scale="1" offset="0">
+    <frame z="1" duration="6">
+     <transform x="104.75" y="-133.35" skX="0" skY="0" scX="1" scY="1" pX="0.45" pY="0.15"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="10">
+     <transform x="104.75" y="-81.35" skX="0" skY="0" scX="1" scY="1" pX="0.45" pY="0.15"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="372.05" y="-476.9" skX="13.16" skY="13.16" scX="0.46" scY="1" pX="0.35" pY="0.15"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

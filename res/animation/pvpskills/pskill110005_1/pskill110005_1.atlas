@@ -1,0 +1,27 @@
+
+pskill110005_1.png
+size: 223,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pskill110005_1
+  rotate: true
+  xy: 2, 2
+  size: 136, 145
+  orig: 160, 160
+  offset: 9, 13
+  index: -1
+pskill110005_2
+  rotate: false
+  xy: 149, 9
+  size: 60, 55
+  orig: 60, 55
+  offset: 0, 0
+  index: -1
+pskill110005_3
+  rotate: false
+  xy: 149, 66
+  size: 72, 72
+  orig: 80, 80
+  offset: 5, 4
+  index: -1

@@ -1,0 +1,71 @@
+<skeleton name="effect4" frameRate="30" version="2.1">
+ <armatures>
+  <armature name="effect4">
+   <b name="Layer 1" x="0.3" y="-20.6" kX="0" kY="0" cX="1" cY="1" pX="11.15" pY="21.5" z="0">
+    <d name="effect4_36891" pX="0" pY="0"/>
+    <d name="effect4_58507" pX="0" pY="0"/>
+    <d name="effect4_5682" pX="0" pY="0"/>
+    <d name="effect4_7336" pX="0" pY="0"/>
+    <d name="effect4_99524" pX="0" pY="0"/>
+   </b>
+  </armature>
+ </armatures>
+ <animations>
+  <animation name="effect4">
+   <mov name="mv" dr="30" to="6" drTW="30" lp="1" twE="NaN">
+    <b name="Layer 1" sc="1" dl="0">
+     <f x="0.3" y="-20.6" cocos2d_x="-10.85" cocos2d_y="-42.1" kX="0" kY="0" cX="1" cY="1" pX="11.15" pY="21.5" z="0" dI="0" dr="2"/>
+     <f x="-0.2" y="-21.65" cocos2d_x="-11" cocos2d_y="-44.35" kX="0" kY="0" cX="1" cY="1" pX="10.8" pY="22.7" z="0" dI="1" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="88" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="-1.3" y="-18.75" cocos2d_x="-12.55" cocos2d_y="-38.4" kX="0" kY="0" cX="1" cY="1" pX="11.25" pY="19.65" z="0" dI="2" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="75" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="-0.8" y="-19.25" cocos2d_x="-11.1" cocos2d_y="-39.45" kX="0" kY="0" cX="1" cY="1" pX="10.3" pY="20.2" z="0" dI="3" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="63" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="0.3" y="-20.55" cocos2d_x="-11.45" cocos2d_y="-42.2" kX="0" kY="0" cX="1" cY="1" pX="11.75" pY="21.65" z="0" dI="4" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="50" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="0.3" y="-20.6" cocos2d_x="-10.85" cocos2d_y="-42.1" kX="0" kY="0" cX="1" cY="1" pX="11.15" pY="21.5" z="0" dI="0" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="38" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="-0.2" y="-21.65" cocos2d_x="-11" cocos2d_y="-44.35" kX="0" kY="0" cX="1" cY="1" pX="10.8" pY="22.7" z="0" dI="1" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="25" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="-1.3" y="-18.75" cocos2d_x="-12.55" cocos2d_y="-38.4" kX="0" kY="0" cX="1" cY="1" pX="11.25" pY="19.65" z="0" dI="2" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="13" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="-0.8" y="-19.25" cocos2d_x="-11.1" cocos2d_y="-39.45" kX="0" kY="0" cX="1" cY="1" pX="10.3" pY="20.2" z="0" dI="3" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="25" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="0.3" y="-20.55" cocos2d_x="-11.45" cocos2d_y="-42.2" kX="0" kY="0" cX="1" cY="1" pX="11.75" pY="21.65" z="0" dI="4" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="36" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="0.3" y="-20.6" cocos2d_x="-10.85" cocos2d_y="-42.1" kX="0" kY="0" cX="1" cY="1" pX="11.15" pY="21.5" z="0" dI="0" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="48" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="-0.2" y="-21.65" cocos2d_x="-11" cocos2d_y="-44.35" kX="0" kY="0" cX="1" cY="1" pX="10.8" pY="22.7" z="0" dI="1" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="60" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="-1.3" y="-18.75" cocos2d_x="-12.55" cocos2d_y="-38.4" kX="0" kY="0" cX="1" cY="1" pX="11.25" pY="19.65" z="0" dI="2" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="71" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="-0.8" y="-19.25" cocos2d_x="-11.1" cocos2d_y="-39.45" kX="0" kY="0" cX="1" cY="1" pX="10.3" pY="20.2" z="0" dI="3" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="83" rM="100" gM="100" bM="100"/>
+     </f>
+     <f x="0.3" y="-20.55" cocos2d_x="-11.45" cocos2d_y="-42.2" kX="0" kY="0" cX="1" cY="1" pX="11.75" pY="21.65" z="0" dI="4" dr="2">
+      <colorTransform a="0" r="0" g="0" b="0" aM="94" rM="100" gM="100" bM="100"/>
+     </f>
+    </b>
+   </mov>
+  </animation>
+ </animations>
+ <TextureAtlas name="effect4" width="128" height="64">
+  <SubTexture name="effect4_99524" width="24" height="44" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  <SubTexture name="effect4_7336" width="21" height="41" cocos2d_pX="0" cocos2d_pY="0" x="100" y="0"/>
+  <SubTexture name="effect4_5682" width="23" height="40" cocos2d_pX="0" cocos2d_pY="0" x="75" y="0"/>
+  <SubTexture name="effect4_58507" width="22" height="46" cocos2d_pX="0" cocos2d_pY="0" x="26" y="0"/>
+  <SubTexture name="effect4_36891" width="23" height="44" cocos2d_pX="0" cocos2d_pY="0" x="50" y="0"/>
+ </TextureAtlas>
+</skeleton>

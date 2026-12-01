@@ -1,0 +1,215 @@
+
+fullskill160010.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/eff/hudun/thd_00000
+  rotate: false
+  xy: 749, 309
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1
+images/eff/hudun/thd_00001
+  rotate: false
+  xy: 2, 767
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00002
+  rotate: false
+  xy: 2, 614
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00003
+  rotate: false
+  xy: 251, 767
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00004
+  rotate: false
+  xy: 2, 461
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00005
+  rotate: false
+  xy: 251, 614
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00006
+  rotate: false
+  xy: 500, 767
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00007
+  rotate: false
+  xy: 2, 308
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00008
+  rotate: false
+  xy: 251, 461
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00009
+  rotate: false
+  xy: 500, 614
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00010
+  rotate: false
+  xy: 749, 767
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00011
+  rotate: false
+  xy: 2, 155
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00012
+  rotate: false
+  xy: 251, 308
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00013
+  rotate: false
+  xy: 500, 461
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00014
+  rotate: false
+  xy: 749, 614
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00015
+  rotate: false
+  xy: 2, 2
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00016
+  rotate: false
+  xy: 251, 155
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00017
+  rotate: false
+  xy: 500, 308
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00018
+  rotate: false
+  xy: 500, 3
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1
+images/eff/hudun/thd_00019
+  rotate: false
+  xy: 749, 157
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1
+images/eff/hudun/thd_00020
+  rotate: false
+  xy: 749, 5
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1
+images/eff/hudun/thd_00022
+  rotate: false
+  xy: 749, 461
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00023
+  rotate: false
+  xy: 251, 2
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+images/eff/hudun/thd_00024
+  rotate: false
+  xy: 500, 155
+  size: 247, 151
+  orig: 248, 180
+  offset: 0, 21
+  index: -1
+
+fullskill1600102.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/eff/hudun/thd_00021
+  rotate: true
+  xy: 2, 2
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1
+images/eff/hudun/thd_00025
+  rotate: true
+  xy: 154, 2
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1
+images/eff/hudun/thd_00026
+  rotate: true
+  xy: 306, 2
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1
+images/eff/hudun/thd_00027
+  rotate: true
+  xy: 458, 2
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1
+images/eff/hudun/thd_00028
+  rotate: true
+  xy: 610, 2
+  size: 247, 150
+  orig: 248, 180
+  offset: 0, 22
+  index: -1

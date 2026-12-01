@@ -1,0 +1,34 @@
+
+chouka-effect1.png
+size: 536,251
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ck-g1
+  rotate: false
+  xy: 251, 88
+  size: 284, 162
+  orig: 284, 162
+  offset: 0, 0
+  index: -1
+ck-g2
+  rotate: false
+  xy: 1, 1
+  size: 249, 249
+  orig: 285, 285
+  offset: 18, 18
+  index: -1
+ck-g8
+  rotate: false
+  xy: 394, 39
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+ck_1
+  rotate: true
+  xy: 251, 23
+  size: 64, 142
+  orig: 64, 144
+  offset: 0, 2
+  index: -1

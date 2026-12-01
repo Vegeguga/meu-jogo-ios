@@ -1,0 +1,83 @@
+
+pskill140007_b.png
+size: 140,537
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_shengqi_00020
+  rotate: false
+  xy: 76, 85
+  size: 54, 49
+  orig: 131, 81
+  offset: 6, 3
+  index: -1
+_0001_shengqi_00018
+  rotate: false
+  xy: 79, 249
+  size: 59, 54
+  orig: 131, 81
+  offset: 4, 0
+  index: -1
+_0002_shengqi_00016
+  rotate: false
+  xy: 76, 35
+  size: 52, 48
+  orig: 131, 81
+  offset: 8, 3
+  index: -1
+_0003_shengqi_00014
+  rotate: false
+  xy: 2, 305
+  size: 122, 78
+  orig: 131, 81
+  offset: 8, 3
+  index: -1
+_0004_shengqi_00012
+  rotate: false
+  xy: 2, 461
+  size: 127, 74
+  orig: 131, 81
+  offset: 4, 0
+  index: -1
+_0005_shengqi_00010
+  rotate: false
+  xy: 2, 385
+  size: 127, 74
+  orig: 131, 81
+  offset: 4, 0
+  index: -1
+_0006_shengqi_00008
+  rotate: true
+  xy: 2, 180
+  size: 123, 75
+  orig: 131, 81
+  offset: 2, 3
+  index: -1
+_0007_shengqi_00006
+  rotate: true
+  xy: 2, 66
+  size: 112, 72
+  orig: 131, 81
+  offset: 0, 3
+  index: -1
+_0008_shengqi_00004
+  rotate: true
+  xy: 2, 2
+  size: 62, 70
+  orig: 131, 81
+  offset: 1, 0
+  index: -1
+_0009_shengqi_00002
+  rotate: false
+  xy: 79, 187
+  size: 58, 60
+  orig: 131, 81
+  offset: 5, 0
+  index: -1
+_0010_shengqi_00000
+  rotate: true
+  xy: 79, 136
+  size: 49, 55
+  orig: 131, 81
+  offset: 9, 5
+  index: -1

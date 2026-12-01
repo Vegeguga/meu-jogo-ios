@@ -1,0 +1,27 @@
+
+zhuangbeigongming_1.png
+size: 554,183
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zbg1
+  rotate: false
+  xy: 203, 6
+  size: 188, 175
+  orig: 275, 200
+  offset: 43, 12
+  index: -1
+zbg2
+  rotate: false
+  xy: 2, 2
+  size: 199, 179
+  orig: 275, 200
+  offset: 38, 11
+  index: -1
+zbg4
+  rotate: true
+  xy: 393, 2
+  size: 179, 159
+  orig: 179, 159
+  offset: 0, 0
+  index: -1

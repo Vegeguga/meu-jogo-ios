@@ -1,0 +1,97 @@
+
+b_venom.png
+size: 836,73
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mds-zd (1)
+  rotate: true
+  xy: 134, 2
+  size: 69, 61
+  orig: 69, 64
+  offset: 0, 0
+  index: -1
+mds-zd (10)
+  rotate: true
+  xy: 260, 6
+  size: 65, 63
+  orig: 69, 64
+  offset: 4, 1
+  index: -1
+mds-zd (11)
+  rotate: true
+  xy: 325, 6
+  size: 65, 63
+  orig: 69, 64
+  offset: 4, 1
+  index: -1
+mds-zd (12)
+  rotate: true
+  xy: 2, 4
+  size: 67, 64
+  orig: 69, 64
+  offset: 2, 0
+  index: -1
+mds-zd (13)
+  rotate: true
+  xy: 68, 4
+  size: 67, 64
+  orig: 69, 64
+  offset: 2, 0
+  index: -1
+mds-zd (2)
+  rotate: true
+  xy: 197, 2
+  size: 69, 61
+  orig: 69, 64
+  offset: 0, 0
+  index: -1
+mds-zd (3)
+  rotate: true
+  xy: 390, 5
+  size: 66, 62
+  orig: 69, 64
+  offset: 2, 0
+  index: -1
+mds-zd (4)
+  rotate: true
+  xy: 454, 5
+  size: 66, 62
+  orig: 69, 64
+  offset: 2, 0
+  index: -1
+mds-zd (5)
+  rotate: false
+  xy: 710, 8
+  size: 59, 63
+  orig: 69, 64
+  offset: 9, 0
+  index: -1
+mds-zd (6)
+  rotate: true
+  xy: 771, 12
+  size: 59, 63
+  orig: 69, 64
+  offset: 9, 0
+  index: -1
+mds-zd (7)
+  rotate: false
+  xy: 582, 9
+  size: 62, 62
+  orig: 69, 64
+  offset: 7, 1
+  index: -1
+mds-zd (8)
+  rotate: false
+  xy: 646, 9
+  size: 62, 62
+  orig: 69, 64
+  offset: 7, 1
+  index: -1
+mds-zd (9)
+  rotate: true
+  xy: 518, 8
+  size: 63, 62
+  orig: 69, 64
+  offset: 6, 1
+  index: -1

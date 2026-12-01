@@ -1,0 +1,118 @@
+
+crit150008_2.png
+size: 337,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ccc
+  rotate: false
+  xy: 2, 2
+  size: 239, 104
+  orig: 239, 104
+  offset: 0, 0
+  index: -1
+ccc2
+  rotate: false
+  xy: 2, 108
+  size: 232, 157
+  orig: 232, 157
+  offset: 0, 0
+  index: -1
+d/dy0001
+  rotate: true
+  xy: 308, 134
+  size: 25, 15
+  orig: 140, 70
+  offset: 65, 21
+  index: -1
+d/dy0002
+  rotate: true
+  xy: 282, 49
+  size: 26, 31
+  orig: 140, 70
+  offset: 63, 22
+  index: -1
+d/dy0003
+  rotate: false
+  xy: 274, 118
+  size: 32, 41
+  orig: 140, 70
+  offset: 60, 21
+  index: -1
+d/dy0004
+  rotate: false
+  xy: 282, 77
+  size: 34, 39
+  orig: 140, 70
+  offset: 58, 21
+  index: -1
+d/dy0005
+  rotate: true
+  xy: 243, 2
+  size: 39, 41
+  orig: 140, 70
+  offset: 55, 20
+  index: -1
+d/dy0006
+  rotate: true
+  xy: 236, 115
+  size: 43, 36
+  orig: 140, 70
+  offset: 53, 21
+  index: -1
+d/dy0007
+  rotate: false
+  xy: 280, 161
+  size: 45, 35
+  orig: 140, 70
+  offset: 53, 19
+  index: -1
+d/dy0008
+  rotate: false
+  xy: 280, 198
+  size: 47, 34
+  orig: 140, 70
+  offset: 51, 18
+  index: -1
+d/dy0009
+  rotate: false
+  xy: 280, 234
+  size: 55, 31
+  orig: 140, 70
+  offset: 49, 17
+  index: -1
+d/dy0010
+  rotate: true
+  xy: 257, 55
+  size: 58, 23
+  orig: 140, 70
+  offset: 45, 17
+  index: -1
+d/dy0011
+  rotate: true
+  xy: 243, 43
+  size: 70, 12
+  orig: 140, 70
+  offset: 38, 16
+  index: -1
+d/dy0012
+  rotate: true
+  xy: 264, 179
+  size: 86, 14
+  orig: 140, 70
+  offset: 32, 16
+  index: -1
+d/dy0013
+  rotate: true
+  xy: 248, 170
+  size: 95, 14
+  orig: 140, 70
+  offset: 28, 16
+  index: -1
+d/dy0014
+  rotate: true
+  xy: 236, 160
+  size: 105, 10
+  orig: 140, 70
+  offset: 21, 16
+  index: -1

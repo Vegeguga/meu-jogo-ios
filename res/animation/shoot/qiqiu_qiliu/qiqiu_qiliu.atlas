@@ -1,0 +1,20 @@
+
+qiqiu_qiliu.png
+size: 256,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1902-30
+  rotate: false
+  xy: 2, 2
+  size: 105, 51
+  orig: 105, 51
+  offset: 0, 0
+  index: -1
+1902-31
+  rotate: false
+  xy: 109, 12
+  size: 101, 41
+  orig: 101, 43
+  offset: 0, 0
+  index: -1

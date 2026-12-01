@@ -1,0 +1,34 @@
+
+huoxinquan.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuan/rje0001
+  rotate: false
+  xy: 409, 498
+  size: 445, 410
+  orig: 500, 500
+  offset: 30, 16
+  index: -1
+zhuan/rje0002
+  rotate: false
+  xy: 2, 456
+  size: 405, 452
+  orig: 500, 500
+  offset: 21, 26
+  index: -1
+zhuan/rje0003
+  rotate: true
+  xy: 2, 2
+  size: 452, 398
+  orig: 500, 500
+  offset: 35, 80
+  index: -1
+zhuan/rje0004
+  rotate: true
+  xy: 409, 109
+  size: 387, 453
+  orig: 500, 500
+  offset: 99, 12
+  index: -1

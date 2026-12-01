@@ -1,0 +1,83 @@
+
+chouka-effect5.png
+size: 675,549
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ck-g3
+  rotate: false
+  xy: 337, 234
+  size: 320, 314
+  orig: 335, 328
+  offset: 5, 6
+  index: -1
+ck-g4
+  rotate: false
+  xy: 1, 220
+  size: 335, 328
+  orig: 335, 328
+  offset: 0, 0
+  index: -1
+ck-g6
+  rotate: true
+  xy: 464, 19
+  size: 101, 102
+  orig: 112, 112
+  offset: 5, 5
+  index: -1
+ck-g7
+  rotate: false
+  xy: 464, 121
+  size: 112, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+ck-star
+  rotate: false
+  xy: 351, 1
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+mfdz_dian0001
+  rotate: true
+  xy: 567, 24
+  size: 81, 102
+  orig: 160, 240
+  offset: 14, 42
+  index: -1
+mfdz_dian0002
+  rotate: false
+  xy: 577, 106
+  size: 97, 127
+  orig: 160, 240
+  offset: 19, 34
+  index: -1
+mfdz_dian0003
+  rotate: false
+  xy: 351, 82
+  size: 112, 151
+  orig: 160, 240
+  offset: 22, 29
+  index: -1
+mfdz_dian0004
+  rotate: false
+  xy: 236, 52
+  size: 114, 167
+  orig: 160, 240
+  offset: 30, 21
+  index: -1
+mfdz_dian0005
+  rotate: false
+  xy: 112, 41
+  size: 123, 178
+  orig: 160, 240
+  offset: 37, 20
+  index: -1
+mfdz_dian0006
+  rotate: false
+  xy: 1, 6
+  size: 110, 213
+  orig: 160, 240
+  offset: 49, 10
+  index: -1

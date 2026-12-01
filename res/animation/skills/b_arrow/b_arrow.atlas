@@ -1,0 +1,13 @@
+
+b_arrow.png
+size: 124,20
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+akt_00031
+  rotate: false
+  xy: 2, 2
+  size: 120, 16
+  orig: 122, 18
+  offset: 1, 1
+  index: -1

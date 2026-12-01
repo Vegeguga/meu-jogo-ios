@@ -1,0 +1,90 @@
+
+skill120009_1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hh_00000
+  rotate: false
+  xy: 185, 202
+  size: 151, 156
+  orig: 248, 218
+  offset: 40, 10
+  index: -1
+hh_00001
+  rotate: false
+  xy: 762, 776
+  size: 162, 161
+  orig: 248, 218
+  offset: 33, 10
+  index: -1
+hh_00002
+  rotate: false
+  xy: 2, 2
+  size: 165, 165
+  orig: 248, 218
+  offset: 30, 10
+  index: -1
+hh_00003
+  rotate: false
+  xy: 589, 765
+  size: 171, 172
+  orig: 248, 218
+  offset: 28, 10
+  index: -1
+hh_00004
+  rotate: false
+  xy: 203, 372
+  size: 176, 180
+  orig: 248, 218
+  offset: 28, 10
+  index: -1
+hh_00005
+  rotate: false
+  xy: 2, 169
+  size: 181, 189
+  orig: 248, 218
+  offset: 28, 10
+  index: -1
+hh_00006
+  rotate: false
+  xy: 404, 747
+  size: 183, 190
+  orig: 248, 218
+  offset: 28, 10
+  index: -1
+hh_00007
+  rotate: false
+  xy: 203, 554
+  size: 185, 190
+  orig: 248, 218
+  offset: 26, 10
+  index: -1
+hh_00008
+  rotate: false
+  xy: 2, 746
+  size: 199, 191
+  orig: 248, 218
+  offset: 12, 10
+  index: -1
+hh_00009
+  rotate: false
+  xy: 2, 553
+  size: 199, 191
+  orig: 248, 218
+  offset: 12, 10
+  index: -1
+hh_00010
+  rotate: false
+  xy: 203, 746
+  size: 199, 191
+  orig: 248, 218
+  offset: 12, 10
+  index: -1
+hh_00011
+  rotate: false
+  xy: 2, 360
+  size: 199, 191
+  orig: 248, 218
+  offset: 12, 10
+  index: -1

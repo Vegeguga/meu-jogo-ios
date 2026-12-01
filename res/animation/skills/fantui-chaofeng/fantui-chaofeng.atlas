@@ -1,0 +1,139 @@
+
+fantui-chaofeng.png
+size: 630,133
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chaofeng0001
+  rotate: false
+  xy: 2, 20
+  size: 21, 23
+  orig: 200, 150
+  offset: 87, 22
+  index: -1
+chaofeng0002
+  rotate: true
+  xy: 74, 5
+  size: 46, 55
+  orig: 200, 150
+  offset: 74, 25
+  index: -1
+chaofeng0003
+  rotate: false
+  xy: 2, 45
+  size: 70, 86
+  orig: 200, 150
+  offset: 62, 29
+  index: -1
+chaofeng0004
+  rotate: false
+  xy: 74, 53
+  size: 63, 78
+  orig: 200, 150
+  offset: 60, 28
+  index: -1
+chaofeng0005
+  rotate: false
+  xy: 200, 61
+  size: 58, 70
+  orig: 200, 150
+  offset: 59, 28
+  index: -1
+chaofeng0006
+  rotate: true
+  xy: 211, 2
+  size: 57, 69
+  orig: 200, 150
+  offset: 60, 31
+  index: -1
+chaofeng0007
+  rotate: false
+  xy: 380, 62
+  size: 56, 69
+  orig: 200, 150
+  offset: 64, 38
+  index: -1
+chaofeng0008
+  rotate: true
+  xy: 423, 4
+  size: 56, 67
+  orig: 200, 150
+  offset: 69, 52
+  index: -1
+chaofeng0009
+  rotate: false
+  xy: 438, 63
+  size: 57, 68
+  orig: 200, 150
+  offset: 74, 42
+  index: -1
+chaofeng0010
+  rotate: true
+  xy: 139, 2
+  size: 57, 70
+  orig: 200, 150
+  offset: 78, 33
+  index: -1
+chaofeng0011
+  rotate: false
+  xy: 260, 61
+  size: 58, 70
+  orig: 200, 150
+  offset: 79, 29
+  index: -1
+chaofeng0012
+  rotate: false
+  xy: 139, 61
+  size: 59, 70
+  orig: 200, 150
+  offset: 79, 28
+  index: -1
+chaofeng0013
+  rotate: false
+  xy: 320, 62
+  size: 58, 69
+  orig: 200, 150
+  offset: 79, 30
+  index: -1
+chaofeng0014
+  rotate: true
+  xy: 282, 2
+  size: 57, 69
+  orig: 200, 150
+  offset: 77, 35
+  index: -1
+chaofeng0015
+  rotate: false
+  xy: 497, 63
+  size: 56, 68
+  orig: 200, 150
+  offset: 74, 43
+  index: -1
+chaofeng0016
+  rotate: false
+  xy: 555, 63
+  size: 56, 68
+  orig: 200, 150
+  offset: 69, 51
+  index: -1
+chaofeng0017
+  rotate: true
+  xy: 353, 4
+  size: 56, 68
+  orig: 200, 150
+  offset: 64, 41
+  index: -1
+chaofeng0018
+  rotate: true
+  xy: 492, 5
+  size: 56, 68
+  orig: 200, 150
+  offset: 61, 34
+  index: -1
+chaofeng0019
+  rotate: true
+  xy: 562, 5
+  size: 56, 66
+  orig: 200, 150
+  offset: 59, 32
+  index: -1

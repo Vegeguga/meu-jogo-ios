@@ -1,0 +1,62 @@
+
+be190008.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/15/luid_00000
+  rotate: false
+  xy: 2, 2
+  size: 105, 103
+  orig: 150, 150
+  offset: 21, 26
+  index: -1
+eff/15/luid_00001
+  rotate: false
+  xy: 109, 7
+  size: 109, 98
+  orig: 150, 150
+  offset: 19, 27
+  index: -1
+eff/15/luid_00002
+  rotate: false
+  xy: 220, 12
+  size: 108, 93
+  orig: 150, 150
+  offset: 17, 28
+  index: -1
+eff/15/luid_00003
+  rotate: false
+  xy: 552, 21
+  size: 110, 84
+  orig: 150, 150
+  offset: 17, 31
+  index: -1
+eff/15/luid_00004
+  rotate: false
+  xy: 664, 23
+  size: 106, 82
+  orig: 150, 150
+  offset: 22, 33
+  index: -1
+eff/15/luid_00005
+  rotate: false
+  xy: 330, 16
+  size: 109, 89
+  orig: 150, 150
+  offset: 19, 35
+  index: -1
+eff/15/luid_00006
+  rotate: false
+  xy: 441, 18
+  size: 109, 87
+  orig: 150, 150
+  offset: 17, 35
+  index: -1
+eff/15/luid_00007
+  rotate: false
+  xy: 772, 14
+  size: 97, 91
+  orig: 150, 150
+  offset: 19, 33
+  index: -1

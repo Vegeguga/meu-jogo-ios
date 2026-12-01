@@ -1,0 +1,62 @@
+
+be130004.png
+size: 410,66
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk-sj (1)
+  rotate: false
+  xy: 314, 12
+  size: 48, 53
+  orig: 52, 64
+  offset: 3, 5
+  index: -1
+atk-sj (2)
+  rotate: false
+  xy: 363, 13
+  size: 46, 52
+  orig: 52, 64
+  offset: 5, 6
+  index: -1
+atk-sj (3)
+  rotate: false
+  xy: 264, 6
+  size: 49, 59
+  orig: 52, 64
+  offset: 0, 5
+  index: -1
+atk-sj (4)
+  rotate: false
+  xy: 1, 1
+  size: 52, 64
+  orig: 52, 64
+  offset: 0, 0
+  index: -1
+atk-sj (5)
+  rotate: false
+  xy: 54, 1
+  size: 52, 64
+  orig: 52, 64
+  offset: 0, 0
+  index: -1
+atk-sj (6)
+  rotate: false
+  xy: 107, 1
+  size: 52, 64
+  orig: 52, 64
+  offset: 0, 0
+  index: -1
+atk-sj (7)
+  rotate: false
+  xy: 160, 1
+  size: 51, 64
+  orig: 52, 64
+  offset: 0, 0
+  index: -1
+atk-sj (8)
+  rotate: false
+  xy: 212, 2
+  size: 51, 63
+  orig: 52, 64
+  offset: 0, 1
+  index: -1

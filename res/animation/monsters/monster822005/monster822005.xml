@@ -1,0 +1,238 @@
+<skeleton name="monster822005" frameRate="30" version="2.1">
+  <armatures>
+    <armature name="monster822005">
+      <b name="图层 4" x="17.75" y="-47.2" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0">
+        <d name="monster822005_38202" pX="0" pY="0"/>
+        <d name="monster822005_91934" pX="0" pY="0"/>
+        <d name="monster822005_25346" pX="0" pY="0"/>
+        <d name="monster822005_21452" pX="0" pY="0"/>
+        <d name="monster822005_89284" pX="0" pY="0"/>
+        <d name="monster822005_6544" pX="0" pY="0"/>
+        <d name="monster822005_66859" pX="0" pY="0"/>
+        <d name="monster822005_55367" pX="0" pY="0"/>
+        <d name="monster822005_47935" pX="0" pY="0"/>
+        <d name="monster822005_5674" pX="0" pY="0"/>
+        <d name="monster822005_85992" pX="0" pY="0"/>
+        <d name="monster822005_35174" pX="0" pY="0"/>
+        <d name="monster822005_39794" pX="0" pY="0"/>
+        <d name="monster822005_75209" pX="0" pY="0"/>
+        <d name="monster822005_20092" pX="0" pY="0"/>
+        <d name="monster822005_27060" pX="0" pY="0"/>
+        <d name="monster822005_72411" pX="0" pY="0"/>
+        <d name="monster822005_11920" pX="0" pY="0"/>
+        <d name="monster822005_55958" pX="0" pY="0"/>
+        <d name="monster822005_7790" pX="0" pY="0"/>
+        <d name="monster822005_38071" pX="0" pY="0"/>
+        <d name="monster822005_70561" pX="0" pY="0"/>
+        <d name="monster822005_14130" pX="0" pY="0"/>
+        <d name="monster822005_1824" pX="0" pY="0"/>
+        <d name="monster822005_43157" pX="0" pY="0"/>
+        <d name="monster822005_79360" pX="0" pY="0"/>
+        <d name="monster822005_66199" pX="0" pY="0"/>
+        <d name="monster822005_39193" pX="0" pY="0"/>
+        <d name="monster822005_58133" pX="0" pY="0"/>
+        <d name="monster822005_62509" pX="0" pY="0"/>
+        <d name="monster822005_54268" pX="0" pY="0"/>
+        <d name="monster822005_2668" pX="0" pY="0"/>
+        <d name="monster822005_79027" pX="0" pY="0"/>
+        <d name="monster822005_11199" pX="0" pY="0"/>
+        <d name="monster822005_71551" pX="0" pY="0"/>
+        <d name="monster822005_11849" pX="0" pY="0"/>
+        <d name="monster822005_49484" pX="0" pY="0"/>
+        <d name="monster822005_48965" pX="0" pY="0"/>
+        <d name="monster822005_34550" pX="0" pY="0"/>
+        <d name="monster822005_41939" pX="0" pY="0"/>
+        <d name="monster822005_96540" pX="0" pY="0"/>
+        <d name="monster822005_27448" pX="0" pY="0"/>
+        <d name="monster822005_19590" pX="0" pY="0"/>
+        <d name="monster822005_21264" pX="0" pY="0"/>
+        <d name="monster822005_18284" pX="0" pY="0"/>
+        <d name="monster822005_16467" pX="0" pY="0"/>
+        <d name="monster822005_21722" pX="0" pY="0"/>
+        <d name="monster822005_41606" pX="0" pY="0"/>
+        <d name="monster822005_25964" pX="0" pY="0"/>
+        <d name="monster822005_56366" pX="0" pY="0"/>
+        <d name="monster822005_79018" pX="0" pY="0"/>
+        <d name="monster822005_73602" pX="0" pY="0"/>
+        <d name="monster822005_42829" pX="0" pY="0"/>
+        <d name="monster822005_45097" pX="0" pY="0"/>
+        <d name="monster822005_90718" pX="0" pY="0"/>
+        <d name="monster822005_50114" pX="0" pY="0"/>
+        <d name="monster822005_25415" pX="0" pY="0"/>
+        <d name="monster822005_7738" pX="0" pY="0"/>
+        <d name="monster822005_26767" pX="0" pY="0"/>
+        <d name="monster822005_20958" pX="0" pY="0"/>
+        <d name="monster822005_46166" pX="0" pY="0"/>
+        <d name="monster822005_82583" pX="0" pY="0"/>
+        <d name="monster822005_68896" pX="0" pY="0"/>
+        <d name="monster822005_76372" pX="0" pY="0"/>
+        <d name="monster822005_46290" pX="0" pY="0"/>
+        <d name="monster822005_80455" pX="0" pY="0"/>
+        <d name="monster822005_55358" pX="0" pY="0"/>
+        <d name="monster822005_32836" pX="0" pY="0"/>
+        <d name="monster822005_69887" pX="0" pY="0"/>
+        <d name="monster822005_42994" pX="0" pY="0"/>
+        <d name="monster822005_56997" pX="0" pY="0"/>
+        <d name="monster822005_42964" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="monster822005">
+      <mov name="dead" dr="31" to="0" drTW="31" lp="0" twE="NaN">
+        <b name="图层 4" sc="1" dl="0">
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="0" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="1" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="2" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="3" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="4" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="5" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="6" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="7" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="8" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="9" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="10" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="11" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="12" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="13" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="14" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="15" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="16" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="17" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="18" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="19" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="20" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="21" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="22" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="23" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="24" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="25" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="26" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="27" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="28" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="29" dr="1"/>
+          <f x="17.75" y="-47.2" cocos2d_x="-32.25" cocos2d_y="-109.7" kX="0" kY="0" cX="1" cY="1" pX="50" pY="62.5" z="0" dI="30" dr="1"/>
+        </b>
+      </mov>
+      <mov name="walk1" dr="41" to="0" drTW="41" lp="1" twE="NaN">
+        <b name="图层 4" sc="1" dl="0">
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="31" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="32" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="33" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="34" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="35" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="36" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="37" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="38" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="39" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="40" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="41" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="42" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="43" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="44" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="45" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="46" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="47" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="48" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="49" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="50" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="51" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="52" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="53" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="54" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="55" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="56" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="57" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="58" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="59" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="60" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="61" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="62" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="63" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="64" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="65" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="66" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="67" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="68" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="69" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="70" dr="1"/>
+          <f x="0.75" y="-20.75" cocos2d_x="-18.75" cocos2d_y="-52.25" kX="0" kY="0" cX="1" cY="1" pX="19.5" pY="31.5" z="0" dI="71" dr="1"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="monster822005" width="1024" height="512">
+    <SubTexture name="monster822005_42964" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="348" y="381"/>
+    <SubTexture name="monster822005_56997" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="758" y="446"/>
+    <SubTexture name="monster822005_42994" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="717" y="446"/>
+    <SubTexture name="monster822005_69887" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="635" y="446"/>
+    <SubTexture name="monster822005_32836" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="553" y="446"/>
+    <SubTexture name="monster822005_55358" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="471" y="446"/>
+    <SubTexture name="monster822005_80455" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="389" y="446"/>
+    <SubTexture name="monster822005_46290" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="307" y="446"/>
+    <SubTexture name="monster822005_76372" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="225" y="446"/>
+    <SubTexture name="monster822005_68896" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="143" y="446"/>
+    <SubTexture name="monster822005_82583" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="963" y="381"/>
+    <SubTexture name="monster822005_46166" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="881" y="381"/>
+    <SubTexture name="monster822005_20958" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="799" y="381"/>
+    <SubTexture name="monster822005_26767" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="717" y="381"/>
+    <SubTexture name="monster822005_7738" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="635" y="381"/>
+    <SubTexture name="monster822005_25415" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="553" y="381"/>
+    <SubTexture name="monster822005_50114" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="471" y="381"/>
+    <SubTexture name="monster822005_90718" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="389" y="381"/>
+    <SubTexture name="monster822005_45097" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="307" y="381"/>
+    <SubTexture name="monster822005_42829" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="225" y="381"/>
+    <SubTexture name="monster822005_73602" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="143" y="381"/>
+    <SubTexture name="monster822005_79018" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="676" y="446"/>
+    <SubTexture name="monster822005_56366" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="922" y="381"/>
+    <SubTexture name="monster822005_25964" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="430" y="446"/>
+    <SubTexture name="monster822005_41606" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="840" y="381"/>
+    <SubTexture name="monster822005_21722" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="799" y="446"/>
+    <SubTexture name="monster822005_16467" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="758" y="381"/>
+    <SubTexture name="monster822005_18284" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="348" y="446"/>
+    <SubTexture name="monster822005_21264" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="676" y="381"/>
+    <SubTexture name="monster822005_19590" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="594" y="446"/>
+    <SubTexture name="monster822005_27448" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="594" y="381"/>
+    <SubTexture name="monster822005_96540" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="266" y="446"/>
+    <SubTexture name="monster822005_41939" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="184" y="381"/>
+    <SubTexture name="monster822005_34550" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="102" y="446"/>
+    <SubTexture name="monster822005_48965" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="266" y="381"/>
+    <SubTexture name="monster822005_49484" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="512" y="446"/>
+    <SubTexture name="monster822005_11849" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="102" y="381"/>
+    <SubTexture name="monster822005_71551" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="184" y="446"/>
+    <SubTexture name="monster822005_11199" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="430" y="381"/>
+    <SubTexture name="monster822005_79027" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="840" y="446"/>
+    <SubTexture name="monster822005_2668" width="39" height="63" cocos2d_pX="0" cocos2d_pY="0" x="512" y="381"/>
+    <SubTexture name="monster822005_54268" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="612" y="127"/>
+    <SubTexture name="monster822005_62509" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="816" y="254"/>
+    <SubTexture name="monster822005_58133" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="714" y="254"/>
+    <SubTexture name="monster822005_39193" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="510" y="254"/>
+    <SubTexture name="monster822005_66199" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="306" y="254"/>
+    <SubTexture name="monster822005_79360" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="102" y="254"/>
+    <SubTexture name="monster822005_43157" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="918" y="127"/>
+    <SubTexture name="monster822005_1824" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="714" y="127"/>
+    <SubTexture name="monster822005_14130" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="510" y="127"/>
+    <SubTexture name="monster822005_70561" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="306" y="127"/>
+    <SubTexture name="monster822005_38071" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="102" y="127"/>
+    <SubTexture name="monster822005_7790" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="918" y="0"/>
+    <SubTexture name="monster822005_55958" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="714" y="0"/>
+    <SubTexture name="monster822005_11920" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="510" y="0"/>
+    <SubTexture name="monster822005_72411" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="306" y="0"/>
+    <SubTexture name="monster822005_27060" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="102" y="0"/>
+    <SubTexture name="monster822005_20092" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+    <SubTexture name="monster822005_75209" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="0" y="381"/>
+    <SubTexture name="monster822005_39794" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="408" y="127"/>
+    <SubTexture name="monster822005_35174" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="204" y="254"/>
+    <SubTexture name="monster822005_85992" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="204" y="127"/>
+    <SubTexture name="monster822005_5674" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="612" y="254"/>
+    <SubTexture name="monster822005_47935" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="0" y="127"/>
+    <SubTexture name="monster822005_55367" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="0" y="254"/>
+    <SubTexture name="monster822005_66859" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="816" y="0"/>
+    <SubTexture name="monster822005_6544" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="918" y="254"/>
+    <SubTexture name="monster822005_89284" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="612" y="0"/>
+    <SubTexture name="monster822005_21452" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="816" y="127"/>
+    <SubTexture name="monster822005_25346" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="408" y="0"/>
+    <SubTexture name="monster822005_91934" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="408" y="254"/>
+    <SubTexture name="monster822005_38202" width="100" height="125" cocos2d_pX="0" cocos2d_pY="0" x="204" y="0"/>
+  </TextureAtlas>
+</skeleton>

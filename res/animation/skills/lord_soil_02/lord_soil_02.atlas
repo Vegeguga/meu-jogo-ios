@@ -1,0 +1,125 @@
+
+lord_soil_02.png
+size: 876,794
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fullskill_zs (1)
+  rotate: false
+  xy: 363, 426
+  size: 102, 106
+  orig: 922, 576
+  offset: 530, 184
+  index: -1
+fullskill_zs (10)
+  rotate: true
+  xy: 711, 365
+  size: 202, 163
+  orig: 922, 576
+  offset: 505, 243
+  index: -1
+fullskill_zs (11)
+  rotate: false
+  xy: 205, 118
+  size: 208, 185
+  orig: 922, 576
+  offset: 489, 231
+  index: -1
+fullskill_zs (12)
+  rotate: false
+  xy: 480, 365
+  size: 229, 220
+  orig: 922, 576
+  offset: 466, 204
+  index: -1
+fullskill_zs (13)
+  rotate: false
+  xy: 243, 534
+  size: 235, 258
+  orig: 922, 576
+  offset: 452, 176
+  index: -1
+fullskill_zs (14)
+  rotate: false
+  xy: 2, 516
+  size: 239, 276
+  orig: 922, 576
+  offset: 439, 150
+  index: -1
+fullskill_zs (15)
+  rotate: true
+  xy: 480, 587
+  size: 205, 261
+  orig: 922, 576
+  offset: 491, 122
+  index: -1
+fullskill_zs (16)
+  rotate: false
+  xy: 2, 215
+  size: 201, 299
+  orig: 922, 576
+  offset: 542, 98
+  index: -1
+fullskill_zs (17)
+  rotate: true
+  xy: 743, 569
+  size: 223, 117
+  orig: 922, 576
+  offset: 536, 271
+  index: -1
+fullskill_zs (2)
+  rotate: false
+  xy: 204, 14
+  size: 120, 102
+  orig: 922, 576
+  offset: 535, 186
+  index: -1
+fullskill_zs (3)
+  rotate: true
+  xy: 718, 45
+  size: 132, 122
+  orig: 922, 576
+  offset: 534, 176
+  index: -1
+fullskill_zs (4)
+  rotate: true
+  xy: 575, 20
+  size: 144, 141
+  orig: 922, 576
+  offset: 539, 183
+  index: -1
+fullskill_zs (5)
+  rotate: true
+  xy: 415, 13
+  size: 151, 158
+  orig: 922, 576
+  offset: 544, 189
+  index: -1
+fullskill_zs (6)
+  rotate: false
+  xy: 607, 179
+  size: 175, 184
+  orig: 922, 576
+  offset: 529, 188
+  index: -1
+fullskill_zs (7)
+  rotate: false
+  xy: 205, 305
+  size: 156, 209
+  orig: 922, 576
+  offset: 542, 190
+  index: -1
+fullskill_zs (8)
+  rotate: true
+  xy: 2, 2
+  size: 211, 200
+  orig: 922, 576
+  offset: 516, 189
+  index: -1
+fullskill_zs (9)
+  rotate: false
+  xy: 415, 166
+  size: 190, 197
+  orig: 922, 576
+  offset: 518, 199
+  index: -1

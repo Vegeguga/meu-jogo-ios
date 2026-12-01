@@ -1,0 +1,107 @@
+<dragonBones name="xinshoujieshao10" frameRate="24" version="2.3">
+ <armature name="xinshoujieshao10">
+  <bone name="tu">
+   <transform x="0" y="-12" skX="0" skY="0" scX="0.5" scY="0.5"/>
+  </bone>
+  <bone name="yingxiong">
+   <transform x="-340.95" y="-264.65" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="biaoti">
+   <transform x="20" y="-225.65" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="tu" parent="tu" z="0">
+    <display name="tu" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="408" pY="215.5"/>
+    </display>
+   </slot>
+   <slot name="yingxiong" parent="yingxiong" z="1">
+    <display name="yingxiong" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="174" pY="152.5"/>
+    </display>
+   </slot>
+   <slot name="biaoti" parent="biaoti" z="2">
+    <display name="biaoti" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="259.5" pY="50"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv1" fadeInTime="0" duration="11" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="tu" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="5">
+     <transform x="0" y="-12" skX="0" skY="0" scX="0.5" scY="0.5" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="2">
+     <transform x="0" y="-12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="2">
+     <transform x="0" y="-12" skX="0" skY="0" scX="0.9" scY="0.9" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="0" y="-12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="yingxiong" scale="1" offset="0">
+    <frame duration="1" displayIndex="-1"/>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-449.95" y="-373.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" duration="5">
+     <transform x="-340.95" y="-264.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="biaoti" scale="1" offset="0">
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="2" tweenEasing="0" duration="5">
+     <transform x="20" y="-313.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="2">
+     <transform x="20" y="-194.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="2">
+     <transform x="20" y="-225.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+  <animation name="mv2" fadeInTime="0" duration="7" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="tu" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="0" y="-12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-10.7" y="-30.95" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="-12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="yingxiong" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="-340.95" y="-264.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="-283.45" y="-233.05" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="-340.95" y="-264.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="biaoti" scale="1" offset="0">
+    <frame z="2" tweenEasing="0" duration="3">
+     <transform x="20" y="-225.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="3">
+     <transform x="5.3" y="-201.85" skX="0" skY="0" scX="0.8" scY="0.8" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="20" y="-225.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

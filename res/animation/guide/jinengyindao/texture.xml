@@ -1,0 +1,5 @@
+<TextureAtlas name="jinengyindao" imagePath="texture.png">
+ <SubTexture name="jinengyindao_39414" x="0" y="0" width="110" height="110"/>
+ <SubTexture name="jinengyindao_72357" x="111" y="0" width="90" height="90"/>
+ <SubTexture name="jinengyindao_58222" x="111" y="91" width="97" height="76"/>
+</TextureAtlas>

@@ -1,0 +1,76 @@
+
+pskill110002_b.png
+size: 476,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+podun_00003
+  rotate: false
+  xy: 382, 443
+  size: 81, 91
+  orig: 1152, 720
+  offset: 446, 280
+  index: -1
+podun_00006
+  rotate: false
+  xy: 382, 351
+  size: 81, 90
+  orig: 1152, 720
+  offset: 446, 281
+  index: -1
+podun_00007
+  rotate: false
+  xy: 2, 354
+  size: 193, 180
+  orig: 1152, 720
+  offset: 396, 235
+  index: -1
+podun_00008
+  rotate: false
+  xy: 2, 176
+  size: 187, 176
+  orig: 1152, 720
+  offset: 400, 240
+  index: -1
+podun_00009
+  rotate: false
+  xy: 197, 357
+  size: 183, 177
+  orig: 1152, 720
+  offset: 401, 242
+  index: -1
+podun_00010
+  rotate: false
+  xy: 2, 2
+  size: 177, 172
+  orig: 1152, 720
+  offset: 403, 244
+  index: -1
+podun_00011
+  rotate: false
+  xy: 181, 8
+  size: 163, 166
+  orig: 1152, 720
+  offset: 407, 251
+  index: -1
+podun_00012
+  rotate: true
+  xy: 191, 196
+  size: 156, 149
+  orig: 1152, 720
+  offset: 411, 263
+  index: -1
+podun_00013
+  rotate: true
+  xy: 342, 213
+  size: 136, 132
+  orig: 1152, 720
+  offset: 429, 267
+  index: -1
+podun_00014
+  rotate: false
+  xy: 346, 85
+  size: 110, 126
+  orig: 1152, 720
+  offset: 432, 270
+  index: -1

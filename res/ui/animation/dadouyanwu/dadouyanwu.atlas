@@ -1,0 +1,90 @@
+
+dadouyanwu.png
+size: 911,587
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhang
+  rotate: false
+  xy: 423, 42
+  size: 118, 119
+  orig: 118, 119
+  offset: 0, 0
+  index: -1
+nushou-tou1
+  rotate: false
+  xy: 542, 71
+  size: 129, 90
+  orig: 129, 93
+  offset: 0, 3
+  index: -1
+shizijun-dunpai
+  rotate: false
+  xy: 542, 9
+  size: 51, 61
+  orig: 51, 61
+  offset: 0, 0
+  index: -1
+shizijun-youjiao
+  rotate: false
+  xy: 423, 1
+  size: 24, 40
+  orig: 24, 40
+  offset: 0, 0
+  index: -1
+yanwu_00000
+  rotate: false
+  xy: 423, 375
+  size: 275, 211
+  orig: 1280, 720
+  offset: 498, 254
+  index: -1
+yanwu_00003
+  rotate: true
+  xy: 697, 42
+  size: 268, 212
+  orig: 1280, 720
+  offset: 512, 254
+  index: -1
+yanwu_00006
+  rotate: false
+  xy: 423, 162
+  size: 273, 212
+  orig: 1280, 720
+  offset: 507, 254
+  index: -1
+yanwu_00009
+  rotate: true
+  xy: 214, 304
+  size: 282, 208
+  orig: 1280, 720
+  offset: 500, 254
+  index: -1
+yanwu_00012
+  rotate: true
+  xy: 213, 17
+  size: 284, 209
+  orig: 1280, 720
+  offset: 498, 254
+  index: -1
+yanwu_00015
+  rotate: true
+  xy: 1, 17
+  size: 284, 211
+  orig: 1280, 720
+  offset: 498, 254
+  index: -1
+yanwu_00018
+  rotate: true
+  xy: 1, 302
+  size: 284, 212
+  orig: 1280, 720
+  offset: 498, 254
+  index: -1
+yanwu_00021
+  rotate: true
+  xy: 699, 311
+  size: 275, 211
+  orig: 1280, 720
+  offset: 498, 254
+  index: -1

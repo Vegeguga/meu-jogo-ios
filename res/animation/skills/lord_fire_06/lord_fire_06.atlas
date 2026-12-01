@@ -1,0 +1,69 @@
+
+lord_fire_06.png
+size: 937,50
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0
+  rotate: false
+  xy: 420, 8
+  size: 102, 40
+  orig: 115, 56
+  offset: 8, 5
+  index: -1
+1
+  rotate: false
+  xy: 524, 9
+  size: 103, 39
+  orig: 115, 56
+  offset: 7, 5
+  index: -1
+2
+  rotate: false
+  xy: 316, 7
+  size: 102, 41
+  orig: 115, 56
+  offset: 8, 5
+  index: -1
+3
+  rotate: false
+  xy: 629, 9
+  size: 101, 39
+  orig: 115, 56
+  offset: 7, 4
+  index: -1
+4
+  rotate: false
+  xy: 835, 11
+  size: 100, 37
+  orig: 115, 56
+  offset: 8, 5
+  index: -1
+5
+  rotate: false
+  xy: 732, 8
+  size: 101, 40
+  orig: 115, 56
+  offset: 8, 4
+  index: -1
+6
+  rotate: false
+  xy: 106, 6
+  size: 104, 42
+  orig: 115, 56
+  offset: 7, 4
+  index: -1
+7
+  rotate: false
+  xy: 212, 4
+  size: 102, 44
+  orig: 115, 56
+  offset: 8, 5
+  index: -1
+8
+  rotate: false
+  xy: 2, 2
+  size: 102, 46
+  orig: 115, 56
+  offset: 8, 4
+  index: -1

@@ -1,0 +1,76 @@
+
+b150005.png
+size: 670,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk-b (1)
+  rotate: false
+  xy: 538, 2
+  size: 130, 58
+  orig: 144, 66
+  offset: 0, 5
+  index: -1
+atk-b (10)
+  rotate: false
+  xy: 148, 64
+  size: 129, 62
+  orig: 144, 66
+  offset: 0, 3
+  index: -1
+atk-b (13)
+  rotate: false
+  xy: 278, 3
+  size: 134, 59
+  orig: 144, 66
+  offset: 0, 3
+  index: -1
+atk-b (16)
+  rotate: false
+  xy: 411, 67
+  size: 129, 59
+  orig: 144, 66
+  offset: 0, 3
+  index: -1
+atk-b (19)
+  rotate: false
+  xy: 2, 2
+  size: 136, 59
+  orig: 144, 66
+  offset: 0, 3
+  index: -1
+atk-b (22)
+  rotate: false
+  xy: 140, 2
+  size: 136, 59
+  orig: 144, 66
+  offset: 0, 4
+  index: -1
+atk-b (25)
+  rotate: false
+  xy: 414, 8
+  size: 122, 57
+  orig: 144, 66
+  offset: 0, 6
+  index: -1
+atk-b (28)
+  rotate: false
+  xy: 279, 66
+  size: 130, 60
+  orig: 144, 66
+  offset: 0, 3
+  index: -1
+atk-b (4)
+  rotate: false
+  xy: 2, 63
+  size: 144, 63
+  orig: 144, 66
+  offset: 0, 0
+  index: -1
+atk-b (7)
+  rotate: false
+  xy: 542, 62
+  size: 122, 64
+  orig: 144, 66
+  offset: 0, 0
+  index: -1

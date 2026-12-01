@@ -1,0 +1,108 @@
+<skeleton name="atkbuff" frameRate="30" version="2.1">
+  <armatures>
+    <armature name="atkbuff">
+      <b name="2" x="-4.5" y="-37.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0">
+        <d name="atkbuff_12439" pX="0" pY="0"/>
+        <d name="atkbuff_47588" pX="0" pY="0"/>
+        <d name="atkbuff_57909" pX="0" pY="0"/>
+        <d name="atkbuff_12363" pX="0" pY="0"/>
+        <d name="atkbuff_38126" pX="0" pY="0"/>
+        <d name="atkbuff_66981" pX="0" pY="0"/>
+        <d name="atkbuff_46898" pX="0" pY="0"/>
+        <d name="atkbuff_19016" pX="0" pY="0"/>
+        <d name="atkbuff_2947" pX="0" pY="0"/>
+        <d name="atkbuff_36540" pX="0" pY="0"/>
+        <d name="atkbuff_26404" pX="0" pY="0"/>
+        <d name="atkbuff_13952" pX="0" pY="0"/>
+        <d name="atkbuff_14437" pX="0" pY="0"/>
+        <d name="atkbuff_67279" pX="0" pY="0"/>
+        <d name="atkbuff_5890" pX="0" pY="0"/>
+        <d name="atkbuff_61181" pX="0" pY="0"/>
+        <d name="atkbuff_63474" pX="0" pY="0"/>
+        <d name="atkbuff_10670" pX="0" pY="0"/>
+        <d name="atkbuff_22977" pX="0" pY="0"/>
+        <d name="atkbuff_55979" pX="0" pY="0"/>
+        <d name="atkbuff_81103" pX="0" pY="0"/>
+        <d name="atkbuff_43694" pX="0" pY="0"/>
+        <d name="atkbuff_24705" pX="0" pY="0"/>
+        <d name="atkbuff_34404" pX="0" pY="0"/>
+        <d name="atkbuff_6438" pX="0" pY="0"/>
+        <d name="atkbuff_52951" pX="0" pY="0"/>
+        <d name="atkbuff_19715" pX="0" pY="0"/>
+        <d name="atkbuff_74934" pX="0" pY="0"/>
+        <d name="atkbuff_28590" pX="0" pY="0"/>
+        <d name="atkbuff_21865" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="atkbuff">
+      <mov name="mv" dr="30" to="0" drTW="30" lp="1" twE="NaN">
+        <b name="2" sc="1" dl="0">
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="0" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="1" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="2" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="3" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="4" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="5" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="6" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="7" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="8" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="9" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="10" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="11" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="12" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="13" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="14" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="15" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="16" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="17" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="18" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="19" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="20" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="21" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="22" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="23" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="24" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="25" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="26" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="27" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="28" dr="1"/>
+          <f x="-4.5" y="-37.95" cocos2d_x="-114" cocos2d_y="-127.95" kX="0" kY="0" cX="1" cY="1" pX="109.5" pY="90" z="0" dI="29" dr="1"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="atkbuff" width="2048" height="1024">
+    <SubTexture name="atkbuff_21865" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="219" y="0"/>
+    <SubTexture name="atkbuff_28590" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1095" y="360"/>
+    <SubTexture name="atkbuff_74934" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="657" y="0"/>
+    <SubTexture name="atkbuff_19715" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1752" y="180"/>
+    <SubTexture name="atkbuff_52951" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1095" y="0"/>
+    <SubTexture name="atkbuff_6438" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="219" y="540"/>
+    <SubTexture name="atkbuff_34404" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1533" y="0"/>
+    <SubTexture name="atkbuff_24705" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="219" y="360"/>
+    <SubTexture name="atkbuff_43694" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="0" y="180"/>
+    <SubTexture name="atkbuff_81103" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1533" y="360"/>
+    <SubTexture name="atkbuff_55979" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="438" y="180"/>
+    <SubTexture name="atkbuff_22977" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="657" y="360"/>
+    <SubTexture name="atkbuff_10670" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="876" y="180"/>
+    <SubTexture name="atkbuff_63474" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="438" y="540"/>
+    <SubTexture name="atkbuff_61181" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1314" y="180"/>
+    <SubTexture name="atkbuff_5890" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+    <SubTexture name="atkbuff_67279" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="438" y="0"/>
+    <SubTexture name="atkbuff_14437" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="876" y="0"/>
+    <SubTexture name="atkbuff_13952" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1314" y="0"/>
+    <SubTexture name="atkbuff_26404" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1752" y="0"/>
+    <SubTexture name="atkbuff_36540" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="219" y="180"/>
+    <SubTexture name="atkbuff_2947" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="657" y="180"/>
+    <SubTexture name="atkbuff_19016" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1095" y="180"/>
+    <SubTexture name="atkbuff_46898" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1533" y="180"/>
+    <SubTexture name="atkbuff_66981" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="0" y="360"/>
+    <SubTexture name="atkbuff_38126" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="438" y="360"/>
+    <SubTexture name="atkbuff_12363" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="876" y="360"/>
+    <SubTexture name="atkbuff_57909" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1314" y="360"/>
+    <SubTexture name="atkbuff_47588" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="1752" y="360"/>
+    <SubTexture name="atkbuff_12439" width="219" height="180" cocos2d_pX="0" cocos2d_pY="0" x="0" y="540"/>
+  </TextureAtlas>
+</skeleton>

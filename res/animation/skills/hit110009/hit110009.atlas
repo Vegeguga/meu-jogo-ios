@@ -1,0 +1,258 @@
+
+hit110009.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/hit/11/herr_00000
+  rotate: true
+  xy: 95, 2
+  size: 49, 40
+  orig: 175, 175
+  offset: 69, 75
+  index: -1
+effect/hit/11/herr_00001
+  rotate: true
+  xy: 960, 357
+  size: 72, 57
+  orig: 175, 175
+  offset: 56, 64
+  index: -1
+effect/hit/11/herr_00002
+  rotate: true
+  xy: 186, 53
+  size: 81, 76
+  orig: 175, 175
+  offset: 53, 56
+  index: -1
+effect/hit/11/herr_00003
+  rotate: false
+  xy: 789, 344
+  size: 90, 83
+  orig: 175, 175
+  offset: 49, 52
+  index: -1
+effect/hit/11/herr_00004
+  rotate: false
+  xy: 889, 431
+  size: 94, 79
+  orig: 175, 175
+  offset: 48, 56
+  index: -1
+effect/hit/11/herr_00005
+  rotate: false
+  xy: 98, 53
+  size: 86, 81
+  orig: 175, 175
+  offset: 45, 53
+  index: -1
+effect/hit/11/herr_00006
+  rotate: true
+  xy: 98, 227
+  size: 89, 85
+  orig: 175, 175
+  offset: 43, 50
+  index: -1
+effect/hit/11/herr_00007
+  rotate: false
+  xy: 695, 423
+  size: 92, 87
+  orig: 175, 175
+  offset: 41, 49
+  index: -1
+effect/hit/11/herr_00008
+  rotate: false
+  xy: 599, 420
+  size: 94, 90
+  orig: 175, 175
+  offset: 40, 47
+  index: -1
+effect/hit/11/herr_00009
+  rotate: false
+  xy: 501, 420
+  size: 96, 90
+  orig: 175, 175
+  offset: 39, 47
+  index: -1
+effect/hit/11/herr_00010
+  rotate: false
+  xy: 403, 418
+  size: 96, 92
+  orig: 175, 175
+  offset: 39, 46
+  index: -1
+effect/hit/11/herr_00011
+  rotate: false
+  xy: 304, 417
+  size: 97, 93
+  orig: 175, 175
+  offset: 38, 45
+  index: -1
+effect/hit/11/herr_00012
+  rotate: false
+  xy: 204, 416
+  size: 98, 94
+  orig: 175, 175
+  offset: 38, 45
+  index: -1
+effect/hit/11/herr_00013
+  rotate: false
+  xy: 2, 318
+  size: 98, 95
+  orig: 175, 175
+  offset: 37, 44
+  index: -1
+effect/hit/11/herr_00014
+  rotate: false
+  xy: 2, 415
+  size: 99, 95
+  orig: 175, 175
+  offset: 37, 44
+  index: -1
+effect/hit/11/herr_00015
+  rotate: true
+  xy: 2, 117
+  size: 98, 94
+  orig: 175, 175
+  offset: 38, 45
+  index: -1
+effect/hit/11/herr_00016
+  rotate: false
+  xy: 103, 416
+  size: 99, 94
+  orig: 175, 175
+  offset: 37, 45
+  index: -1
+effect/hit/11/herr_00017
+  rotate: true
+  xy: 2, 217
+  size: 99, 94
+  orig: 175, 175
+  offset: 37, 45
+  index: -1
+effect/hit/11/herr_00018
+  rotate: true
+  xy: 2, 16
+  size: 99, 91
+  orig: 175, 175
+  offset: 37, 48
+  index: -1
+effect/hit/11/herr_00019
+  rotate: false
+  xy: 789, 429
+  size: 98, 81
+  orig: 175, 175
+  offset: 38, 58
+  index: -1
+effect/hit/12/ktrd_00000
+  rotate: false
+  xy: 137, 9
+  size: 47, 42
+  orig: 175, 175
+  offset: 70, 61
+  index: -1
+effect/hit/12/ktrd_00001
+  rotate: false
+  xy: 262, 190
+  size: 64, 63
+  orig: 175, 175
+  offset: 60, 55
+  index: -1
+effect/hit/12/ktrd_00002
+  rotate: true
+  xy: 387, 335
+  size: 80, 74
+  orig: 175, 175
+  offset: 47, 54
+  index: -1
+effect/hit/12/ktrd_00003
+  rotate: true
+  xy: 881, 340
+  size: 87, 77
+  orig: 175, 175
+  offset: 44, 51
+  index: -1
+effect/hit/12/ktrd_00004
+  rotate: true
+  xy: 182, 136
+  size: 89, 78
+  orig: 175, 175
+  offset: 44, 49
+  index: -1
+effect/hit/12/ktrd_00005
+  rotate: true
+  xy: 98, 136
+  size: 89, 82
+  orig: 175, 175
+  offset: 44, 48
+  index: -1
+effect/hit/12/ktrd_00006
+  rotate: false
+  xy: 695, 339
+  size: 89, 82
+  orig: 175, 175
+  offset: 44, 49
+  index: -1
+effect/hit/12/ktrd_00007
+  rotate: false
+  xy: 501, 336
+  size: 86, 82
+  orig: 175, 175
+  offset: 47, 49
+  index: -1
+effect/hit/12/ktrd_00008
+  rotate: false
+  xy: 589, 336
+  size: 84, 82
+  orig: 175, 175
+  offset: 49, 49
+  index: -1
+effect/hit/12/ktrd_00009
+  rotate: false
+  xy: 786, 260
+  size: 84, 82
+  orig: 175, 175
+  offset: 49, 49
+  index: -1
+effect/hit/12/ktrd_00010
+  rotate: true
+  xy: 872, 258
+  size: 80, 81
+  orig: 175, 175
+  offset: 53, 49
+  index: -1
+effect/hit/12/ktrd_00011
+  rotate: true
+  xy: 304, 336
+  size: 79, 81
+  orig: 175, 175
+  offset: 54, 49
+  index: -1
+effect/hit/12/ktrd_00012
+  rotate: false
+  xy: 102, 333
+  size: 79, 80
+  orig: 175, 175
+  offset: 54, 49
+  index: -1
+effect/hit/12/ktrd_00013
+  rotate: false
+  xy: 183, 334
+  size: 79, 80
+  orig: 175, 175
+  offset: 54, 49
+  index: -1
+effect/hit/12/ktrd_00014
+  rotate: false
+  xy: 185, 255
+  size: 75, 77
+  orig: 175, 175
+  offset: 56, 51
+  index: -1
+effect/hit/12/ktrd_00015
+  rotate: false
+  xy: 262, 255
+  size: 74, 77
+  orig: 175, 175
+  offset: 58, 50
+  index: -1

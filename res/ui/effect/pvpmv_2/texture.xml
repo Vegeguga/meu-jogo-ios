@@ -1,0 +1,4 @@
+<TextureAtlas name="pvpmv_2" imagePath="texture.png">
+ <SubTexture name="pvpmv_2_15477" x="0" y="0" width="568" height="144"/>
+ <SubTexture name="pvpmv_2_29302" x="0" y="143" width="492" height="10"/>
+</TextureAtlas>

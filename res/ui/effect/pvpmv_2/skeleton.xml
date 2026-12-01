@@ -1,0 +1,139 @@
+<dragonBones name="pvpmv_2" frameRate="30" version="2.3">
+ <armature name="pvpmv_2">
+  <bone name="bdf">
+   <transform x="-576.05" y="-360" skX="13.51" skY="13.51" scX="-1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="bdf" parent="bdf" z="0">
+    <display name="pvpmv_2_1" type="armature">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="33" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="bdf" scale="1" offset="0">
+    <frame z="0" duration="28">
+     <transform x="-576.05" y="-360" skX="13.51" skY="13.51" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="4">
+     <transform x="-576.05" y="-360" skX="13.51" skY="13.51" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-576.05" y="-360" skX="13.51" skY="13.51" scX="-1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="pvpmv_2_1">
+  <bone name="nfgbh">
+   <transform x="-1336.8" y="0" skX="0" skY="0" scX="8" scY="4"/>
+  </bone>
+  <bone name="nfgvhbd">
+   <transform x="-1076.25" y="-74.9" skX="0" skY="0" scX="4" scY="1"/>
+  </bone>
+  <bone name="bcncf">
+   <transform x="572.2" y="57.25" skX="0" skY="0" scX="4" scY="1"/>
+  </bone>
+  <bone name="bfcd">
+   <transform x="1189.3" y="195.15" skX="0" skY="0" scX="4" scY="1"/>
+  </bone>
+  <bone name="fcd">
+   <transform x="-1137.2" y="-6.9" skX="0" skY="0" scX="4" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="nfgbh" parent="nfgbh" z="0">
+    <display name="pvpmv_2_15477" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="283.5" pY="71.8"/>
+    </display>
+   </slot>
+   <slot name="nfgvhbd" parent="nfgvhbd" z="1">
+    <display name="pvpmv_2_29302" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="245.95" pY="4.75"/>
+    </display>
+   </slot>
+   <slot name="bcncf" parent="bcncf" z="2">
+    <display name="pvpmv_2_29302" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="245.95" pY="4.75"/>
+    </display>
+   </slot>
+   <slot name="bfcd" parent="bfcd" z="3">
+    <display name="pvpmv_2_29302" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="245.95" pY="4.75"/>
+    </display>
+   </slot>
+   <slot name="fcd" parent="fcd" z="4">
+    <display name="pvpmv_2_29302" type="image">
+     <transform x="0.05" y="0" skX="0" skY="0" scX="1" scY="1" pX="245.95" pY="4.75"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="13" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="nfgbh" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="12">
+     <transform x="-1336.8" y="0" skX="0" skY="0" scX="8" scY="4" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="1510.35" y="0" skX="0" skY="0" scX="8" scY="4" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="nfgvhbd" scale="1" offset="0">
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-1076.25" y="-74.9" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="109" y="-85.9" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="6">
+     <transform x="165.9" y="-85.9" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="1472.85" y="-85.9" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="bcncf" scale="1" offset="0">
+    <frame z="2" tweenEasing="0" duration="5">
+     <transform x="572.2" y="57.25" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="1620.2" y="57.25" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="6">
+     <transform x="-526" y="-190.6" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="1433.6" y="-190.6" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="bfcd" scale="1" offset="0">
+    <frame z="3" tweenEasing="0" duration="5">
+     <transform x="1189.3" y="195.15" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="1">
+     <transform x="1807.1" y="195.15" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" tweenEasing="0" duration="6">
+     <transform x="-325.9" y="-6.9" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="1">
+     <transform x="1055" y="4.75" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="fcd" scale="1" offset="0">
+    <frame duration="3" displayIndex="-1"/>
+    <frame z="4" tweenEasing="0" duration="2">
+     <transform x="-1137.2" y="-6.9" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="1">
+     <transform x="-848.75" y="-6.9" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" tweenEasing="0" duration="6">
+     <transform x="-1277.6" y="133.15" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="1">
+     <transform x="905.8" y="133.15" skX="0" skY="0" scX="4" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

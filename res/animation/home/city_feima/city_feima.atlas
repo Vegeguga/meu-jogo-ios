@@ -1,0 +1,83 @@
+
+city_feima.png
+size: 688,206
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+crew120004-walk_0
+  rotate: false
+  xy: 428, 9
+  size: 107, 103
+  orig: 168, 144
+  offset: 41, 32
+  index: -1
+crew120004-walk_10
+  rotate: false
+  xy: 428, 9
+  size: 107, 103
+  orig: 168, 144
+  offset: 41, 32
+  index: -1
+crew120004-walk_1
+  rotate: false
+  xy: 537, 5
+  size: 103, 107
+  orig: 168, 144
+  offset: 41, 34
+  index: -1
+crew120004-walk_2
+  rotate: false
+  xy: 152, 3
+  size: 113, 99
+  orig: 168, 144
+  offset: 34, 36
+  index: -1
+crew120004-walk_3
+  rotate: false
+  xy: 2, 113
+  size: 165, 91
+  orig: 168, 144
+  offset: 1, 38
+  index: -1
+crew120004-walk_4
+  rotate: false
+  xy: 2, 5
+  size: 148, 106
+  orig: 168, 144
+  offset: 11, 25
+  index: -1
+crew120004-walk_5
+  rotate: true
+  xy: 169, 104
+  size: 100, 131
+  orig: 168, 144
+  offset: 44, 1
+  index: -1
+crew120004-walk_6
+  rotate: true
+  xy: 302, 105
+  size: 99, 124
+  orig: 168, 144
+  offset: 44, 6
+  index: -1
+crew120004-walk_7
+  rotate: true
+  xy: 302, 2
+  size: 101, 107
+  orig: 168, 144
+  offset: 42, 21
+  index: -1
+crew120004-walk_8
+  rotate: false
+  xy: 428, 114
+  size: 130, 90
+  orig: 168, 144
+  offset: 25, 35
+  index: -1
+crew120004-walk_9
+  rotate: false
+  xy: 560, 115
+  size: 126, 89
+  orig: 168, 144
+  offset: 32, 34
+  index: -1

@@ -1,0 +1,363 @@
+
+monster91002.png
+size: 907,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dead_0000_dead-(6).png
+  rotate: false
+  xy: 261, 4
+  size: 64, 57
+  orig: 71, 64
+  offset: 2, 3
+  index: -1
+dead_0001_dead-(8).png
+  rotate: true
+  xy: 571, 10
+  size: 63, 57
+  orig: 71, 64
+  offset: 3, 3
+  index: -1
+dead_0002_dead-(10).png
+  rotate: true
+  xy: 601, 76
+  size: 63, 57
+  orig: 71, 64
+  offset: 3, 4
+  index: -1
+dead_0003_dead-(12).png
+  rotate: false
+  xy: 94, 2
+  size: 63, 58
+  orig: 71, 64
+  offset: 4, 4
+  index: -1
+dead_0004_dead-(14).png
+  rotate: false
+  xy: 159, 3
+  size: 60, 58
+  orig: 71, 64
+  offset: 7, 4
+  index: -1
+dead_0005_dead-(16).png
+  rotate: true
+  xy: 450, 3
+  size: 60, 53
+  orig: 71, 64
+  offset: 7, 10
+  index: -1
+dead_0006_dead-(18).png
+  rotate: false
+  xy: 743, 32
+  size: 50, 50
+  orig: 71, 64
+  offset: 13, 14
+  index: -1
+dead_0007_dead-(20).png
+  rotate: false
+  xy: 50, 3
+  size: 42, 43
+  orig: 71, 64
+  offset: 18, 21
+  index: -1
+dead_0008_dead-(23).png
+  rotate: false
+  xy: 826, 100
+  size: 32, 39
+  orig: 71, 64
+  offset: 27, 25
+  index: -1
+qundai1
+  rotate: true
+  xy: 73, 48
+  size: 12, 10
+  orig: 12, 10
+  offset: 0, 0
+  index: -1
+qundai2
+  rotate: true
+  xy: 57, 48
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+qundai3
+  rotate: true
+  xy: 642, 3
+  size: 9, 17
+  orig: 9, 17
+  offset: 0, 0
+  index: -1
+qundai4
+  rotate: true
+  xy: 661, 3
+  size: 9, 16
+  orig: 9, 16
+  offset: 0, 0
+  index: -1
+qundai5
+  rotate: false
+  xy: 811, 35
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+qundai6
+  rotate: false
+  xy: 630, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+qundai7
+  rotate: false
+  xy: 723, 7
+  size: 7, 18
+  orig: 7, 18
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 787, 94
+  size: 37, 45
+  orig: 37, 45
+  offset: 0, 0
+  index: -1
+switch1-_0000_monster91002-switch1-(1).png
+  rotate: false
+  xy: 660, 83
+  size: 45, 56
+  orig: 67, 75
+  offset: 8, 2
+  index: -1
+switch1-_0001_monster91002-switch1-(2).png
+  rotate: false
+  xy: 392, 2
+  size: 56, 61
+  orig: 67, 75
+  offset: 6, 6
+  index: -1
+switch1-_0002_monster91002-switch1-(3).png
+  rotate: false
+  xy: 406, 65
+  size: 64, 74
+  orig: 67, 75
+  offset: 3, 0
+  index: -1
+switch1-_0003_monster91002-switch1-(4).png
+  rotate: false
+  xy: 269, 64
+  size: 67, 75
+  orig: 67, 75
+  offset: 0, 0
+  index: -1
+switch1-_0004_monster91002-switch1-(5).png
+  rotate: false
+  xy: 338, 65
+  size: 66, 74
+  orig: 67, 75
+  offset: 0, 1
+  index: -1
+switch1-_0005_monster91002-switch1-(6).png
+  rotate: false
+  xy: 327, 2
+  size: 63, 60
+  orig: 67, 75
+  offset: 2, 11
+  index: -1
+switch1-_0006_monster91002-switch1-(7).png
+  rotate: true
+  xy: 221, 3
+  size: 58, 38
+  orig: 67, 75
+  offset: 5, 33
+  index: -1
+switch1-_0007_monster91002-switch1-(8).png
+  rotate: true
+  xy: 707, 84
+  size: 55, 35
+  orig: 67, 75
+  offset: 7, 35
+  index: -1
+switch2_0000_monster91002-switch2-(1).png
+  rotate: true
+  xy: 708, 27
+  size: 55, 33
+  orig: 74, 77
+  offset: 15, 37
+  index: -1
+switch2_0001_monster91002-switch2-(2).png
+  rotate: true
+  xy: 672, 25
+  size: 56, 34
+  orig: 74, 77
+  offset: 14, 36
+  index: -1
+switch2_0002_monster91002-switch2-(3).png
+  rotate: true
+  xy: 630, 14
+  size: 60, 40
+  orig: 74, 77
+  offset: 11, 33
+  index: -1
+switch2_0003_monster91002-switch2-(4).png
+  rotate: true
+  xy: 536, 75
+  size: 64, 63
+  orig: 74, 77
+  offset: 8, 10
+  index: -1
+switch2_0004_monster91002-switch2-(5).png
+  rotate: false
+  xy: 199, 63
+  size: 68, 76
+  orig: 74, 77
+  offset: 5, 1
+  index: -1
+switch2_0005_monster91002-switch2-(6).png
+  rotate: false
+  xy: 57, 62
+  size: 69, 77
+  orig: 74, 77
+  offset: 5, 0
+  index: -1
+switch2_0006_monster91002-switch2-(7).png
+  rotate: false
+  xy: 128, 63
+  size: 69, 76
+  orig: 74, 77
+  offset: 5, 0
+  index: -1
+switch2_0007_monster91002-switch2-(8).png
+  rotate: true
+  xy: 505, 4
+  size: 66, 64
+  orig: 74, 77
+  offset: 2, 5
+  index: -1
+switch2_0008_monster91002-switch2-(9).png
+  rotate: true
+  xy: 472, 72
+  size: 67, 62
+  orig: 74, 77
+  offset: 0, 6
+  index: -1
+switch2_0009_monster91002-switch2-(10).png
+  rotate: true
+  xy: 744, 92
+  size: 47, 41
+  orig: 74, 77
+  offset: 18, 7
+  index: -1
+switch2_0010_monster91002-switch2-(11).png
+  rotate: true
+  xy: 833, 36
+  size: 37, 34
+  orig: 74, 77
+  offset: 24, 8
+  index: -1
+switch2_0011_monster91002-switch2-(12).png
+  rotate: true
+  xy: 795, 50
+  size: 42, 36
+  orig: 74, 77
+  offset: 20, 8
+  index: -1
+tou
+  rotate: true
+  xy: 2, 2
+  size: 44, 46
+  orig: 44, 46
+  offset: 0, 0
+  index: -1
+toufa
+  rotate: false
+  xy: 807, 2
+  size: 32, 29
+  orig: 32, 29
+  offset: 0, 0
+  index: -1
+wuqi
+  rotate: false
+  xy: 2, 48
+  size: 53, 91
+  orig: 53, 91
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 732, 8
+  size: 26, 17
+  orig: 26, 17
+  offset: 0, 0
+  index: -1
+you-jiao
+  rotate: false
+  xy: 841, 2
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+youbi
+  rotate: true
+  xy: 760, 2
+  size: 28, 45
+  orig: 28, 45
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: false
+  xy: 795, 33
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: false
+  xy: 860, 75
+  size: 38, 24
+  orig: 38, 24
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: true
+  xy: 704, 4
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+zuo-jiao
+  rotate: false
+  xy: 869, 11
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+zuobi
+  rotate: false
+  xy: 860, 101
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 672, 14
+  size: 9, 14
+  orig: 9, 14
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 869, 43
+  size: 30, 36
+  orig: 30, 36
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: false
+  xy: 688, 3
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1

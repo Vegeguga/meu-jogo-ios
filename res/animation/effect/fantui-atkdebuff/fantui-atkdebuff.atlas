@@ -1,0 +1,153 @@
+
+fantui-atkdebuff.png
+size: 329,306
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atkdebuff0002
+  rotate: false
+  xy: 170, 8
+  size: 32, 66
+  orig: 200, 150
+  offset: 87, 41
+  index: -1
+atkdebuff0003
+  rotate: false
+  xy: 204, 8
+  size: 30, 66
+  orig: 200, 150
+  offset: 87, 43
+  index: -1
+atkdebuff0004
+  rotate: false
+  xy: 140, 4
+  size: 28, 67
+  orig: 200, 150
+  offset: 87, 44
+  index: -1
+atkdebuff0005
+  rotate: false
+  xy: 2, 2
+  size: 27, 68
+  orig: 200, 150
+  offset: 87, 45
+  index: -1
+atkdebuff0006
+  rotate: false
+  xy: 31, 2
+  size: 26, 68
+  orig: 200, 150
+  offset: 87, 46
+  index: -1
+atkdebuff0007
+  rotate: false
+  xy: 86, 2
+  size: 25, 69
+  orig: 200, 150
+  offset: 87, 47
+  index: -1
+atkdebuff0008
+  rotate: false
+  xy: 59, 2
+  size: 25, 68
+  orig: 200, 150
+  offset: 86, 48
+  index: -1
+atkdebuff0009
+  rotate: false
+  xy: 113, 2
+  size: 25, 69
+  orig: 200, 150
+  offset: 86, 48
+  index: -1
+atkdebuff0010
+  rotate: true
+  xy: 239, 196
+  size: 108, 78
+  orig: 200, 150
+  offset: 46, 44
+  index: -1
+atkdebuff0011
+  rotate: true
+  xy: 159, 191
+  size: 113, 78
+  orig: 200, 150
+  offset: 43, 44
+  index: -1
+atkdebuff0012
+  rotate: true
+  xy: 160, 76
+  size: 113, 76
+  orig: 200, 150
+  offset: 43, 45
+  index: -1
+atkdebuff0013
+  rotate: true
+  xy: 81, 189
+  size: 115, 76
+  orig: 200, 150
+  offset: 42, 45
+  index: -1
+atkdebuff0014
+  rotate: true
+  xy: 2, 189
+  size: 115, 77
+  orig: 200, 150
+  offset: 42, 45
+  index: -1
+atkdebuff0015
+  rotate: true
+  xy: 2, 72
+  size: 115, 77
+  orig: 200, 150
+  offset: 42, 46
+  index: -1
+atkdebuff0016
+  rotate: true
+  xy: 81, 73
+  size: 114, 77
+  orig: 200, 150
+  offset: 42, 46
+  index: -1
+atkdebuff0017
+  rotate: true
+  xy: 239, 164
+  size: 30, 78
+  orig: 200, 150
+  offset: 74, 46
+  index: -1
+atkdebuff0018
+  rotate: true
+  xy: 238, 132
+  size: 30, 78
+  orig: 200, 150
+  offset: 73, 46
+  index: -1
+atkdebuff0019
+  rotate: true
+  xy: 238, 101
+  size: 29, 78
+  orig: 200, 150
+  offset: 72, 47
+  index: -1
+atkdebuff0020
+  rotate: false
+  xy: 269, 21
+  size: 28, 78
+  orig: 200, 150
+  offset: 72, 47
+  index: -1
+atkdebuff0021
+  rotate: false
+  xy: 238, 21
+  size: 29, 78
+  orig: 200, 150
+  offset: 71, 47
+  index: -1
+atkdebuff0022
+  rotate: false
+  xy: 299, 21
+  size: 28, 78
+  orig: 200, 150
+  offset: 71, 47
+  index: -1

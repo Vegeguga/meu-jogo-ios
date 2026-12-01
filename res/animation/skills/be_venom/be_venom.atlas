@@ -1,0 +1,125 @@
+
+be_venom.png
+size: 512,512
+format: RGBA4444
+filter: Linear,Linear
+repeat: none
+crit__00019
+  rotate: false
+  xy: 0, 396
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00020
+  rotate: false
+  xy: 0, 318
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00021
+  rotate: false
+  xy: 132, 396
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00022
+  rotate: false
+  xy: 0, 240
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00023
+  rotate: false
+  xy: 132, 318
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00024
+  rotate: false
+  xy: 264, 396
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00025
+  rotate: false
+  xy: 0, 162
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00026
+  rotate: false
+  xy: 132, 240
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00033
+  rotate: false
+  xy: 264, 318
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00034
+  rotate: true
+  xy: 396, 342
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00035
+  rotate: false
+  xy: 0, 84
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00036
+  rotate: false
+  xy: 132, 162
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00037
+  rotate: false
+  xy: 264, 240
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00038
+  rotate: false
+  xy: 0, 6
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00039
+  rotate: false
+  xy: 132, 84
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00040
+  rotate: false
+  xy: 264, 162
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1
+crit__00041
+  rotate: true
+  xy: 396, 210
+  size: 132, 78
+  orig: 132, 78
+  offset: 0, 0
+  index: -1

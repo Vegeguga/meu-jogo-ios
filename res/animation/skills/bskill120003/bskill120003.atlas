@@ -1,0 +1,13 @@
+
+bskill120003.png
+size: 90,166
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill-bk-(1)
+  rotate: false
+  xy: 2, 2
+  size: 86, 162
+  orig: 86, 162
+  offset: 0, 0
+  index: -1

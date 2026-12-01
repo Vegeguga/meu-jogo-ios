@@ -1,0 +1,13 @@
+
+b_m51002.png
+size: 49,31
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_m51002-mv_0
+  rotate: false
+  xy: 2, 2
+  size: 45, 27
+  orig: 64, 41
+  offset: 2, 5
+  index: -1

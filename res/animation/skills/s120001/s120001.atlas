@@ -1,0 +1,55 @@
+
+s120001.png
+size: 393,289
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+crit-d (1)
+  rotate: true
+  xy: 343, 2
+  size: 86, 48
+  orig: 358, 223
+  offset: 150, 68
+  index: -1
+crit-d (10)
+  rotate: false
+  xy: 2, 179
+  size: 201, 108
+  orig: 358, 223
+  offset: 94, 35
+  index: -1
+crit-d (11)
+  rotate: false
+  xy: 2, 5
+  size: 135, 67
+  orig: 358, 223
+  offset: 126, 54
+  index: -1
+crit-d (2)
+  rotate: false
+  xy: 193, 3
+  size: 148, 85
+  orig: 358, 223
+  offset: 118, 48
+  index: -1
+crit-d (4)
+  rotate: false
+  xy: 205, 90
+  size: 161, 94
+  orig: 358, 223
+  offset: 112, 42
+  index: -1
+crit-d (6)
+  rotate: false
+  xy: 205, 186
+  size: 181, 101
+  orig: 358, 223
+  offset: 103, 38
+  index: -1
+crit-d (8)
+  rotate: false
+  xy: 2, 74
+  size: 189, 103
+  orig: 358, 223
+  offset: 99, 37
+  index: -1

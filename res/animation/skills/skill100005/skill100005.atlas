@@ -1,0 +1,62 @@
+
+skill100005.png
+size: 274,554
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+heilong-baokai (1)
+  rotate: false
+  xy: 137, 167
+  size: 101, 101
+  orig: 145, 141
+  offset: 28, 21
+  index: -1
+heilong-baokai (2)
+  rotate: false
+  xy: 146, 427
+  size: 126, 125
+  orig: 145, 141
+  offset: 13, 8
+  index: -1
+heilong-baokai (3)
+  rotate: true
+  xy: 2, 2
+  size: 129, 139
+  orig: 145, 141
+  offset: 7, 0
+  index: -1
+heilong-baokai (4)
+  rotate: false
+  xy: 2, 133
+  size: 133, 138
+  orig: 145, 141
+  offset: 6, 0
+  index: -1
+heilong-baokai (5)
+  rotate: false
+  xy: 2, 273
+  size: 137, 137
+  orig: 145, 141
+  offset: 6, 2
+  index: -1
+heilong-baokai (6)
+  rotate: false
+  xy: 2, 412
+  size: 142, 140
+  orig: 145, 141
+  offset: 3, 1
+  index: -1
+heilong-baokai (7)
+  rotate: true
+  xy: 143, 270
+  size: 140, 129
+  orig: 145, 141
+  offset: 3, 9
+  index: -1
+heilong-baokai (8)
+  rotate: true
+  xy: 143, 22
+  size: 143, 108
+  orig: 145, 141
+  offset: 0, 18
+  index: -1

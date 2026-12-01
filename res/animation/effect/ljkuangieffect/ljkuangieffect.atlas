@@ -1,0 +1,216 @@
+
+ljkuangieffect.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kuang/11/kuy0001
+  rotate: false
+  xy: 443, 350
+  size: 96, 89
+  orig: 200, 120
+  offset: 81, 12
+  index: -1
+kuang/11/kuy0002
+  rotate: false
+  xy: 907, 339
+  size: 88, 94
+  orig: 200, 120
+  offset: 89, 13
+  index: -1
+kuang/11/kuy0003
+  rotate: false
+  xy: 157, 167
+  size: 81, 95
+  orig: 200, 120
+  offset: 96, 14
+  index: -1
+kuang/11/kuy0004
+  rotate: false
+  xy: 240, 173
+  size: 82, 95
+  orig: 200, 120
+  offset: 94, 16
+  index: -1
+kuang/11/kuy0005
+  rotate: false
+  xy: 617, 344
+  size: 90, 93
+  orig: 200, 120
+  offset: 86, 18
+  index: -1
+kuang/11/kuy0006
+  rotate: false
+  xy: 344, 352
+  size: 97, 89
+  orig: 200, 120
+  offset: 78, 22
+  index: -1
+kuang/11/kuy0007
+  rotate: true
+  xy: 71, 75
+  size: 104, 83
+  orig: 200, 120
+  offset: 69, 28
+  index: -1
+kuang/11/kuy0008
+  rotate: false
+  xy: 851, 435
+  size: 111, 75
+  orig: 200, 120
+  offset: 60, 36
+  index: -1
+kuang/11/kuy0009
+  rotate: false
+  xy: 502, 441
+  size: 116, 69
+  orig: 200, 120
+  offset: 53, 42
+  index: -1
+kuang/11/kuy0010
+  rotate: false
+  xy: 257, 443
+  size: 122, 67
+  orig: 200, 120
+  offset: 43, 44
+  index: -1
+kuang/11/kuy0011
+  rotate: false
+  xy: 130, 443
+  size: 125, 67
+  orig: 200, 120
+  offset: 35, 44
+  index: -1
+kuang/11/kuy0012
+  rotate: false
+  xy: 381, 443
+  size: 119, 67
+  orig: 200, 120
+  offset: 34, 44
+  index: -1
+kuang/11/kuy0013
+  rotate: false
+  xy: 737, 438
+  size: 112, 72
+  orig: 200, 120
+  offset: 34, 39
+  index: -1
+kuang/11/kuy0014
+  rotate: false
+  xy: 130, 362
+  size: 105, 79
+  orig: 200, 120
+  offset: 34, 31
+  index: -1
+kuang/11/kuy0015
+  rotate: false
+  xy: 709, 350
+  size: 97, 86
+  orig: 200, 120
+  offset: 34, 23
+  index: -1
+kuang/11/kuy0016
+  rotate: false
+  xy: 239, 270
+  size: 88, 93
+  orig: 200, 120
+  offset: 34, 15
+  index: -1
+kuang/11/kuy0017
+  rotate: false
+  xy: 157, 264
+  size: 80, 96
+  orig: 200, 120
+  offset: 34, 11
+  index: -1
+kuang/11/kuy0018
+  rotate: true
+  xy: 71, 2
+  size: 71, 96
+  orig: 200, 120
+  offset: 34, 10
+  index: -1
+kuang/11/kuy0019
+  rotate: false
+  xy: 541, 344
+  size: 74, 95
+  orig: 200, 120
+  offset: 34, 9
+  index: -1
+kuang/11/kuy0020
+  rotate: false
+  xy: 247, 77
+  size: 81, 94
+  orig: 200, 120
+  offset: 34, 8
+  index: -1
+kuang/11/kuy0021
+  rotate: true
+  xy: 156, 75
+  size: 90, 89
+  orig: 200, 120
+  offset: 34, 8
+  index: -1
+kuang/11/kuy0022
+  rotate: false
+  xy: 808, 350
+  size: 97, 83
+  orig: 200, 120
+  offset: 34, 8
+  index: -1
+kuang/11/kuy0023
+  rotate: false
+  xy: 237, 365
+  size: 105, 76
+  orig: 200, 120
+  offset: 34, 8
+  index: -1
+kuang/11/kuy0024
+  rotate: false
+  xy: 620, 439
+  size: 115, 71
+  orig: 200, 120
+  offset: 34, 8
+  index: -1
+kuang/11/kuy0025
+  rotate: true
+  xy: 2, 39
+  size: 122, 67
+  orig: 200, 120
+  offset: 34, 8
+  index: -1
+kuang/11/kuy0026
+  rotate: true
+  xy: 2, 163
+  size: 125, 67
+  orig: 200, 120
+  offset: 38, 8
+  index: -1
+kuang/11/kuy0027
+  rotate: false
+  xy: 2, 442
+  size: 126, 68
+  orig: 200, 120
+  offset: 45, 8
+  index: -1
+kuang/11/kuy0028
+  rotate: false
+  xy: 2, 369
+  size: 122, 71
+  orig: 200, 120
+  offset: 53, 9
+  index: -1
+kuang/11/kuy0029
+  rotate: false
+  xy: 2, 290
+  size: 116, 77
+  orig: 200, 120
+  offset: 61, 10
+  index: -1
+kuang/11/kuy0030
+  rotate: true
+  xy: 71, 181
+  size: 107, 84
+  orig: 200, 120
+  offset: 70, 10
+  index: -1

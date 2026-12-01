@@ -1,0 +1,62 @@
+
+shit110007.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f2/1
+  rotate: false
+  xy: 2, 2
+  size: 129, 354
+  orig: 150, 374
+  offset: 11, 0
+  index: -1
+f2/fff2
+  rotate: false
+  xy: 133, 24
+  size: 128, 332
+  orig: 129, 333
+  offset: 0, 0
+  index: -1
+f2/fff3
+  rotate: true
+  xy: 333, 365
+  size: 464, 110
+  orig: 483, 178
+  offset: 0, 8
+  index: -1
+f2/fff5
+  rotate: true
+  xy: 2, 358
+  size: 471, 170
+  orig: 483, 178
+  offset: 0, 8
+  index: -1
+f2/fff6
+  rotate: false
+  xy: 2, 831
+  size: 467, 176
+  orig: 483, 178
+  offset: 7, 0
+  index: -1
+f2/fff7
+  rotate: false
+  xy: 471, 838
+  size: 467, 169
+  orig: 483, 178
+  offset: 7, 0
+  index: -1
+f2/fff8
+  rotate: true
+  xy: 174, 360
+  size: 469, 157
+  orig: 483, 178
+  offset: 6, 7
+  index: -1
+f2/fff9
+  rotate: true
+  xy: 263, 111
+  size: 247, 49
+  orig: 483, 178
+  offset: 120, 87
+  index: -1

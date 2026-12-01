@@ -1,0 +1,258 @@
+
+fullskill100011.png
+size: 929,424
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianfu1/00001
+  rotate: false
+  xy: 1, 14
+  size: 224, 157
+  orig: 275, 200
+  offset: 43, 43
+  index: -1
+bianfu1/00006
+  rotate: false
+  xy: 1, 14
+  size: 224, 157
+  orig: 275, 200
+  offset: 43, 43
+  index: -1
+bianfu1/00002
+  rotate: false
+  xy: 226, 2
+  size: 212, 177
+  orig: 275, 200
+  offset: 43, 23
+  index: -1
+bianfu1/00003
+  rotate: false
+  xy: 652, 14
+  size: 216, 173
+  orig: 275, 200
+  offset: 43, 27
+  index: -1
+bianfu1/00004
+  rotate: false
+  xy: 439, 3
+  size: 212, 180
+  orig: 275, 200
+  offset: 43, 20
+  index: -1
+bianfu1/00005
+  rotate: true
+  xy: 752, 207
+  size: 216, 175
+  orig: 275, 200
+  offset: 43, 25
+  index: -1
+bianfu2/20001
+  rotate: true
+  xy: 150, 180
+  size: 243, 146
+  orig: 275, 200
+  offset: 21, 54
+  index: -1
+bianfu2/20006
+  rotate: true
+  xy: 150, 180
+  size: 243, 146
+  orig: 275, 200
+  offset: 21, 54
+  index: -1
+bianfu2/20002
+  rotate: true
+  xy: 448, 187
+  size: 236, 150
+  orig: 275, 200
+  offset: 20, 50
+  index: -1
+bianfu2/20003
+  rotate: true
+  xy: 1, 172
+  size: 251, 148
+  orig: 275, 200
+  offset: 8, 52
+  index: -1
+bianfu2/20004
+  rotate: true
+  xy: 599, 188
+  size: 235, 152
+  orig: 275, 200
+  offset: 21, 48
+  index: -1
+bianfu2/20005
+  rotate: true
+  xy: 297, 184
+  size: 239, 150
+  orig: 275, 200
+  offset: 20, 50
+  index: -1
+bianfu3/1_00000
+  rotate: false
+  xy: 869, 139
+  size: 30, 19
+  orig: 109, 88
+  offset: 37, 38
+  index: -1
+bianfu3/1_00001
+  rotate: false
+  xy: 885, 183
+  size: 32, 23
+  orig: 109, 88
+  offset: 37, 29
+  index: -1
+bianfu3/1_00002
+  rotate: false
+  xy: 752, 188
+  size: 42, 18
+  orig: 109, 88
+  offset: 30, 31
+  index: -1
+bianfu3/1_00003
+  rotate: true
+  xy: 902, 133
+  size: 30, 20
+  orig: 109, 88
+  offset: 37, 28
+  index: -1
+bianfu3/1_00004
+  rotate: false
+  xy: 869, 159
+  size: 32, 23
+  orig: 109, 88
+  offset: 37, 30
+  index: -1
+wu/01_00002
+  rotate: true
+  xy: 150, 175
+  size: 4, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00005
+  rotate: true
+  xy: 1, 1
+  size: 12, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00008
+  rotate: false
+  xy: 869, 6
+  size: 17, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00011
+  rotate: false
+  xy: 869, 25
+  size: 20, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00014
+  rotate: false
+  xy: 902, 164
+  size: 24, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00017
+  rotate: false
+  xy: 795, 188
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00020
+  rotate: false
+  xy: 825, 188
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00023
+  rotate: false
+  xy: 855, 188
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00026
+  rotate: false
+  xy: 869, 120
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00029
+  rotate: false
+  xy: 899, 114
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00032
+  rotate: false
+  xy: 869, 101
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00035
+  rotate: false
+  xy: 899, 95
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00038
+  rotate: false
+  xy: 869, 82
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00041
+  rotate: false
+  xy: 899, 76
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00044
+  rotate: false
+  xy: 869, 63
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00047
+  rotate: false
+  xy: 899, 57
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00050
+  rotate: false
+  xy: 869, 44
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00053
+  rotate: false
+  xy: 899, 38
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+wu/01_00056
+  rotate: true
+  xy: 20, 1
+  size: 12, 6
+  orig: 29, 18
+  offset: 0, 0
+  index: -1

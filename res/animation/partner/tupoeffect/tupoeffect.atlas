@@ -1,0 +1,214 @@
+
+tupoeffect.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1/feg0002
+  rotate: false
+  xy: 257, 332
+  size: 433, 247
+  orig: 433, 253
+  offset: 0, 6
+  index: -1
+images/1/feg0003
+  rotate: false
+  xy: 2, 761
+  size: 433, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0004
+  rotate: true
+  xy: 2, 327
+  size: 432, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0009
+  rotate: true
+  xy: 437, 581
+  size: 433, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0011
+  rotate: true
+  xy: 692, 605
+  size: 409, 253
+  orig: 433, 253
+  offset: 24, 0
+  index: -1
+images/1/feg0016
+  rotate: false
+  xy: 257, 77
+  size: 414, 253
+  orig: 433, 253
+  offset: 19, 0
+  index: -1
+images/1/feg0020
+  rotate: true
+  xy: 2, 2
+  size: 323, 253
+  orig: 433, 253
+  offset: 48, 0
+  index: -1
+images/1/feg0022
+  rotate: false
+  xy: 673, 77
+  size: 347, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0026
+  rotate: false
+  xy: 692, 352
+  size: 329, 251
+  orig: 433, 253
+  offset: 11, 2
+  index: -1
+images/dewg
+  rotate: true
+  xy: 257, 670
+  size: 23, 14
+  orig: 23, 14
+  offset: 0, 0
+  index: -1
+images/grteh
+  rotate: false
+  xy: 257, 695
+  size: 61, 64
+  orig: 75, 75
+  offset: 7, 5
+  index: -1
+
+tupoeffect2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1/feg0001
+  rotate: false
+  xy: 651, 257
+  size: 300, 253
+  orig: 433, 253
+  offset: 133, 0
+  index: -1
+images/1/feg0006
+  rotate: false
+  xy: 641, 2
+  size: 370, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0008
+  rotate: false
+  xy: 413, 512
+  size: 395, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0010
+  rotate: false
+  xy: 2, 770
+  size: 431, 246
+  orig: 433, 253
+  offset: 2, 0
+  index: -1
+images/1/feg0012
+  rotate: false
+  xy: 256, 2
+  size: 383, 253
+  orig: 433, 253
+  offset: 50, 0
+  index: -1
+images/1/feg0014
+  rotate: false
+  xy: 2, 515
+  size: 409, 253
+  orig: 433, 253
+  offset: 24, 0
+  index: -1
+images/1/feg0015
+  rotate: true
+  xy: 2, 103
+  size: 410, 252
+  orig: 433, 253
+  offset: 23, 0
+  index: -1
+images/1/feg0017
+  rotate: false
+  xy: 435, 767
+  size: 413, 249
+  orig: 433, 253
+  offset: 20, 0
+  index: -1
+images/1/feg0018
+  rotate: false
+  xy: 256, 257
+  size: 393, 253
+  orig: 433, 253
+  offset: 25, 0
+  index: -1
+
+tupoeffect3.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1/feg0005
+  rotate: true
+  xy: 2, 345
+  size: 380, 240
+  orig: 433, 253
+  offset: 12, 13
+  index: -1
+images/1/feg0007
+  rotate: false
+  xy: 2, 727
+  size: 370, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0013
+  rotate: false
+  xy: 244, 472
+  size: 354, 253
+  orig: 433, 253
+  offset: 79, 0
+  index: -1
+images/1/feg0019
+  rotate: false
+  xy: 374, 727
+  size: 364, 253
+  orig: 433, 253
+  offset: 31, 0
+  index: -1
+images/1/feg0021
+  rotate: false
+  xy: 740, 727
+  size: 262, 253
+  orig: 433, 253
+  offset: 84, 0
+  index: -1
+images/1/feg0023
+  rotate: true
+  xy: 2, 2
+  size: 341, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0024
+  rotate: false
+  xy: 257, 217
+  size: 336, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1
+images/1/feg0025
+  rotate: false
+  xy: 600, 472
+  size: 340, 253
+  orig: 433, 253
+  offset: 0, 0
+  index: -1

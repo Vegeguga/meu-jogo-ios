@@ -1,0 +1,31 @@
+<skeleton name="effect2" frameRate="30" version="2.1">
+  <armatures>
+    <armature name="effect2">
+      <b name="Layer 1" x="0.95" y="-13.95" kX="0" kY="0" cX="1" cY="1" pX="15.75" pY="15.75" z="0">
+        <d name="effect2_82243" pX="0" pY="0"/>
+      </b>
+      <b name="图层 2" x="-0.4" y="-14.2" kX="0" kY="0" cX="1" cY="1" pX="13.8" pY="17.4" z="0">
+        <d name="effect2_14113" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="effect2">
+      <mov name="mv" dr="10" to="6" drTW="10" lp="1" twE="NaN">
+        <b name="Layer 1" sc="1" dl="0">
+          <f x="0.95" y="-13.95" cocos2d_x="-14.8" cocos2d_y="-29.7" kX="0" kY="0" cX="1" cY="1" pX="15.75" pY="15.75" z="0" dI="0" dr="2"/>
+          <f dr="8" dI="-1"/>
+        </b>
+        <b name="图层 2" sc="1" dl="0">
+          <f dr="5" dI="-1"/>
+          <f x="-0.4" y="-14.2" cocos2d_x="-14.2" cocos2d_y="-31.6" kX="0" kY="0" cX="1" cY="1" pX="13.8" pY="17.4" z="0" dI="0" dr="2"/>
+          <f dr="3" dI="-1"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="effect2" width="64" height="64">
+    <SubTexture name="effect2_14113" width="28" height="35" cocos2d_pX="0" cocos2d_pY="0" x="34" y="0"/>
+    <SubTexture name="effect2_82243" width="32" height="32" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

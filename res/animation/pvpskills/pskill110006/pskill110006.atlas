@@ -1,0 +1,27 @@
+
+pskill110006.png
+size: 199,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ren-1wuqi
+  rotate: false
+  xy: 2, 48
+  size: 120, 44
+  orig: 120, 44
+  offset: 0, 0
+  index: -1
+ren-2wuqi
+  rotate: false
+  xy: 124, 20
+  size: 73, 72
+  orig: 80, 80
+  offset: 4, 4
+  index: -1
+ren-3wuqi
+  rotate: false
+  xy: 2, 2
+  size: 120, 44
+  orig: 120, 44
+  offset: 0, 0
+  index: -1

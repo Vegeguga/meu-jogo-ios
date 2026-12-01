@@ -1,0 +1,15 @@
+<TextureAtlas name="jitan-bai" imagePath="texture.png">
+ <SubTexture name="jitan-bai_32109" x="0" y="908" width="318" height="225"/>
+ <SubTexture name="jitan-bai_99701" x="0" y="454" width="318" height="225"/>
+ <SubTexture name="jitan-bai_50157" x="0" y="0" width="318" height="225"/>
+ <SubTexture name="jitan-bai_14711" x="320" y="681" width="318" height="225"/>
+ <SubTexture name="jitan-bai_5119" x="640" y="454" width="318" height="225"/>
+ <SubTexture name="jitan-bai_7914" x="640" y="227" width="318" height="225"/>
+ <SubTexture name="jitan-bai_93888" x="320" y="0" width="318" height="225"/>
+ <SubTexture name="jitan-bai_29331" x="0" y="681" width="318" height="225"/>
+ <SubTexture name="jitan-bai_95340" x="640" y="0" width="318" height="225"/>
+ <SubTexture name="jitan-bai_1693" x="640" y="681" width="318" height="225"/>
+ <SubTexture name="jitan-bai_98735" x="320" y="454" width="318" height="225"/>
+ <SubTexture name="jitan-bai_9578" x="0" y="227" width="318" height="225"/>
+ <SubTexture name="jitan-bai_56688" x="320" y="227" width="318" height="225"/>
+</TextureAtlas>

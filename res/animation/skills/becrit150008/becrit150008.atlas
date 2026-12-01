@@ -1,0 +1,55 @@
+
+becrit150008.png
+size: 576,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+c/ccc1230001
+  rotate: false
+  xy: 477, 30
+  size: 97, 68
+  orig: 210, 210
+  offset: 71, 67
+  index: -1
+c/ccc1230002
+  rotate: false
+  xy: 335, 8
+  size: 140, 90
+  orig: 210, 210
+  offset: 42, 66
+  index: -1
+c/ccc1230003
+  rotate: false
+  xy: 2, 3
+  size: 161, 95
+  orig: 210, 210
+  offset: 35, 66
+  index: -1
+c/ccc1230004
+  rotate: false
+  xy: 2, 3
+  size: 161, 95
+  orig: 210, 210
+  offset: 35, 66
+  index: -1
+c/ccc1230005
+  rotate: false
+  xy: 165, 10
+  size: 168, 88
+  orig: 210, 210
+  offset: 32, 75
+  index: -1
+c/ccc1230006
+  rotate: false
+  xy: 165, 10
+  size: 168, 88
+  orig: 210, 210
+  offset: 32, 75
+  index: -1
+c/ccc1230007
+  rotate: false
+  xy: 477, 2
+  size: 43, 26
+  orig: 210, 210
+  offset: 157, 122
+  index: -1

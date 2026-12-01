@@ -1,0 +1,97 @@
+
+pskill110005_b.png
+size: 993,354
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qushan_00000
+  rotate: false
+  xy: 916, 46
+  size: 40, 51
+  orig: 1152, 720
+  offset: 891, 207
+  index: -1
+qushan_00001
+  rotate: false
+  xy: 916, 99
+  size: 68, 84
+  orig: 1152, 720
+  offset: 877, 192
+  index: -1
+qushan_00002
+  rotate: false
+  xy: 273, 33
+  size: 89, 106
+  orig: 1152, 720
+  offset: 866, 181
+  index: -1
+qushan_00003
+  rotate: false
+  xy: 163, 2
+  size: 108, 136
+  orig: 1152, 720
+  offset: 857, 166
+  index: -1
+qushan_00004
+  rotate: true
+  xy: 2, 9
+  size: 129, 159
+  orig: 1152, 720
+  offset: 846, 156
+  index: -1
+qushan_00005
+  rotate: true
+  xy: 568, 20
+  size: 152, 187
+  orig: 1152, 720
+  offset: 834, 141
+  index: -1
+qushan_00006
+  rotate: true
+  xy: 372, 14
+  size: 158, 194
+  orig: 1152, 720
+  offset: 831, 139
+  index: -1
+qushan_00007
+  rotate: true
+  xy: 787, 185
+  size: 167, 204
+  orig: 1152, 720
+  offset: 827, 132
+  index: -1
+qushan_00008
+  rotate: true
+  xy: 372, 174
+  size: 178, 213
+  orig: 1152, 720
+  offset: 821, 128
+  index: -1
+qushan_00009
+  rotate: false
+  xy: 2, 140
+  size: 183, 212
+  orig: 1152, 720
+  offset: 817, 127
+  index: -1
+qushan_00010
+  rotate: false
+  xy: 187, 141
+  size: 183, 211
+  orig: 1152, 720
+  offset: 816, 127
+  index: -1
+qushan_00011
+  rotate: true
+  xy: 587, 174
+  size: 178, 198
+  orig: 1152, 720
+  offset: 819, 135
+  index: -1
+qushan_00012
+  rotate: false
+  xy: 757, 2
+  size: 157, 170
+  orig: 1152, 720
+  offset: 833, 147
+  index: -1

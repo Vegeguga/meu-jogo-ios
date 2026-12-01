@@ -1,0 +1,12 @@
+<TextureAtlas name="effect_qianghua" imagePath="texture.png">
+ <SubTexture name="effect_qianghua_14060" x="837" y="345" width="109" height="110"/>
+ <SubTexture name="effect_qianghua_76762" x="728" y="455" width="109" height="110"/>
+ <SubTexture name="effect_qianghua_70055" x="837" y="235" width="109" height="110"/>
+ <SubTexture name="effect_qianghua_85337" x="728" y="235" width="109" height="110"/>
+ <SubTexture name="effect_qianghua_37848" x="728" y="345" width="109" height="110"/>
+ <SubTexture name="effect_qianghua_13461" x="728" y="0" width="246" height="235"/>
+ <SubTexture name="effect_qianghua_8229" x="364" y="0" width="364" height="348"/>
+ <SubTexture name="effect_qianghua_58606" x="0" y="0" width="364" height="348"/>
+ <SubTexture name="effect_qianghua_48250" x="364" y="348" width="364" height="348"/>
+ <SubTexture name="effect_qianghua_47992" x="0" y="348" width="364" height="348"/>
+</TextureAtlas>

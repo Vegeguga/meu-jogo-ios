@@ -1,0 +1,13 @@
+
+b_swordwave.png
+size: 203,70
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4
+  rotate: false
+  xy: 2, 2
+  size: 199, 66
+  orig: 200, 100
+  offset: 1, 26
+  index: -1

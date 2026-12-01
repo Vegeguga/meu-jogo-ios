@@ -1,0 +1,4 @@
+<TextureAtlas name="xinshoujieshao02" imagePath="texture.png">
+ <SubTexture name="元件 1" x="0" y="0" width="388" height="327"/>
+ <SubTexture name="元件 2" x="0" y="329" width="388" height="327"/>
+</TextureAtlas>

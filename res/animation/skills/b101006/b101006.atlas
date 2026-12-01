@@ -1,0 +1,13 @@
+
+b101006.png
+size: 94,46
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+q3
+  rotate: false
+  xy: 2, 2
+  size: 90, 42
+  orig: 90, 42
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,15 @@
+<TextureAtlas name="chouka" imagePath="texture.png">
+ <SubTexture name="chouka_99556" x="950" y="224" width="53" height="18"/>
+ <SubTexture name="chouka_49662" x="357" y="229" width="113" height="102"/>
+ <SubTexture name="chouka_78800" x="238" y="229" width="117" height="162"/>
+ <SubTexture name="chouka_71839" x="696" y="0" width="173" height="223"/>
+ <SubTexture name="chouka_56313" x="174" y="0" width="173" height="227"/>
+ <SubTexture name="chouka_34997" x="870" y="0" width="150" height="223"/>
+ <SubTexture name="chouka_23363" x="348" y="0" width="173" height="227"/>
+ <SubTexture name="chouka_93526" x="0" y="0" width="173" height="227"/>
+ <SubTexture name="chouka_99766" x="522" y="0" width="173" height="227"/>
+ <SubTexture name="chouka_17511" x="696" y="224" width="132" height="225"/>
+ <SubTexture name="chouka_48202" x="830" y="224" width="118" height="222"/>
+ <SubTexture name="chouka_89195" x="0" y="229" width="124" height="205"/>
+ <SubTexture name="chouka_46029" x="126" y="229" width="110" height="174"/>
+</TextureAtlas>

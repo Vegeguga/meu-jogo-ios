@@ -1,0 +1,130 @@
+{
+"skeleton": { "hash": "gcr26TDaDKr0hoixXxxsEWnq094", "spine": "2.1.27", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "gr", "parent": "root" },
+	{ "name": "t", "parent": "root" }
+],
+"slots": [
+	{ "name": "gr", "bone": "gr" },
+	{ "name": "t", "bone": "t" }
+],
+"skins": {
+	"default": {
+		"gr": {
+			"dv_00010": { "width": 583, "height": 782 },
+			"dv_00011": { "width": 583, "height": 782 },
+			"dv_00012": { "width": 583, "height": 782 },
+			"dv_00015": { "width": 583, "height": 782 },
+			"dv_00016": { "width": 583, "height": 782 },
+			"dv_00017": { "width": 583, "height": 782 },
+			"dv_00018": { "width": 583, "height": 782 },
+			"dv_00019": { "width": 583, "height": 782 },
+			"dv_00020": { "width": 583, "height": 782 },
+			"dv_00021": { "width": 583, "height": 782 },
+			"dv_00022": { "width": 583, "height": 782 },
+			"dv_00023": { "width": 583, "height": 782 },
+			"dv_00024": { "width": 583, "height": 782 },
+			"dv_00025": { "width": 583, "height": 782 }
+		},
+		"t": {
+			"dv_00000": { "width": 583, "height": 782 },
+			"dv_00001": { "width": 583, "height": 782 },
+			"dv_00002": { "width": 583, "height": 782 },
+			"dv_00003": { "width": 583, "height": 782 },
+			"dv_00004": { "width": 583, "height": 782 },
+			"dv_00005": { "width": 583, "height": 782 },
+			"dv_00006": { "width": 583, "height": 782 },
+			"dv_00007": { "width": 583, "height": 782 },
+			"dv_00008": { "width": 583, "height": 782 },
+			"dv_00009": { "width": 583, "height": 782 }
+		}
+	}
+},
+"events": {
+	"atk": {}
+},
+"animations": {
+	"mv": {
+		"slots": {
+			"gr": {
+				"attachment": [
+					{ "time": 0, "name": "dv_00010" },
+					{ "time": 0.0333, "name": "dv_00011" },
+					{ "time": 0.0666, "name": "dv_00012" },
+					{ "time": 0.1, "name": "dv_00015" },
+					{ "time": 0.1333, "name": "dv_00016" },
+					{ "time": 0.1666, "name": "dv_00017" },
+					{ "time": 0.2, "name": "dv_00018" },
+					{ "time": 0.2333, "name": "dv_00019" },
+					{ "time": 0.2666, "name": "dv_00020" },
+					{ "time": 0.3, "name": "dv_00021" },
+					{ "time": 0.3333, "name": "dv_00022" },
+					{ "time": 0.3666, "name": "dv_00023" },
+					{ "time": 0.4, "name": "dv_00024" },
+					{ "time": 0.4333, "name": "dv_00025" },
+					{ "time": 0.4666, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.4666, "color": "ffffffff" }
+				]
+			},
+			"t": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0333, "name": "dv_00000" },
+					{ "time": 0.0666, "name": "dv_00001" },
+					{ "time": 0.1, "name": "dv_00002" },
+					{ "time": 0.1333, "name": "dv_00003" },
+					{ "time": 0.1666, "name": "dv_00004" },
+					{ "time": 0.2, "name": "dv_00005" },
+					{ "time": 0.2333, "name": "dv_00006" },
+					{ "time": 0.2666, "name": "dv_00007" },
+					{ "time": 0.3, "name": "dv_00008" },
+					{ "time": 0.3333, "name": "dv_00009" },
+					{ "time": 0.3666, "name": null },
+					{ "time": 0.4666, "name": null }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.4666, "color": "ffffffff" }
+				]
+			}
+		},
+		"bones": {
+			"gr": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -41.42, "y": 365.49, "curve": "stepped" },
+					{ "time": 0.4666, "x": -41.42, "y": 365.49 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1.4, "curve": "stepped" },
+					{ "time": 0.4666, "x": 1, "y": 1.4 }
+				]
+			},
+			"t": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.4666, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": -48.14, "y": 391.01, "curve": "stepped" },
+					{ "time": 0.4666, "x": -48.14, "y": 391.01 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.735, "y": 1.48, "curve": "stepped" },
+					{ "time": 0.4666, "x": 0.735, "y": 1.48 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.0333, "name": "atk" }
+		]
+	}
+}
+}

@@ -1,0 +1,13 @@
+
+skill140098_3.png
+size: 128,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biyan
+  rotate: false
+  xy: 2, 2
+  size: 63, 15
+  orig: 63, 15
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+b140006-2.png
+size: 439,81
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/_0000_huoqiu_00028
+  rotate: false
+  xy: 334, 12
+  size: 51, 67
+  orig: 56, 81
+  offset: 2, 4
+  index: -1
+images/_0002_huoqiu_00024
+  rotate: false
+  xy: 387, 13
+  size: 50, 66
+  orig: 56, 81
+  offset: 3, 5
+  index: -1
+images/_0004_huoqiu_00020
+  rotate: false
+  xy: 168, 10
+  size: 54, 69
+  orig: 56, 81
+  offset: 1, 1
+  index: -1
+images/_0006_huoqiu_00016
+  rotate: false
+  xy: 57, 9
+  size: 56, 70
+  orig: 56, 81
+  offset: 0, 0
+  index: -1
+images/_0008_huoqiu_00012
+  rotate: false
+  xy: 2, 2
+  size: 53, 77
+  orig: 56, 81
+  offset: 0, 0
+  index: -1
+images/_0010_huoqiu_00008
+  rotate: false
+  xy: 115, 3
+  size: 51, 76
+  orig: 56, 81
+  offset: 2, 2
+  index: -1
+images/_0012_huoqiu_00004
+  rotate: false
+  xy: 224, 9
+  size: 53, 70
+  orig: 56, 81
+  offset: 2, 6
+  index: -1
+images/_0014_huoqiu_00000
+  rotate: false
+  xy: 279, 10
+  size: 53, 69
+  orig: 56, 81
+  offset: 2, 5
+  index: -1

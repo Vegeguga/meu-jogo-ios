@@ -1,0 +1,88 @@
+<dragonBones name="jinengyindao" frameRate="30" version="2.3">
+ <armature name="jinengyindao">
+  <bone name="5">
+   <transform x="0" y="0" skX="0" skY="0" scX="0.9481" scY="0.9481"/>
+  </bone>
+  <bone name="4">
+   <transform x="0" y="0" skX="0" skY="0" scX="0.386" scY="0.386"/>
+  </bone>
+  <bone name="3">
+   <transform x="84" y="-22.7" skX="0.7" skY="0.7" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="5" parent="5" z="0">
+    <display name="jinengyindao_39414" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="55" pY="54.95"/>
+    </display>
+   </slot>
+   <slot name="4" parent="4" z="1">
+    <display name="jinengyindao_72357" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="44.75" pY="44.75"/>
+    </display>
+   </slot>
+   <slot name="3" parent="3" z="2">
+    <display name="jinengyindao_58222" type="image">
+     <transform x="-52" y="-31.4" skX="0" skY="0" scX="1" scY="1" pX="19" pY="20"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="mv" fadeInTime="0" duration="30" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="5" scale="1" offset="0">
+    <frame z="0" duration="13">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.9481" scY="0.9481" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.9481" scY="0.9481" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="14">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.9481" scY="0.9481" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="75" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="1.1851" scY="1.1851" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="10" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+   <timeline name="4" scale="1" offset="0">
+    <frame z="1" duration="9">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.386" scY="0.386" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.386" scY="0.386" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="4">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.386" scY="0.386" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="50" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="7">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.8336" scY="0.8336" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="75" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="1" duration="8">
+     <transform x="0" y="0" skX="0" skY="0" scX="0.8336" scY="0.8336" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+   <timeline name="3" scale="1" offset="0">
+    <frame z="2" tweenEasing="0.5" duration="10">
+     <transform x="84" y="-22.7" skX="0.7" skY="0.7" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0.5" duration="2">
+     <transform x="62.25" y="-5.55" skX="-38.12" skY="-38.12" scX="1" scY="1" pX="0" pY="-0.15"/>
+    </frame>
+    <frame z="2" tweenEasing="0.5" duration="17">
+     <transform x="62.2" y="-5.55" skX="-38.12" skY="-38.12" scX="1" scY="1" pX="0" pY="-0.1"/>
+    </frame>
+    <frame z="2" tweenEasing="0.5" duration="1">
+     <transform x="62.2" y="-5.55" skX="-38.12" skY="-38.12" scX="1" scY="1" pX="0" pY="-0.1"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

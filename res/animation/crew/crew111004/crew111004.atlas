@@ -1,0 +1,272 @@
+
+crew111004.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk (1)
+  rotate: true
+  xy: 680, 59
+  size: 194, 179
+  orig: 232, 179
+  offset: 0, 0
+  index: -1
+atk (2)
+  rotate: false
+  xy: 2, 29
+  size: 227, 179
+  orig: 232, 179
+  offset: 0, 0
+  index: -1
+atk (3)
+  rotate: false
+  xy: 231, 31
+  size: 207, 177
+  orig: 232, 179
+  offset: 25, 0
+  index: -1
+atk (4)
+  rotate: false
+  xy: 670, 337
+  size: 208, 173
+  orig: 232, 179
+  offset: 24, 0
+  index: -1
+bj
+  rotate: true
+  xy: 896, 5
+  size: 57, 77
+  orig: 57, 77
+  offset: 0, 0
+  index: -1
+fullskill-zs (1)
+  rotate: true
+  xy: 2, 210
+  size: 300, 240
+  orig: 300, 245
+  offset: 0, 5
+  index: -1
+fullskill-zs (11)
+  rotate: true
+  xy: 861, 64
+  size: 106, 122
+  orig: 300, 245
+  offset: 88, 39
+  index: -1
+fullskill-zs (13)
+  rotate: false
+  xy: 747, 270
+  size: 64, 65
+  orig: 300, 245
+  offset: 105, 76
+  index: -1
+fullskill-zs (15)
+  rotate: false
+  xy: 939, 476
+  size: 40, 34
+  orig: 300, 245
+  offset: 116, 94
+  index: -1
+fullskill-zs (3)
+  rotate: true
+  xy: 244, 231
+  size: 279, 235
+  orig: 300, 245
+  offset: 8, 1
+  index: -1
+fullskill-zs (5)
+  rotate: false
+  xy: 440, 20
+  size: 238, 209
+  orig: 300, 245
+  offset: 24, 1
+  index: -1
+fullskill-zs (7)
+  rotate: true
+  xy: 481, 317
+  size: 193, 187
+  orig: 300, 245
+  offset: 47, 3
+  index: -1
+fullskill-zs (9)
+  rotate: false
+  xy: 861, 172
+  size: 150, 163
+  orig: 300, 245
+  offset: 68, 14
+  index: -1
+pifeng
+  rotate: true
+  xy: 813, 268
+  size: 67, 36
+  orig: 67, 36
+  offset: 0, 0
+  index: -1
+shizijun-bu
+  rotate: true
+  xy: 206, 11
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+shizijun-dunpai
+  rotate: true
+  xy: 975, 28
+  size: 34, 41
+  orig: 34, 41
+  offset: 0, 0
+  index: -1
+shizijun-shenti
+  rotate: true
+  xy: 2, 4
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+shizijun-tou
+  rotate: true
+  xy: 831, 9
+  size: 48, 63
+  orig: 48, 63
+  offset: 0, 0
+  index: -1
+shizijun-tou2
+  rotate: true
+  xy: 880, 460
+  size: 50, 57
+  orig: 50, 57
+  offset: 0, 0
+  index: -1
+shizijun-toufa
+  rotate: false
+  xy: 35, 13
+  size: 30, 14
+  orig: 30, 14
+  offset: 0, 0
+  index: -1
+shizijun-toukui
+  rotate: false
+  xy: 683, 263
+  size: 62, 72
+  orig: 62, 72
+  offset: 0, 0
+  index: -1
+shizijun-wuqi
+  rotate: false
+  xy: 985, 100
+  size: 37, 70
+  orig: 37, 70
+  offset: 0, 0
+  index: -1
+shizijun-youbi
+  rotate: true
+  xy: 135, 15
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+shizijun-youjianjia
+  rotate: true
+  xy: 67, 5
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+shizijun-youjiao
+  rotate: false
+  xy: 155, 6
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+shizijun-youshou
+  rotate: true
+  xy: 115, 2
+  size: 11, 21
+  orig: 11, 21
+  offset: 0, 0
+  index: -1
+shizijun-youtui
+  rotate: false
+  xy: 172, 6
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+shizijun-zui2
+  rotate: false
+  xy: 85, 14
+  size: 26, 13
+  orig: 27, 13
+  offset: 0, 0
+  index: -1
+shizijun-zuobi
+  rotate: true
+  xy: 85, 2
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+shizijun-zuojianjia
+  rotate: false
+  xy: 240, 16
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+shizijun-zuojiao
+  rotate: false
+  xy: 189, 6
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+shizijun-zuoshou
+  rotate: false
+  xy: 103, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+shizijun-zuotui
+  rotate: true
+  xy: 113, 15
+  size: 12, 20
+  orig: 12, 20
+  offset: 0, 0
+  index: -1
+shizijun-zuoxiaobi
+  rotate: true
+  xy: 223, 11
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 680, 6
+  size: 79, 51
+  orig: 79, 51
+  offset: 0, 0
+  index: -1
+{253AD6EF-A621-4DE6-A41B-2C44689C07EE}
+  rotate: false
+  xy: 589, 255
+  size: 92, 60
+  orig: 167, 81
+  offset: 74, 0
+  index: -1
+{2A5CEA84-ADED-4147-9FC0-85D2789CE926}
+  rotate: false
+  xy: 761, 10
+  size: 68, 47
+  orig: 167, 81
+  offset: 98, 11
+  index: -1
+{579EB47A-0595-4B8F-973A-02D19EC244E8}
+  rotate: false
+  xy: 481, 256
+  size: 106, 59
+  orig: 167, 81
+  offset: 53, 0
+  index: -1

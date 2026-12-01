@@ -1,0 +1,48 @@
+
+fantui_fazhen.png
+size: 717,235
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1903fsk2
+  rotate: false
+  xy: 515, 32
+  size: 55, 53
+  orig: 56, 56
+  offset: 1, 2
+  index: -1
+a157
+  rotate: false
+  xy: 214, 28
+  size: 205, 205
+  orig: 210, 210
+  offset: 5, 0
+  index: -1
+a192
+  rotate: false
+  xy: 2, 32
+  size: 210, 201
+  orig: 210, 210
+  offset: 0, 2
+  index: -1
+dz-fz3
+  rotate: false
+  xy: 570, 87
+  size: 145, 146
+  orig: 147, 148
+  offset: 1, 2
+  index: -1
+jiantou111
+  rotate: true
+  xy: 421, 2
+  size: 83, 92
+  orig: 83, 92
+  offset: 0, 0
+  index: -1
+mfdz_fz1
+  rotate: false
+  xy: 421, 87
+  size: 147, 146
+  orig: 147, 146
+  offset: 0, 0
+  index: -1

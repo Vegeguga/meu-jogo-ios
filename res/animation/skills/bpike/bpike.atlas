@@ -1,0 +1,62 @@
+
+bpike.png
+size: 856,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_zidan_00008
+  rotate: true
+  xy: 2, 6
+  size: 244, 134
+  orig: 248, 134
+  offset: 1, 0
+  index: -1
+_0002_zidan_00006
+  rotate: true
+  xy: 509, 3
+  size: 247, 112
+  orig: 248, 134
+  offset: 1, 3
+  index: -1
+_0004_zidan_00004
+  rotate: true
+  xy: 274, 5
+  size: 245, 116
+  orig: 248, 134
+  offset: 0, 4
+  index: -1
+_0006_zidan_00002
+  rotate: true
+  xy: 623, 2
+  size: 248, 102
+  orig: 248, 134
+  offset: 0, 9
+  index: -1
+_0008_zidan_00000
+  rotate: true
+  xy: 392, 8
+  size: 242, 115
+  orig: 248, 134
+  offset: 0, 5
+  index: -1
+_0009_zidan_00009
+  rotate: true
+  xy: 138, 6
+  size: 244, 134
+  orig: 248, 134
+  offset: 1, 0
+  index: -1
+weapen
+  rotate: false
+  xy: 727, 9
+  size: 127, 105
+  orig: 132, 109
+  offset: 3, 2
+  index: -1
+weapen1
+  rotate: true
+  xy: 727, 116
+  size: 134, 114
+  orig: 135, 114
+  offset: 1, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+hit190008.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff/11/lui_00000
+  rotate: false
+  xy: 86, 52
+  size: 83, 172
+  orig: 120, 270
+  offset: 16, 3
+  index: -1
+eff/11/lui_00001
+  rotate: true
+  xy: 345, 385
+  size: 106, 259
+  orig: 120, 270
+  offset: 4, 5
+  index: -1
+eff/11/lui_00002
+  rotate: false
+  xy: 2, 226
+  size: 114, 265
+  orig: 120, 270
+  offset: 6, 3
+  index: -1
+eff/11/lui_00003
+  rotate: false
+  xy: 118, 230
+  size: 113, 261
+  orig: 120, 270
+  offset: 7, 7
+  index: -1
+eff/11/lui_00004
+  rotate: false
+  xy: 233, 234
+  size: 110, 257
+  orig: 120, 270
+  offset: 0, 10
+  index: -1
+eff/11/lui_00005
+  rotate: true
+  xy: 606, 388
+  size: 103, 254
+  orig: 120, 270
+  offset: 4, 14
+  index: -1
+eff/11/lui_00006
+  rotate: true
+  xy: 345, 274
+  size: 109, 250
+  orig: 120, 270
+  offset: 0, 6
+  index: -1
+eff/11/lui_00007
+  rotate: true
+  xy: 606, 275
+  size: 111, 245
+  orig: 120, 270
+  offset: 1, 6
+  index: -1
+eff/11/lui_00008
+  rotate: true
+  xy: 345, 166
+  size: 106, 246
+  orig: 120, 270
+  offset: 4, 11
+  index: -1
+eff/11/lui_00009
+  rotate: false
+  xy: 2, 2
+  size: 82, 222
+  orig: 120, 270
+  offset: 28, 17
+  index: -1
+eff/11/lui_00011
+  rotate: true
+  xy: 862, 406
+  size: 85, 129
+  orig: 120, 270
+  offset: 24, 59
+  index: -1

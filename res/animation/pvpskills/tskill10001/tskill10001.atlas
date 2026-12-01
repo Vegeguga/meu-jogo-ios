@@ -1,0 +1,195 @@
+
+tskill10001.png
+size: 969,673
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_debuffffffff_00052
+  rotate: true
+  xy: 117, 29
+  size: 59, 99
+  orig: 96, 297
+  offset: 26, 62
+  index: -1
+_0001_debuffffffff_00050
+  rotate: true
+  xy: 2, 10
+  size: 72, 99
+  orig: 96, 297
+  offset: 13, 62
+  index: -1
+_0002_debuffffffff_00048
+  rotate: false
+  xy: 870, 61
+  size: 89, 155
+  orig: 96, 297
+  offset: 1, 38
+  index: -1
+_0003_debuffffffff_00046
+  rotate: false
+  xy: 872, 218
+  size: 93, 206
+  orig: 96, 297
+  offset: 0, 20
+  index: -1
+_0004_debuffffffff_00044
+  rotate: false
+  xy: 872, 426
+  size: 95, 245
+  orig: 96, 297
+  offset: 0, 9
+  index: -1
+_0005_debuffffffff_00042
+  rotate: false
+  xy: 773, 133
+  size: 95, 263
+  orig: 96, 297
+  offset: 0, 4
+  index: -1
+_0006_debuffffffff_00040
+  rotate: false
+  xy: 775, 408
+  size: 95, 263
+  orig: 96, 297
+  offset: 0, 4
+  index: -1
+_0007_debuffffffff_00038
+  rotate: false
+  xy: 678, 398
+  size: 95, 273
+  orig: 96, 297
+  offset: 0, 4
+  index: -1
+_0008_debuffffffff_00036
+  rotate: false
+  xy: 292, 99
+  size: 94, 285
+  orig: 96, 297
+  offset: 1, 0
+  index: -1
+_0009_debuffffffff_00034
+  rotate: false
+  xy: 580, 113
+  size: 94, 277
+  orig: 96, 297
+  offset: 1, 4
+  index: -1
+_0010_debuffffffff_00032
+  rotate: true
+  xy: 571, 6
+  size: 95, 275
+  orig: 96, 297
+  offset: 1, 2
+  index: -1
+_0011_debuffffffff_00030
+  rotate: false
+  xy: 581, 396
+  size: 95, 275
+  orig: 96, 297
+  offset: 1, 2
+  index: -1
+_0012_debuffffffff_00028
+  rotate: false
+  xy: 676, 119
+  size: 95, 275
+  orig: 96, 297
+  offset: 1, 2
+  index: -1
+_0013_debuffffffff_00026
+  rotate: true
+  xy: 292, 2
+  size: 95, 277
+  orig: 96, 297
+  offset: 1, 0
+  index: -1
+_0014_debuffffffff_00024
+  rotate: false
+  xy: 196, 386
+  size: 95, 285
+  orig: 96, 297
+  offset: 1, 0
+  index: -1
+_0015_debuffffffff_00022
+  rotate: false
+  xy: 2, 84
+  size: 95, 290
+  orig: 96, 297
+  offset: 1, 2
+  index: -1
+_0016_debuffffffff_00020
+  rotate: false
+  xy: 99, 381
+  size: 95, 290
+  orig: 96, 297
+  offset: 1, 2
+  index: -1
+_0017_debuffffffff_00018
+  rotate: false
+  xy: 195, 92
+  size: 95, 287
+  orig: 96, 297
+  offset: 1, 2
+  index: -1
+_0018_debuffffffff_00016
+  rotate: false
+  xy: 2, 376
+  size: 95, 295
+  orig: 96, 297
+  offset: 1, 2
+  index: -1
+_0019_debuffffffff_00014
+  rotate: false
+  xy: 99, 90
+  size: 94, 289
+  orig: 96, 297
+  offset: 1, 4
+  index: -1
+_0020_debuffffffff_00012
+  rotate: false
+  xy: 293, 386
+  size: 94, 285
+  orig: 96, 297
+  offset: 1, 10
+  index: -1
+_0021_debuffffffff_00010
+  rotate: false
+  xy: 388, 99
+  size: 94, 285
+  orig: 96, 297
+  offset: 1, 10
+  index: -1
+_0022_debuffffffff_00008
+  rotate: false
+  xy: 484, 103
+  size: 94, 281
+  orig: 96, 297
+  offset: 1, 12
+  index: -1
+_0023_debuffffffff_00006
+  rotate: false
+  xy: 389, 386
+  size: 94, 285
+  orig: 96, 297
+  offset: 1, 10
+  index: -1
+_0024_debuffffffff_00004
+  rotate: false
+  xy: 485, 392
+  size: 94, 279
+  orig: 96, 297
+  offset: 1, 10
+  index: -1
+_0025_debuffffffff_00002
+  rotate: false
+  xy: 103, 25
+  size: 12, 63
+  orig: 96, 297
+  offset: 71, 141
+  index: -1
+_0026_debuffffffff_00000
+  rotate: true
+  xy: 103, 13
+  size: 10, 46
+  orig: 96, 297
+  offset: 73, 155
+  index: -1

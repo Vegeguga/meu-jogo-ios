@@ -1,0 +1,223 @@
+
+jiesuo-anniu.png
+size: 918,236
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/_0000_quan_00059
+  rotate: false
+  xy: 657, 89
+  size: 86, 70
+  orig: 126, 122
+  offset: 11, 11
+  index: -1
+images/_0001_quan_00058
+  rotate: false
+  xy: 745, 34
+  size: 86, 68
+  orig: 126, 122
+  offset: 11, 11
+  index: -1
+images/_0003_quan_00056
+  rotate: true
+  xy: 178, 2
+  size: 82, 70
+  orig: 126, 122
+  offset: 12, 10
+  index: -1
+images/_0005_quan_00054
+  rotate: false
+  xy: 552, 14
+  size: 76, 77
+  orig: 126, 122
+  offset: 12, 10
+  index: -1
+images/_0007_quan_00052
+  rotate: false
+  xy: 841, 66
+  size: 71, 83
+  orig: 126, 122
+  offset: 13, 11
+  index: -1
+images/_0009_quan_00050
+  rotate: true
+  xy: 752, 166
+  size: 68, 90
+  orig: 126, 122
+  offset: 14, 14
+  index: -1
+images/_0011_quan_00048
+  rotate: true
+  xy: 568, 162
+  size: 72, 92
+  orig: 126, 122
+  offset: 15, 18
+  index: -1
+images/_0013_quan_00046
+  rotate: true
+  xy: 478, 156
+  size: 78, 88
+  orig: 126, 122
+  offset: 10, 22
+  index: -1
+images/_0015_quan_00044
+  rotate: false
+  xy: 2, 60
+  size: 92, 87
+  orig: 126, 122
+  offset: 10, 25
+  index: -1
+images/_0017_quan_00042
+  rotate: false
+  xy: 2, 149
+  size: 95, 85
+  orig: 126, 122
+  offset: 10, 26
+  index: -1
+images/_0019_quan_00040
+  rotate: false
+  xy: 99, 152
+  size: 95, 82
+  orig: 126, 122
+  offset: 10, 29
+  index: -1
+images/_0021_quan_00038
+  rotate: false
+  xy: 289, 156
+  size: 93, 78
+  orig: 126, 122
+  offset: 10, 33
+  index: -1
+images/_0023_quan_00036
+  rotate: true
+  xy: 844, 151
+  size: 83, 72
+  orig: 126, 122
+  offset: 15, 38
+  index: -1
+images/_0025_quan_00034
+  rotate: false
+  xy: 336, 3
+  size: 79, 66
+  orig: 126, 122
+  offset: 18, 43
+  index: -1
+images/_0027_quan_00032
+  rotate: false
+  xy: 163, 90
+  size: 79, 60
+  orig: 126, 122
+  offset: 20, 48
+  index: -1
+images/_0029_quan_00030
+  rotate: true
+  xy: 96, 2
+  size: 82, 80
+  orig: 126, 122
+  offset: 24, 25
+  index: -1
+images/_0031_quan_00028
+  rotate: false
+  xy: 377, 71
+  size: 84, 83
+  orig: 126, 122
+  offset: 27, 23
+  index: -1
+images/_0033_quan_00026
+  rotate: true
+  xy: 463, 71
+  size: 83, 84
+  orig: 126, 122
+  offset: 28, 22
+  index: -1
+images/_0035_quan_00024
+  rotate: true
+  xy: 196, 152
+  size: 82, 91
+  orig: 126, 122
+  offset: 32, 17
+  index: -1
+images/_0037_quan_00022
+  rotate: true
+  xy: 384, 156
+  size: 78, 92
+  orig: 126, 122
+  offset: 36, 16
+  index: -1
+images/_0039_quan_00020
+  rotate: true
+  xy: 662, 161
+  size: 73, 88
+  orig: 126, 122
+  offset: 41, 16
+  index: -1
+images/_0041_quan_00018
+  rotate: true
+  xy: 568, 93
+  size: 67, 87
+  orig: 126, 122
+  offset: 46, 11
+  index: -1
+images/_0043_quan_00016
+  rotate: true
+  xy: 752, 104
+  size: 60, 87
+  orig: 126, 122
+  offset: 52, 11
+  index: -1
+images/_0045_quan_00014
+  rotate: true
+  xy: 2, 6
+  size: 52, 88
+  orig: 126, 122
+  offset: 59, 9
+  index: -1
+images/_0047_quan_00012
+  rotate: true
+  xy: 289, 86
+  size: 68, 86
+  orig: 126, 122
+  offset: 38, 8
+  index: -1
+images/_0049_quan_00010
+  rotate: true
+  xy: 250, 2
+  size: 67, 84
+  orig: 126, 122
+  offset: 39, 8
+  index: -1
+images/_0051_quan_00008
+  rotate: true
+  xy: 833, 2
+  size: 62, 77
+  orig: 126, 122
+  offset: 42, 10
+  index: -1
+images/_0053_quan_00006
+  rotate: true
+  xy: 417, 9
+  size: 60, 68
+  orig: 126, 122
+  offset: 43, 15
+  index: -1
+images/_0055_quan_00004
+  rotate: true
+  xy: 96, 86
+  size: 61, 65
+  orig: 126, 122
+  offset: 41, 14
+  index: -1
+images/_0057_quan_00002
+  rotate: false
+  xy: 487, 12
+  size: 63, 57
+  orig: 126, 122
+  offset: 36, 15
+  index: -1
+images/_0059_quan_00000
+  rotate: false
+  xy: 630, 33
+  size: 66, 54
+  orig: 126, 122
+  offset: 33, 13
+  index: -1

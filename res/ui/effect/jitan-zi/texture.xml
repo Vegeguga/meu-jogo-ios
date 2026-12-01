@@ -1,0 +1,15 @@
+<TextureAtlas name="jitan-zi" imagePath="texture.png">
+ <SubTexture name="jitan-zi_93276" x="159" y="0" width="159" height="133"/>
+ <SubTexture name="jitan-zi_50612" x="636" y="132" width="159" height="133"/>
+ <SubTexture name="jitan-zi_28127" x="795" y="0" width="159" height="133"/>
+ <SubTexture name="jitan-zi_5820" x="0" y="132" width="159" height="133"/>
+ <SubTexture name="jitan-zi_28827" x="159" y="132" width="159" height="133"/>
+ <SubTexture name="jitan-zi_46468" x="477" y="132" width="159" height="133"/>
+ <SubTexture name="jitan-zi_62880" x="795" y="132" width="159" height="133"/>
+ <SubTexture name="jitan-zi_76934" x="318" y="0" width="159" height="133"/>
+ <SubTexture name="jitan-zi_36303" x="636" y="0" width="159" height="133"/>
+ <SubTexture name="jitan-zi_40274" x="0" y="264" width="159" height="133"/>
+ <SubTexture name="jitan-zi_86578" x="477" y="0" width="159" height="133"/>
+ <SubTexture name="jitan-zi_13425" x="0" y="0" width="159" height="133"/>
+ <SubTexture name="jitan-zi_62433" x="318" y="132" width="159" height="133"/>
+</TextureAtlas>

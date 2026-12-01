@@ -1,0 +1,15 @@
+<TextureAtlas name="huodong" imagePath="texture.png">
+ <SubTexture name="huodong_91200" x="294" y="0" width="96" height="95"/>
+ <SubTexture name="huodong_1927" x="196" y="97" width="96" height="95"/>
+ <SubTexture name="huodong_9143" x="294" y="97" width="96" height="95"/>
+ <SubTexture name="huodong_29917" x="98" y="194" width="96" height="95"/>
+ <SubTexture name="huodong_81913" x="0" y="194" width="96" height="95"/>
+ <SubTexture name="huodong_57367" x="196" y="0" width="96" height="95"/>
+ <SubTexture name="huodong_45708" x="392" y="97" width="96" height="95"/>
+ <SubTexture name="huodong_80844" x="196" y="194" width="96" height="95"/>
+ <SubTexture name="huodong_12056" x="0" y="97" width="96" height="95"/>
+ <SubTexture name="huodong_60050" x="98" y="0" width="96" height="95"/>
+ <SubTexture name="huodong_71759" x="0" y="0" width="96" height="95"/>
+ <SubTexture name="huodong_83884" x="392" y="0" width="96" height="95"/>
+ <SubTexture name="huodong_5328" x="98" y="97" width="96" height="95"/>
+</TextureAtlas>

@@ -1,0 +1,27 @@
+
+shit150007.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dm1
+  rotate: false
+  xy: 195, 109
+  size: 190, 145
+  orig: 200, 150
+  offset: 5, 0
+  index: -1
+tg
+  rotate: false
+  xy: 2, 2
+  size: 191, 252
+  orig: 191, 252
+  offset: 0, 0
+  index: -1
+tg1
+  rotate: true
+  xy: 387, 121
+  size: 133, 112
+  orig: 133, 112
+  offset: 0, 0
+  index: -1

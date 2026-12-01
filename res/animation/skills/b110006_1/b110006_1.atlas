@@ -1,0 +1,55 @@
+
+b110006_1.png
+size: 959,671
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atkk_00013
+  rotate: false
+  xy: 2, 8
+  size: 274, 197
+  orig: 1152, 720
+  offset: 631, 190
+  index: -1
+atkk_00015
+  rotate: false
+  xy: 599, 473
+  size: 358, 196
+  orig: 1152, 720
+  offset: 589, 188
+  index: -1
+atkk_00017
+  rotate: false
+  xy: 541, 236
+  size: 412, 235
+  orig: 1152, 720
+  offset: 562, 184
+  index: -1
+atkk_00019
+  rotate: true
+  xy: 277, 219
+  size: 450, 262
+  orig: 1152, 720
+  offset: 543, 180
+  index: -1
+atkk_00021
+  rotate: true
+  xy: 2, 207
+  size: 462, 273
+  orig: 1152, 720
+  offset: 537, 175
+  index: -1
+atkk_00023
+  rotate: false
+  xy: 599, 14
+  size: 348, 220
+  orig: 1152, 720
+  offset: 584, 174
+  index: -1
+atkk_00025
+  rotate: false
+  xy: 278, 2
+  size: 319, 215
+  orig: 1152, 720
+  offset: 594, 178
+  index: -1

@@ -1,0 +1,200 @@
+
+book.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 858, 557
+  size: 118, 70
+  orig: 118, 70
+  offset: 0, 0
+  index: -1
+di
+  rotate: false
+  xy: 2, 555
+  size: 854, 466
+  orig: 854, 466
+  offset: 0, 0
+  index: -1
+hua1
+  rotate: true
+  xy: 2, 2
+  size: 551, 297
+  orig: 551, 300
+  offset: 0, 0
+  index: -1
+hua2
+  rotate: true
+  xy: 301, 2
+  size: 551, 297
+  orig: 551, 298
+  offset: 0, 0
+  index: -1
+hua4
+  rotate: true
+  xy: 600, 2
+  size: 551, 297
+  orig: 551, 302
+  offset: 0, 0
+  index: -1
+tt1
+  rotate: false
+  xy: 899, 629
+  size: 118, 78
+  orig: 118, 78
+  offset: 0, 0
+  index: -1
+tt3
+  rotate: false
+  xy: 899, 295
+  size: 96, 124
+  orig: 96, 127
+  offset: 0, 0
+  index: -1
+tt4
+  rotate: true
+  xy: 978, 536
+  size: 91, 36
+  orig: 91, 36
+  offset: 0, 0
+  index: -1
+tt6
+  rotate: true
+  xy: 899, 163
+  size: 130, 78
+  orig: 130, 78
+  offset: 0, 0
+  index: -1
+tt7
+  rotate: true
+  xy: 899, 421
+  size: 134, 62
+  orig: 134, 62
+  offset: 0, 0
+  index: -1
+tt8
+  rotate: false
+  xy: 858, 709
+  size: 160, 194
+  orig: 160, 194
+  offset: 0, 0
+  index: -1
+yumao
+  rotate: false
+  xy: 858, 905
+  size: 162, 116
+  orig: 162, 116
+  offset: 0, 0
+  index: -1
+
+book2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hua3
+  rotate: true
+  xy: 2, 139
+  size: 551, 296
+  orig: 551, 302
+  offset: 0, 0
+  index: -1
+hua5
+  rotate: true
+  xy: 636, 469
+  size: 551, 297
+  orig: 551, 305
+  offset: 0, 0
+  index: -1
+shuben
+  rotate: false
+  xy: 2, 692
+  size: 632, 328
+  orig: 632, 329
+  offset: 0, 0
+  index: -1
+shuye1
+  rotate: false
+  xy: 300, 409
+  size: 234, 281
+  orig: 234, 281
+  offset: 0, 0
+  index: -1
+shuye2
+  rotate: false
+  xy: 300, 126
+  size: 233, 281
+  orig: 233, 281
+  offset: 0, 0
+  index: -1
+tt2
+  rotate: true
+  xy: 836, 208
+  size: 259, 180
+  orig: 259, 180
+  offset: 0, 0
+  index: -1
+tt5
+  rotate: true
+  xy: 797, 82
+  size: 124, 165
+  orig: 124, 165
+  offset: 0, 0
+  index: -1
+tu3
+  rotate: false
+  xy: 2, 2
+  size: 249, 135
+  orig: 249, 135
+  offset: 0, 0
+  index: -1
+yy1
+  rotate: true
+  xy: 535, 17
+  size: 225, 260
+  orig: 225, 260
+  offset: 0, 0
+  index: -1
+yy2
+  rotate: true
+  xy: 536, 244
+  size: 223, 298
+  orig: 223, 298
+  offset: 0, 0
+  index: -1
+
+book3.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tu1
+  rotate: true
+  xy: 793, 2
+  size: 245, 135
+  orig: 248, 138
+  offset: 0, 2
+  index: -1
+tu2
+  rotate: false
+  xy: 540, 117
+  size: 251, 130
+  orig: 251, 131
+  offset: 0, 0
+  index: -1
+tu4
+  rotate: false
+  xy: 2, 105
+  size: 268, 142
+  orig: 268, 142
+  offset: 0, 0
+  index: -1
+tu5
+  rotate: false
+  xy: 272, 105
+  size: 266, 142
+  orig: 266, 142
+  offset: 0, 0
+  index: -1

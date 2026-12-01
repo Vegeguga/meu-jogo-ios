@@ -1,0 +1,186 @@
+
+hit120009.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dv_00000
+  rotate: false
+  xy: 390, 501
+  size: 388, 517
+  orig: 420, 563
+  offset: 0, 6
+  index: -1
+dv_00001
+  rotate: true
+  xy: 2, 104
+  size: 386, 507
+  orig: 420, 563
+  offset: 22, 2
+  index: -1
+dv_00002
+  rotate: true
+  xy: 780, 610
+  size: 408, 238
+  orig: 420, 563
+  offset: 2, 19
+  index: -1
+dv_00004
+  rotate: false
+  xy: 2, 492
+  size: 386, 526
+  orig: 420, 563
+  offset: 34, 0
+  index: -1
+dv_00006
+  rotate: false
+  xy: 511, 2
+  size: 315, 497
+  orig: 420, 563
+  offset: 61, 0
+  index: -1
+dv_00022
+  rotate: false
+  xy: 828, 210
+  size: 184, 398
+  orig: 420, 563
+  offset: 136, 45
+  index: -1
+dv_00024
+  rotate: false
+  xy: 828, 39
+  size: 128, 169
+  orig: 420, 563
+  offset: 197, 51
+  index: -1
+dv_00025
+  rotate: false
+  xy: 828, 39
+  size: 128, 169
+  orig: 420, 563
+  offset: 197, 51
+  index: -1
+
+hit1200092.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dv_00003
+  rotate: false
+  xy: 2, 493
+  size: 371, 529
+  orig: 420, 563
+  offset: 12, 4
+  index: -1
+dv_00005
+  rotate: true
+  xy: 2, 122
+  size: 369, 516
+  orig: 420, 563
+  offset: 51, 0
+  index: -1
+dv_00007
+  rotate: false
+  xy: 520, 140
+  size: 292, 456
+  orig: 420, 563
+  offset: 55, 17
+  index: -1
+dv_00008
+  rotate: false
+  xy: 375, 598
+  size: 327, 424
+  orig: 420, 563
+  offset: 63, 0
+  index: -1
+dv_00009
+  rotate: false
+  xy: 704, 759
+  size: 308, 263
+  orig: 420, 563
+  offset: 112, 12
+  index: -1
+dv_00010
+  rotate: true
+  xy: 398, 6
+  size: 114, 165
+  orig: 420, 563
+  offset: 132, 284
+  index: -1
+dv_00012
+  rotate: true
+  xy: 2, 2
+  size: 118, 394
+  orig: 420, 563
+  offset: 156, 55
+  index: -1
+dv_00021
+  rotate: false
+  xy: 814, 357
+  size: 181, 400
+  orig: 420, 563
+  offset: 137, 41
+  index: -1
+dv_00023
+  rotate: true
+  xy: 565, 15
+  size: 123, 377
+  orig: 420, 563
+  offset: 205, 48
+  index: -1
+
+hit1200093.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dv_00011
+  rotate: false
+  xy: 491, 461
+  size: 130, 347
+  orig: 420, 563
+  offset: 125, 102
+  index: -1
+dv_00015
+  rotate: false
+  xy: 329, 432
+  size: 160, 376
+  orig: 420, 563
+  offset: 134, 67
+  index: -1
+dv_00016
+  rotate: false
+  xy: 2, 2
+  size: 168, 402
+  orig: 420, 563
+  offset: 126, 48
+  index: -1
+dv_00017
+  rotate: false
+  xy: 2, 2
+  size: 168, 402
+  orig: 420, 563
+  offset: 126, 48
+  index: -1
+dv_00018
+  rotate: false
+  xy: 2, 406
+  size: 170, 402
+  orig: 420, 563
+  offset: 125, 47
+  index: -1
+dv_00019
+  rotate: false
+  xy: 174, 411
+  size: 153, 397
+  orig: 420, 563
+  offset: 149, 41
+  index: -1
+dv_00020
+  rotate: false
+  xy: 174, 411
+  size: 153, 397
+  orig: 420, 563
+  offset: 149, 41
+  index: -1

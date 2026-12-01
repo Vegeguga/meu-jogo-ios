@@ -1,0 +1,13 @@
+
+bcrit101006.png
+size: 136,38
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jc
+  rotate: false
+  xy: 2, 2
+  size: 132, 34
+  orig: 134, 46
+  offset: 0, 7
+  index: -1

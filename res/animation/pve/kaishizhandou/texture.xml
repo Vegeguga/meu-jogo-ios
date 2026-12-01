@@ -1,0 +1,6 @@
+<TextureAtlas name="kaishizhandou" imagePath="texture.png">
+ <SubTexture name="di" x="0" y="0" width="317" height="219"/>
+ <SubTexture name="wuqi" x="319" y="0" width="57" height="281"/>
+ <SubTexture name="元件 1" x="378" y="0" width="54" height="51"/>
+ <SubTexture name="txt" x="0" y="221" width="285" height="87"/>
+</TextureAtlas>
