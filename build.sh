@@ -1,5 +1,4 @@
 set -e
-strings src/utils/LogDataUtils.lua || true
 gh repo clone cocos2d/cocos2d-x -- --depth 1 --branch cocos2d-x-3.17.2
 gh repo clone cocos2d/cocos2d-x-3rd-party-libs-bin -- --depth 1 --branch v3-deps-158
 gh repo clone brimworks/lua-zlib -- --depth 1
@@ -17,6 +16,7 @@ cd ../..
 
 rm -rf cocos2d-x/tests/lua-empty-test/res cocos2d-x/tests/lua-empty-test/src
 cp -r ./res ./src cocos2d-x/tests/lua-empty-test/
+printf 'return setmetatable({},{__index=function(t,k) return function() return "" end end})\n' > cocos2d-x/tests/lua-empty-test/src/utils/LogDataUtils.lua
 cp ./shim.lua cocos2d-x/tests/lua-empty-test/src/http_shim.lua
 cp ./AppDelegate.cpp cocos2d-x/tests/lua-empty-test/project/Classes/AppDelegate.cpp
 sed -i '' -e 's/#include "iconv.h"/#include <iconv.h>/g' -e 's/iconv_close(_iconv)/iconv_close((iconv_t)_iconv)/g' -e 's/iconv(_iconv,/iconv((iconv_t)_iconv,/g' cocos2d-x/cocos/2d/CCFontAtlas.cpp
