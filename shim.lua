@@ -39,6 +39,44 @@ require=function(m)
   return r
 end
 
+local b64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'
+local function b64dec(data)
+  data=data:gsub('[^'..b64..'=]','')
+  return (data:gsub('.',function(x)
+    if x=='=' then return '' end
+    local r,f='',(b64:find(x,1,true)-1)
+    for i=6,1,-1 do r=r..(f%2^i-f%2^(i-1)>0 and '1' or '0') end
+    return r
+  end):gsub('%d%d%d?%d?%d?%d?%d?%d?',function(x)
+    if #x~=8 then return '' end
+    local c=0
+    for i=1,8 do c=c+(x:sub(i,i)=='1' and 2^(8-i) or 0) end
+    return string.char(c)
+  end))
+end
+
+table.insert(package.loaders,2,function(mod)
+  local rel=mod:gsub('%.','/')..'.lua'
+  for _,prefix in ipairs({'src/','res/en/','res/'}) do
+    local f=io.open(prefix..rel,'rb')
+    if f then
+      local raw=f:read('*a'); f:close()
+      if raw and #raw>16 and raw:sub(1,3)~='\x1bLJ' and raw:match('^[A-Za-z0-9+/=\r\n]+$') then
+        local ok_z,zlib=pcall(require,'zlib')
+        if ok_z and zlib and zlib.inflate then
+          local dec=b64dec(raw)
+          local ok_i,unp=pcall(function() return zlib.inflate()(dec) end)
+          if ok_i and type(unp)=='string' and #unp>0 then
+            local fn=loadstring(unp,'@'..prefix..rel)
+            if fn then return fn end
+          end
+        end
+      end
+      break
+    end
+  end
+end)
+
 function string.split(s,d)
   s,d=tostring(s),tostring(d) if d=="" then return false end
   local p,a=0,{}
