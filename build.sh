@@ -56,6 +56,7 @@ file res/enstruct/localWords.lua || true
 xxd -l 64 res/enstruct/localWords.lua || true
 
 # 3. Teste completo do jogo no GitHub Actions (roda shim + main + UpdaterScene + StartGame)
+clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
 ./luajit_host -e '
   package.path = "src/?.lua;src/?/init.lua;" .. package.path
   local scheduled = {}
