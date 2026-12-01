@@ -3,26 +3,48 @@ GAME_PACKAGE_NAME,APP_VERSION,APP_BUILD_VERSION="com.playwhale.game","1.0.2","1"
 function requestGuideLog() end
 function requestLog() end
 
-local function fix_globals()
-  if BACKPACK_ID==nil then BACKPACK_ID="0" end
-  if CHANNEL_ID==nil then CHANNEL_ID="0" end
-  if PACK_VER==nil then PACK_VER="1" end
-  if GAME_PACKAGE_NAME==nil then GAME_PACKAGE_NAME="com.playwhale.game" end
+local _oget=debug.getmetatable
+local _oset=debug.setmetatable
+local function patch_g()
+  BACKPACK_ID=BACKPACK_ID or "0"
+  CHANNEL_ID=CHANNEL_ID or "0"
+  PACK_VER=PACK_VER or "1"
+  local mt=_oget(_G)
+  if type(mt)=="table" and not mt._patched then
+    local oi=mt.__index
+    mt._patched=true
+    mt.__index=function(t,k)
+      if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end
+      if k=="PACK_VER" then return "1" end
+      if type(oi)=="function" then return oi(t,k) elseif type(oi)=="table" then return oi[k] end
+    end
+    mt.__newindex=function(t,k,v)
+      if (k=="BACKPACK_ID" or k=="CHANNEL_ID") and v==nil then v="0" end
+      if k=="PACK_VER" and v==nil then v="1" end
+      rawset(t,k,v)
+    end
+  elseif not mt then
+    _oset(_G,{
+      _patched=true,
+      __index=function(_,k)
+        if k=="BACKPACK_ID" or k=="CHANNEL_ID" then return "0" end
+        if k=="PACK_VER" then return "1" end
+      end,
+      __newindex=function(t,k,v)
+        if (k=="BACKPACK_ID" or k=="CHANNEL_ID") and v==nil then v="0" end
+        if k=="PACK_VER" and v==nil then v="1" end
+        rawset(t,k,v)
+      end
+    })
+  end
 end
 
-local _req,_do,_ls,_lf=require,dofile,loadstring,loadfile
-require=function(m) fix_globals() local r=_req(m) fix_globals() return r end
-dofile=function(f) fix_globals() local r=_do(f) fix_globals() return r end
-if _ls then loadstring=function(s,n) fix_globals() local f,e=_ls(s,n) if not f then return f,e end return function(...) fix_globals() local r={f(...)} fix_globals() return unpack(r) end end end
-if _lf then loadfile=function(p) fix_globals() local f,e=_lf(p) if not f then return f,e end return function(...) fix_globals() local r={f(...)} fix_globals() return unpack(r) end end end
-
-function string.split(s,d)
-  s,d=tostring(s),tostring(d)
-  if d=="" then return false end
-  local p,a=0,{}
-  for st,sp in function() return string.find(s,d,p,true) end do
-    table.insert(a,string.sub(s,p,st-1));p=sp+1
-  end
+local _req=require
+require=function(m)
+  local r=_req(m)
+  patch_g()
+  return r
+end
   table.insert(a,string.sub(s,p));return a
 end
 function string.ltrim(s) return string.gsub(s,"^[ \t\n\r]+","") end
