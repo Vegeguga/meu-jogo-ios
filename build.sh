@@ -85,6 +85,8 @@ cp *.h ../../cocos2d-x/external/lua/luajit/include/
 cd ../..
 
 clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -lz -o zlib.so
+echo "=== STRINGS STARTGAME / STARTGAME2 / CHECKOBB ==="
+strings -n 4 src/StartGame.lua src/StartGame2.lua src/module/updater/checkObbVersion.lua | head -n 100 || true
 
 # 3. Teste completo do jogo no GitHub Actions (roda shim + main + UpdaterScene + StartGame)
 ./luajit_host -e '
@@ -157,6 +159,10 @@ clang -O2 -bundle -undefined dynamic_lookup -I LuaJIT/src lua-zlib/lua_zlib.c -l
 
   print("--- 4. Testando StartGame direto ---")
   local ok3, err3 = pcall(require, "StartGame")
+    print("--- 5. Testando StartGame2 direto ---")
+  local ok5, err5 = pcall(require, "StartGame2")
+  if not ok5 then print(">>> ERRO NO STARTGAME2: " .. tostring(err5)) end
+
   if not ok3 then print(">>> ERRO NO STARTGAME: " .. tostring(err3)) end
 
   while idx <= #scheduled do
