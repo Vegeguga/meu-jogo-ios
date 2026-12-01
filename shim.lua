@@ -14,8 +14,19 @@ function __G__TRACKBACK__(m)
   return m
 end
 
-package.preload["luaj"]=function() return {callStaticMethod=function() return true,"" end} end
+local function jcall(cls,mth,args)
+  if type(args)=="table" then
+    for _,v in ipairs(args) do
+      if type(v)=="function" then v("0") end
+    end
+  end
+  return true,"0"
+end
+package.preload["luaj"]=function() return {callStaticMethod=jcall} end
 package.preload["luaoc"]=package.preload["luaj"]
+luaj={callStaticMethod=jcall}
+luaoc=luaj
+
 package.preload["lfs"]=function()
   return {
     mkdir=function(p) cc.FileUtils:getInstance():createDirectory(p) return true end,
@@ -57,11 +68,13 @@ package.preload["cjson"]=function() return cjson end
 device={platform="ios",model="iPhone",language="pt",writablePath=cc.FileUtils:getInstance():getWritablePath(),cachePath=cc.FileUtils:getInstance():getWritablePath(),directorySeparator="/",pathSeparator=":",getOpenUDID=function() return "0000000000000000" end}
 network={isLocalWiFiAvailable=function() return true end,isInternetConnectionAvailable=function() return true end,getInternetConnectionStatus=function() return 1 end}
 
+local active_reqs={}
 local H={} H.__index=H
 function H:createWithUrl(c,u,m)
   local r=setmetatable({_cb=c,_url=u,_m=m or "GET",_h={},_pv={},_st=0,_sc=0,_res=""},H)
   r._xhr=cc.XMLHttpRequest:new()
   r._xhr.responseType=cc.XMLHTTPREQUEST_RESPONSE_STRING
+  active_reqs[r]=true
   return r
 end
 function H:addRequestHeader(h) table.insert(self._h,h) end
@@ -76,9 +89,13 @@ function H:start()
     if k and v then x:setRequestHeader(k,v) end
   end
   x:registerScriptHandler(function()
+    active_reqs[self]=nil
     self._sc=x.status or 0
     self._res=x.response or ""
     self._st=(self._sc>=200 and self._sc<400) and 3 or 5
+    if self._st==5 and showNativeAlert then
+      showNativeAlert("HTTP Falhou ("..tostring(self._sc).."):\n"..tostring(self._url))
+    end
     if self._cb then self._cb({name=(self._st==3)and"completed"or"failed",request=self}) end
   end)
   local b=self._pd or (#self._pv>0 and table.concat(self._pv,"&") or nil)
@@ -91,3 +108,5 @@ function H:getResponseData() return self._res end
 function H:getErrorCode() return self._sc==0 and -1 or 0 end
 function H:getErrorMessage() return "" end
 cc.HTTPRequest=H
+network.createHTTPRequest=function(c,u,m) return H:createWithUrl(c,u,m) end
+cc.network=network
