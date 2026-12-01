@@ -161,6 +161,10 @@ strings -n 4 src/StartGame.lua src/StartGame2.lua src/module/updater/checkObbVer
   local ok3, err3 = pcall(require, "StartGame")
     print("--- 5. Testando StartGame2 direto ---")
   local ok5, err5 = pcall(require, "StartGame2")
+  print("--- 6. Testando StartGame3 direto ---")
+local ok6, err6 = pcall(require, "StartGame3")
+if not ok6 then print(">>> ERRO NO STARTGAME3: " .. tostring(err6)) end
+
   if not ok5 then print(">>> ERRO NO STARTGAME2: " .. tostring(err5)) end
 
   if not ok3 then print(">>> ERRO NO STARTGAME: " .. tostring(err3)) end
